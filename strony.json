@@ -775,5 +775,54 @@
   "ofert_widocznych": 2,
   "ofert_zapisanych": 2,
   "uwagi": ""
+ },
+ {
+  "gazetka": "2dd59c8c-a29a-4451-8824-ea5f00c3e064",
+  "strona": 1,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "2dd59c8c-a29a-4451-8824-ea5f00c3e064",
+  "strona": 2,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Kefir: nagłówek '52% taniej przy zakupie 2', ale 'każda z 3 sztuk 0,99' — zapisano szt 3 wg ceny każdej; sprzeczność w gazetce."
+ },
+ {
+  "gazetka": "d25aeef9-3861-4e04-bd32-fe3e4b2fe4b8",
+  "strona": 1,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "d25aeef9-3861-4e04-bd32-fe3e4b2fe4b8",
+  "strona": 2,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "d25aeef9-3861-4e04-bd32-fe3e4b2fe4b8",
+  "strona": 3,
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 3,
+  "uwagi": "Nagłówek strony: 15.12-19.12, więc do=2026-12-19."
+ },
+ {
+  "gazetka": "d25aeef9-3861-4e04-bd32-fe3e4b2fe4b8",
+  "strona": 4,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Nagłówek strony: 15.12-19.12, więc do=2026-12-19."
+ },
+ {
+  "gazetka": "d25aeef9-3861-4e04-bd32-fe3e4b2fe4b8",
+  "strona": 5,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Nagłówek strony: 15.12-19.12, więc do=2026-12-19."
  }
 ]

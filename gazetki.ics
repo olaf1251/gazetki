@@ -4454,4 +4454,200 @@ SUMMARY:Produkty Vizir (wszystkie) – drugi 80% taniej przy 2\, mieszaj
 DESCRIPTION:od 2026-12-16
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
+BEGIN:VEVENT
+UID:b612baf42e026761dcd06c284fc3d1e05fd955bb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:Serki wiejskie Delikate (wszystkie) – 2+1 gratis\, najtańszy 
+ produkt gratis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzi
+ enny 4 szt. gratis na kartę
+DESCRIPTION:od 2026-12-15
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a8dc97da11b8c5f81d4c0b72439a81cdc212892e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:Serek mascarpone Delikate 250 g – 3\,50 zł/szt. przy 4 (2+2 g
+ ratis\, było 6\,99)\, z kartą lub aplikacją\, limit dzienny 4 szt. g
+ ratis na kartę
+DESCRIPTION:od 2026-12-15 | cena 3.50 | szt 4 | jedn 13.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:84ecd464bb6f2560fa38d924a2dc50b29b6f5557@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:Śmietanka 30% Mleczna Dolina 330 ml – 3\,79 zł/szt. przy 2 (
+ drugi 60% taniej\, było 5\,49)\, z kartą lub aplikacją\, limit dzien
+ ny 4 szt. na kartę
+DESCRIPTION:od 2026-12-15 | cena 3.79 | szt 2 | jedn 11.48/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e7a56077bfb2a44f4bb1d55115b62d626332006a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:Jogurt Fruvita Wyśmienity 150 g\, różne rodzaje – 0\,89 zł
+ /szt. przy 3 (25% taniej\, było 1\,19)
+DESCRIPTION:od 2026-12-15 | cena 0.89 | szt 3 | jedn 5.93/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:edc1614bc6c7e6fd2ebe2b9a6828b2bd85dbcf0a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:Bita śmietanka w spray'u Mleczna Dolina 250 ml – 4\,95 zł/sz
+ t. przy 2 (drugi 62% taniej\, było 7\,29)
+DESCRIPTION:od 2026-12-15 | cena 4.95 | szt 2 | jedn 19.80/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b680885459163b2936cc57e8268a16d1595ce438@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:Kefir 1\,5% Mleczna Dolina 400 g – 0\,99 zł/szt. przy 3 (52% 
+ taniej\, było 2\,29)
+DESCRIPTION:od 2026-12-15 | cena 0.99 | szt 3 | jedn 2.48/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:16bc567ebd749f76605a429213a22f9ca4af6e33@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:Kabanosy Kraina Wędlin (wszystkie) – 2+2 gratis\, 2 najtańsz
+ e produkty gratis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit 
+ dzienny 4 szt. gratis na kartę
+DESCRIPTION:od 2026-12-15
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:851b0aa4efba01279f19ee0bfca6b421a4262423@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:Wędliny w plastrach Kraina Wędlin Na co dzień (wszystkie) –
+  2+1 gratis\, najtańszy produkt gratis\, mieszaj dowolnie\, z kartą l
+ ub aplikacją\, limit dzienny 2 szt. gratis na kartę
+DESCRIPTION:od 2026-12-15
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ccc5471086bbdef6cc96ae485f0f5e5fc1bd38a6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261217
+SUMMARY:Parówki z szynki Kraina Wędlin Mega Paka 500 g – 5\,99 zł/s
+ zt. przy 2 (drugi 90% taniej\, było 10\,99)\, z kartą lub aplikacją\
+ , limit dzienny 6 szt. na kartę
+DESCRIPTION:od 2026-12-15 | cena 5.99 | szt 2 | jedn 11.98/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0de8624bd086073b1bd2cd33a9754e63ea1c1cf4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261220
+SUMMARY:Parówki Tarczyński (wszystkie) – 2+2 gratis\, 2 najtańsze p
+ rodukty gratis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzi
+ enny 4 szt. gratis na kartę
+DESCRIPTION:od 2026-12-15
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5142cd1f8c93f533dee4156733ce22275e307bd9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kiełbasa krakowska z szynki Tarczyński 330 g – 10\,00 zł/sz
+ t. przy 2 (drugi za 1 zł\, było 18\,99)\, z kartą lub aplikacją\, l
+ imit dzienny 2 szt. za 1 zł na kartę
+DESCRIPTION:od 2026-12-15 | cena 10.00 | szt 2 | jedn 30.29/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:500f4e2a284de72ad7fbf501eb9bbcec2d1340ae@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261220
+SUMMARY:Wędliny paczkowane Krakus (wszystkie) – drugi 50% taniej\, dr
+ ugi tańszy produkt 50% taniej\, mieszaj dowolnie\, z kartą lub aplika
+ cją\, limit dzienny 3 szt. z rabatem na kartę
+DESCRIPTION:od 2026-12-15
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ba2fe09190946b5d82aca88a59564526fd6be9ba@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kiełbasa żywiecka Kraina Wędlin 600 g – 10\,99 zł/szt. prz
+ y 2 (drugi 82% taniej\, było 18\,89)\, z kartą lub aplikacją\, limit
+  dzienny 4 szt. na kartę
+DESCRIPTION:od 2026-12-15 | cena 10.99 | szt 2 | jedn 18.32/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e7dad97ff059242ea7535bfb89c82d38308a2311@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261220
+SUMMARY:Wędliny paczkowane Kraina Wędlin Select (wszystkie) – drugi 
+ 50% taniej\, drugi tańszy produkt 50% taniej\, mieszaj dowolnie\, z ka
+ rtą lub aplikacją\, limit dzienny 3 szt. z rabatem na kartę
+DESCRIPTION:od 2026-12-15
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4f70cd9ffc3578b43fc64b07bee4923b35f474dc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261220
+SUMMARY:Szynka konserwowa Kraina Wędlin 200 g – 3\,99 zł/szt. przy 2
+  (drugi 84% taniej\, było 6\,99)\, z kartą lub aplikacją\, limit dzi
+ enny 4 szt. na kartę
+DESCRIPTION:od 2026-12-15 | cena 3.99 | szt 2 | jedn 19.95/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ab363d59340c2627f0c6dc44aa6521f0741ae637@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schab wędzony na wiśniowo w plastrach Kraina Wędlin 250 g –
+  6\,49 zł/szt. przy 2 (drugi 70% taniej\, było 9\,99)\, z kartą lub 
+ aplikacją\, limit dzienny 6 szt. na kartę
+DESCRIPTION:od 2026-12-15 | cena 6.49 | szt 2 | jedn 25.96/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d5e57f9bf01137f54568153aaff47ce448228406@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schab lub szynka z beskidzkiej wędzarni Kraina Wędlin 150 g 
+ – 5\,99 zł/szt. przy 2 (drugi 66% taniej\, było 8\,99)\, z kartą l
+ ub aplikacją\, limit dzienny 6 szt. na kartę
+DESCRIPTION:od 2026-12-15 | cena 5.99 | szt 2 | jedn 39.93/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ee347e6d136c29e97e56ab7b7d97c0191081a62c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kiełbasa śląska Kraina Wędlin 550 g – 8\,99 zł/szt. przy 
+ 2 (drugi 68% taniej\, było 13\,64)\, z kartą lub aplikacją\, limit d
+ zienny 4 szt. na kartę
+DESCRIPTION:od 2026-12-15 | cena 8.99 | szt 2 | jedn 16.35/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
 END:VCALENDAR

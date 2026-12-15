@@ -17,5 +17,23 @@
   "do": "2026-12-19",
   "stron": 16,
   "ofert": 35
+ },
+ {
+  "sklep": "B",
+  "id": "2dd59c8c-a29a-4451-8824-ea5f00c3e064",
+  "nazwa": "Festiwal nabiału - oferta od 15.12",
+  "od": "2026-12-15",
+  "do": "2026-12-16",
+  "stron": 2,
+  "ofert": 6
+ },
+ {
+  "sklep": "B",
+  "id": "d25aeef9-3861-4e04-bd32-fe3e4b2fe4b8",
+  "nazwa": "Festiwal wędlin - od 15.12",
+  "od": "2026-12-15",
+  "do": "2026-12-19",
+  "stron": 5,
+  "ofert": 12
  }
 ]
