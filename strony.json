@@ -1559,5 +1559,810 @@
   "ofert_widocznych": 2,
   "ofert_zapisanych": 2,
   "uwagi": "Akcja Queen 2+1 bez konkretnej ceny."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 1,
+  "ofert_widocznych": 8,
+  "ofert_zapisanych": 8,
+  "uwagi": "Okładka: zapowiedzi ofert ze szczegółami na str. 2,3,4,6,7,8,17; duplikaty cen kuponowych względem stron wewnętrznych (bez limitów) — do deduplikacji przy scalaniu."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 2,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 2,
+  "uwagi": "Jeden produkt, dwie ceny: 2,49/100 g bez kuponu i 1,99/100 g z kuponem Lidl Plus (limit 3 kg, kolejne po 2,49) — zapisano jako 2 wpisy."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 3,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 4,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Akcja na wszystkie słodycze Kinder bez cen jednostkowych."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 5,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 6,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 4,
+  "uwagi": "Każdy produkt ma cenę bez kuponu i niższą z kuponem Lidl Plus — zapisano jako osobne wpisy (2+2)."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 7,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 8,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 9,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 10,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Kaczka w 3 wariantach nadzienia, ta sama cena za kg — jeden wpis."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "strona": 11,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "strona": 12,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "strona": 13,
+  "uwagi": "Jaja: akcja bez cen, opis samo od."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "strona": 14,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "strona": 15,
+  "uwagi": "Dorsz do 20.12; śledzie: akcja bez cen, opis samo od."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "strona": 16,
+  "uwagi": "Strona informacyjna: reklama aplikacji Lidl Plus (Świąteczne Odliczanie), bez cen."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "strona": 17,
+  "uwagi": "Nutella tylko 14.12, sok tylko 15.12."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "strona": 18,
+  "uwagi": "Obie oferty tylko 16.12; czekolady: akcja bez cen, opis samo od; pojazd tylko na lidl.pl."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "strona": 19,
+  "uwagi": "Słodycze Favorina do 20.12, akcja bez cen, opis samo od."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "strona": 20,
+  "uwagi": "Czekolada Schogetten do 20.12."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 21,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 22,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 23,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 0,
+  "uwagi": "pominięte 2 oferty alkoholowe (piwo)"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 24,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Finish: wydrukowana cena jednostkowa 0,73/szt., wyliczona z 79,99/111 = 0,72/szt.; zapisano wyliczoną"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 25,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 3,
+  "uwagi": "Persil zapisany jako 2 wpisy (proszek 4,4 kg i żel 3,96 l, różne jednostki)"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 26,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 3,
+  "uwagi": "Silan zapisany jako 2 wpisy (2,772 l i 2,86 l)"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 27,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 28,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "obie ceny oznaczone jako cena regularna, bez osobnej ceny promocyjnej"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 29,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "pozostałe produkty na zdjęciu bez cen, nie są ofertami"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 30,
+  "ofert_widocznych": 7,
+  "ofert_zapisanych": 7,
+  "uwagi": "Delicje powtórzone ze strony 29"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 31,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Strona informacyjna: porównanie koszyka 15 produktów Lidl 217,95 zł vs Biedronka 247,85 zł, bez cen poszczególnych produktów."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 32,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie ceny regularnej z Biedronką (3,29 zł); zapisano cenę Lidla."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 33,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie ceny regularnej z Biedronką (5,99 zł); zapisano cenę Lidla."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 34,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie ceny regularnej z odpowiednikiem Biedronki (5,19 zł); zapisano cenę Lidla."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 35,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie ceny regularnej z odpowiednikiem Biedronki (4,79 zł + kaucja); zapisano cenę Lidla."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 36,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie ceny regularnej z Biedronką (4,99 zł); zapisano cenę Lidla."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 37,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Strona informacyjna: nagroda Blix Awards, bez ofert."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 38,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Datowanie strony 14.12-23.12."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 39,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Datowanie strony 14.12-23.12; przy rolkach folii brak ceny, tylko drugi tańszy -50%."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 40,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Na stronie tylko data początkowa 14.12; przyjęto domyślne do 2026-12-16."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "strona": 41,
+  "uwagi": "kostkarka do lodu; dolny baner to reklama katalogu świątecznego, bez ofert do zapisania"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "strona": 42,
+  "uwagi": "strona informacyjna: oficjalny sponsor Reprezentacji Polski, bez cen"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 2,
+  "strona": 43,
+  "uwagi": "mandarynki w dwóch cenach (4,99 zł/kg oraz 3,99 zł/kg z kuponem Lidl Plus) zapisane jako 2 wpisy"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 4,
+  "strona": 44,
+  "uwagi": "pomarańcze deserowe w dwóch cenach (3,99 zł/kg oraz 2,99 zł/kg z kuponem Lidl Plus) zapisane jako 2 wpisy"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 3,
+  "strona": 45,
+  "uwagi": "żurawina i gruszki do 20.12, jabłka pinova do 16.12"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 3,
+  "strona": 46,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "strona": 47,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 3,
+  "strona": 48,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "strona": 49,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "strona": 50,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 51,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "keks i babka piernikowa: tylko 'Od pon., 14.12', koniec wg dat domyślnych gazetki"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 52,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "piernik, krajanka, ludek: tylko 'Od pon., 14.12', koniec wg dat domyślnych; 1+1 gratis do 20.12"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 53,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 54,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "mały kapuśniak: tylko 'Od pon., 14.12', koniec wg dat domyślnych"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 55,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "chleb, minipizza, pączek: tylko 'Od pon., 14.12', koniec wg dat domyślnych"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 56,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 57,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 58,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "mięso mielone XXL: podpis '1 kg', cena poza promocją 21,98/opak. — zapisane jako opak. 1 kg"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 59,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 60,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 61,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 3,
+  "uwagi": "Karp płat ma dwie ceny: 24,90 zł/kg bez kuponu i 19,90 zł/kg z kuponem Lidl Plus — zapisano jako 2 wpisy."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 62,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Dorsz atlantycki do 20.12 z aplikacją; pozostałe od 14.12, przyjęto do 16.12."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 63,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 64,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Góra strony to informacja o nagrodzie Laur Konsumenta, bez ofert."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 65,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 66,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 67,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Góra strony to informacja o nagrodzie Laur Konsumenta, bez ofert."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 68,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 69,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 70,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 71,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Mąka tylko 'od 14.12' bez daty końcowej — przyjęto domyślne do 16.12; jaja bez ceny, opis samo od."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 72,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Delecta: warianty 670/680 g bez przypisania wagi do rodzaju w podpisie — jeden wpis z obiema wagami, jedn dla 670 g (dla 680 g 11,01/kg)."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 73,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 74,
+  "ofert_widocznych": 8,
+  "ofert_zapisanych": 8,
+  "uwagi": "Kapusta kiszona XXL tylko 'od 14.12' — do domyślnie 16.12; jedn wg masy po odsączeniu."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 75,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 76,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Chipsy, chia i pestki tylko 'od 14.12' — do domyślnie 16.12."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 77,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 78,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 79,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Strona tylko 'od 14.12' — do domyślnie 16.12."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 80,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Strona tylko 'od 14.12' — do domyślnie 16.12."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 81,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 82,
+  "ofert_widocznych": 7,
+  "ofert_zapisanych": 7,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 83,
+  "ofert_widocznych": 7,
+  "ofert_zapisanych": 7,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 84,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "1+1 gratis do 16.12; średnie ceny zaokrąglone do grosza (17,99/2=9,00; 36,99/2=18,50)"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 85,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Schogetten 1+1 i Prince Polo 4+1 za grosz do 20.12; Prince Polo bez ceny, opis samo od"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 86,
+  "ofert_widocznych": 8,
+  "ofert_zapisanych": 9,
+  "uwagi": "Frank & Oli 45-50 g zapisane jako 2 wpisy (różne wagi); Mister Choc do 20.12"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 87,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 7,
+  "uwagi": "Dobra Kaloria 102-108 g zapisana jako 2 wpisy (różne wagi); rogaliki, chałwa i M&M's do 20.12"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 88,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 89,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Jacobs z aplikacją Lidl Plus, 14-16.12"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 90,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "dwusztuk 2 x 1 l, + kaucja 1,00 zł; reszta strony to loteria Coca-Cola bez cen"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "strona": 91,
+  "uwagi": "Napoje; przy Pepsi i Coca-Cola wydrukowane tylko 'Od pon., 14.12' bez daty końcowej — przyjęto domyślną do 2026-12-16."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "strona": 92,
+  "uwagi": "Napoje; Tymbark do 31.12; przy Nałęczowiance, Oleofarm i Coconaut tylko 'Od pon., 14.12' — przyjęto domyślną do 2026-12-16."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 0,
+  "strona": 93,
+  "uwagi": "Piwa — wszystkie 6 ofert alkoholowych pominięto."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "strona": 94,
+  "uwagi": "Przekąski; nagłówek tylko 'Od poniedziałku, 14.12' — przyjęto domyślną do 2026-12-16."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "strona": 95,
+  "uwagi": "Przekąski; nagłówek tylko 'Od poniedziałku, 14.12' — przyjęto domyślną do 2026-12-16."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "strona": 96,
+  "uwagi": "Spiżarnia; przy wszystkich tylko 'Od pon., 14.12' — przyjęto domyślną do 2026-12-16. Makaron Lubella: podpis '3-pak, 1 kg' przyjęto jako łączną wagę trójpaku."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 7,
+  "ofert_zapisanych": 7,
+  "strona": 97,
+  "uwagi": "Spiżarnia; Hortex do 20.12, pozostałe tylko 'Od pon., 14.12' — przyjęto domyślną do 2026-12-16. Ceny jednostkowe mandarynek i kurek liczono wg masy po odsączeniu, jak w gazetce."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "strona": 98,
+  "uwagi": "Świąteczne wypieki; daty 14.12–16.12 w nagłówku."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "strona": 99,
+  "uwagi": "Lody; Ben & Jerry's tylko 'Od pon., 14.12' — przyjęto domyślną do 2026-12-16, pozostałe do 20.12. Magnum: pojemność 90–110 ml zależna od smaku (bez przypisania w gazetce), cenę jednostkową zapisano za sztukę."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "strona": 100,
+  "uwagi": "Kwiaty; gwiazdy i kaktus do 20.12, gałązka, jemioła i gwiazda maxi tylko 'Od pon., 14.12' — przyjęto domyślną do 2026-12-16."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 101,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 5,
+  "uwagi": "Pampers 5 i 6 zapisane osobno (różna liczba pieluch); waga dziecka z opakowania, dla rozmiaru 6 słabo czytelna (13-19 kg). Ceny jednostkowe w gazetce zaokrąglone w górę."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 102,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 7,
+  "uwagi": "Bella 26 i 32 szt. zapisane osobno."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 103,
+  "ofert_widocznych": 7,
+  "ofert_zapisanych": 8,
+  "uwagi": "Ziaja peeling/mus/krem 270 i 300 ml zapisane osobno."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 104,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Rozmiarów nie wydrukowano."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 105,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 106,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Daty startu listopadowe wg gazetki, koniec domyślny 16.12."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 107,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Daty startu listopadowe wg gazetki, koniec domyślny 16.12."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 108,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 8,
+  "uwagi": "Persil żel/proszek i Silan 2,772/2,86 l zapisane osobno; gwiazdka = tylko w niektórych sklepach. Na dole loteria i portal klienta, bez ofert."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 109,
+  "ofert_widocznych": 7,
+  "ofert_zapisanych": 7,
+  "uwagi": ""
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "strona": 110,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Strona informacyjna: reklama katalogu zabawek, bez cen."
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "strona": 111,
+  "uwagi": "Strona informacyjna: linie karm Max & Mila's World (Gourmet, Advanced Care, Basic), bez cen"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "strona": 112,
+  "uwagi": "Strona informacyjna: Benefit Plus, rabaty partnerów w aplikacji Lidl Plus, bez ofert produktowych"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "strona": 113,
+  "uwagi": "Strona informacyjna: podziękowanie za głosowanie, darowizna 1 000 000 zł dla organizacji, bez ofert"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "strona": 114,
+  "uwagi": "Strona informacyjna: Karta Dużej Rodziny 10% rabatu na wybrane marki (w grudniu też Alesto, Nautica, Ocean Sea), bez cen konkretnych produktów"
+ },
+ {
+  "gazetka": "gazetka-14-12-pon-kw51",
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "strona": 115,
+  "uwagi": "Strona informacyjna: system kaucyjny, zwrot 50 gr / 10 gr za butelki i puszki, bez ofert produktowych"
  }
 ]

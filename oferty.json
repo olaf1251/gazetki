@@ -7370,6 +7370,2764 @@
    "od": "2026-12-14",
    "do": "2026-12-19",
    "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mleko UHT Polmlek Uchate 3,2% 1 l – 1,99 zł/szt. przy 6 (było 3,99), z kuponem Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 6 | jedn 1.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mandarynki luzem – 3,99 zł/kg (było 9,99), z kuponem Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 3.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pomarańcze deserowe luzem – 2,99 zł/kg (było 6,99), z kuponem Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 2.99 | szt 1 | jedn 2.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok 100% pomarańcza Solevita 1 l – 3+3 gratis, z kuponem Lidl Plus, tylko we wtorek",
+   "od": "2026-12-15",
+   "do": "2026-12-15",
+   "opis": "od 2026-12-15"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Schab wieprzowy bez kości Rzeźnik – 7,99 zł/kg (było 15,95), z kuponem Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.99 | szt 1 | jedn 7.99/kg mięsa"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Masło 82% Pilos Mleczna Krowa 200 g – 1,99 zł/szt. przy 3 (było 4,99), z kuponem Lidl Plus, tylko w poniedziałek",
+   "od": "2026-12-14",
+   "do": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 3 | jedn 9.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Słodycze Kinder (wszystkie) – 2+1 za grosz",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Karp polski świeży płat ze skórą 100 g – 1,99 zł/100 g (było 6,49), z kuponem Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 1 | jedn 19.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Karp polski świeży płat ze skórą 100 g – 2,49 zł/100 g (było 6,49)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 2.49 | szt 1 | jedn 24.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Karp polski świeży płat ze skórą 100 g – 1,99 zł/100 g (było 6,49), z kuponem Lidl Plus, limit 3 kg na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 1 | jedn 19.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Masło 82% Pilos Mleczna Krowa 200 g – 1,99 zł/szt. przy 3 (było 4,99), z kuponem Lidl Plus, limit 3 opak. na kupon, tylko w poniedziałek",
+   "od": "2026-12-14",
+   "do": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 3 | jedn 9.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Masło ekstra 82% Mlekovita Polskie 200 g – 4,49 zł/szt. przy 2 (było 5,99), z kuponem Lidl Plus, limit 6 opak. na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.49 | szt 2 | jedn 22.45/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Słodycze Kinder (wszystkie) – 2+1 za grosz, trzecie najtańsze za grosz, miksuj dowolnie, limit 3 opak. za grosz na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ziemniaki polskie jadalne luzem – 0,99 zł/kg (było 1,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 0.99 | szt 1 | jedn 0.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pomarańcze deserowe luzem – 3,99 zł/kg (było 6,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 3.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pomarańcze deserowe luzem – 2,99 zł/kg (było 6,99), z kuponem Lidl Plus, limit 2 kg na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 2.99 | szt 1 | jedn 2.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mandarynki luzem – 4,99 zł/kg (było 9,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 4.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mandarynki luzem – 3,99 zł/kg (było 9,99), z kuponem Lidl Plus, limit 1 kg na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 3.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Borówki amerykańskie 400 g – 19,99 zł/szt. (było 27,99), z kuponem Lidl Plus, limit 2 opak. na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 19.99 | szt 1 | jedn 49.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mleko UHT Polmlek Uchate 3,2% 1 l – 1,99 zł/szt. przy 6 (było 3,99), z kuponem Lidl Plus, limit 12 opak. na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 6 | jedn 1.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Schab wieprzowy bez kości Rzeźnik – 7,99 zł/kg (było 15,95), z kuponem Lidl Plus, limit 3 kg na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.99 | szt 1 | jedn 7.99/kg mięsa"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Boczek surowy Rzeźnik XXL – 9,99 zł/kg (było 14,99), limit 5 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 9.99/kg mięsa"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mięso mielone z łopatki wieprzowej Rzeźnik XXL 1 kg – 10,99 zł/szt. (było 21,98), limit 4 opak. na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 10.99 | szt 1 | jedn 10.99/kg mięsa"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kaczka faszerowana Deluxe, różne nadzienia (boczek i ziemniaki, grzyby i kasza, jabłka) – 11,99 zł/kg (było 20,99), limit 5 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 11.99 | szt 1 | jedn 11.99/kg mięsa"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Perliczka tuszka Deluxe – 19,99 zł/kg (było 39,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 19.99 | szt 1 | jedn 19.99/kg mięsa"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Szynka jak z Karczmy Pikok 1 kg – 24,90 zł/kg (było 36,90), z aplikacją Lidl Plus, limit 3 kg na ofertę",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 24.90 | szt 1 | jedn 24.90/kg wędliny",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Kiełbasa podwawelska XXL Pikok 750 g – 9,99 zł/szt. (było 17,99), limit 4 opak. na paragon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 13.32/kg wędliny",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Twaróg sernikowy 6% Pilos 1 kg – 4,89 zł/szt. przy 2 (1+1 gratis, było 9,79), z kuponem Lidl Plus, limit 2 opak. gratis na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 4.89 | szt 2 | jedn 4.89/kg sernikowego",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Ser gouda w kawałku Pilos 1 kg – 15,99 zł/szt. (było 29,99), limit 3 opak. na paragon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 15.99 | szt 1 | jedn 15.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Jaja z chowu ściółkowego Złota Nioska (wszystkie) – drugi, tańszy produkt -50%, miksuj dowolnie, z kuponem Lidl Plus, limit 4 opak. na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Margaryna Kasia 250 g – 1,74 zł/szt. przy 4 (2+2 gratis, było 3,49), z aplikacją Lidl Plus, limit 6 opak. gratis na ofertę",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 1.74 | szt 4 | jedn 6.96/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Masło klarowane Mlekovita 500 g – 15,99 zł/szt. (było 22,99), limit 3 opak. na paragon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 15.99 | szt 1 | jedn 31.98/kg klarowanego",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Majonez klasyczny z żółtkami jaj od kur z wolnego wybiegu Kania 400 ml – 2,50 zł/szt. przy 2 (1+1 gratis, było 4,99), z kuponem Lidl Plus, limit 2 opak. gratis na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 2.50 | szt 2 | jedn 6.24/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Dorsz atlantycki, polędwica Targ Rybny Lidla 1 kg – 69,90 zł/kg (było 99,90), z aplikacją Lidl Plus, limit 3 kg na ofertę",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 69.90 | szt 1 | jedn 69.90/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Śledzie Nautica (wszystkie) – drugi, tańszy produkt -50%, miksuj dowolnie, z kuponem Lidl Plus, limit 4 opak. na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-14",
+   "nazwa": "Krem do smarowania Nutella 350 g – 9,50 zł/szt. przy 2 (1+1 gratis, było 18,99), z kuponem Lidl Plus, limit 3 opak. gratis na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 9.50 | szt 2 | jedn 27.13/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-15",
+   "nazwa": "Sok 100% pomarańcza Solevita 1 l – 2,00 zł/szt. przy 6 (3+3 gratis, było 3,99, + kaucja 0,50 zł), z kuponem Lidl Plus, limit 6 but. gratis na kupon",
+   "od": "2026-12-15",
+   "opis": "od 2026-12-15 | cena 2.00 | szt 6 | jedn 2.00/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Czekolady Fin Carré (wszystkie) – drugi, tańszy produkt -80%, miksuj dowolnie, z kuponem Lidl Plus, limit 6 opak. na kupon",
+   "od": "2026-12-16",
+   "opis": "od 2026-12-16",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Pojazd zabawkowy ze światłem i dźwiękiem – 29,99 zł/szt. (było 49,99), z kuponem Lidl Plus, tylko na lidl.pl",
+   "od": "2026-12-16",
+   "opis": "od 2026-12-16 | cena 29.99 | szt 1 | jedn 29.99/szt.",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Słodycze Favorina (wszystkie) – drugi, tańszy produkt -60%, miksuj dowolnie",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Praliny nadziewane Lindor Lindt 200 g – 18,50 zł/szt. przy 2 (1+1 gratis, było 36,99), limit 3 opak. gratis na paragon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 18.50 | szt 2 | jedn 92.48/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Czekolada Schogetten 100 g, różne rodzaje – 4,00 zł/szt. przy 2 (1+1 gratis, było 7,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 4.00 | szt 2 | jedn 39.95/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Alpejskie Mleczko waniliowe w mlecznej czekoladzie Milka 330 g – 9,00 zł/szt. przy 2 (1+1 gratis, było 17,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 9.00 | szt 2 | jedn 27.26/kg",
+   "sklep": "L"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój Coca-Cola lub Coca-Cola Zero, czterosztuk 4 x 2 l – 25,96 zł/opak. (6,49 zł/butelka 2 l), + kaucja 2,00 zł",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 25.96 | szt 1 | jedn 3.25/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój Pepsi, Pepsi Zero lub Pepsi Twist, czterosztuk 4 x 2 l – 25,96 zł/opak. (6,49 zł/butelka 2 l), + kaucja 2,00 zł",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 25.96 | szt 1 | jedn 3.25/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Warzywa i owoce konserwowe Freshona (wszystkie) – drugi, tańszy produkt -60%, mieszaj dowolnie, z aplikacją Lidl Plus, limit 4 opak. na ofertę",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Woda mineralna niegazowana Nałęczowianka, sześciosztuk 6 x 1,5 l – 11,34 zł/opak. (1,89 zł/butelka 1,5 l), + kaucja 3,00 zł",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 11.34 | szt 1 | jedn 1.26/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kosmetyki Elseve (wszystkie) – drugi, tańszy produkt -70%, mieszaj dowolnie, z aplikacją Lidl Plus, limit 6 opak. na ofertę",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kapsułki do zmywarki Finish Quantum 111 szt. – 79,99 zł/opak.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 79.99 | szt 1 | jedn 0.72/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Proszek do prania kolorów Persil Color 4,4 kg – 59,99 zł/opak., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 59.99 | szt 1 | jedn 13.64/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Żel do prania kolorów Persil Color 3,96 l – 59,99 zł/opak., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 59.99 | szt 1 | jedn 15.15/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płyn do prania Perwoll 3 l, różne rodzaje – 34,99 zł/opak., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 34.99 | szt 1 | jedn 11.67/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płyn do płukania Silan XXL 2,772 l, różne rodzaje – 24,99 zł/opak., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 9.02/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płyn do płukania Silan XXL 2,86 l, różne rodzaje – 24,99 zł/opak., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 8.74/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ręczniki papierowe Floralys (wszystkie) – drugi, tańszy produkt -50%, mieszaj dowolnie, z aplikacją Lidl Plus, limit 4 opak. na ofertę",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Karma w puszce dla psa i kota Max & Mila's World 400-800 g (wszystkie) – drugi, tańszy produkt -70%, mieszaj dowolnie, z kuponem Lidl Plus, limit 6 opak. na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pierogi Chef Select 400 g, ruskie, z serem, z mięsem, ze szpinakiem i serem lub z serem i jagodami – 5,99 zł/opak., cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 5.99 | szt 1 | jedn 14.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok 100% pomarańcza Solevita 1 l – 3,99 zł/szt., cena regularna, + kaucja 0,50 zł",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 3.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka Delicje Szampańskie o smaku pomarańczowym 147 g – 4,99 zł/opak. (było 5,99), nowa cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 33.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka Delicje Szampańskie o smaku pomarańczowym 147 g – 4,99 zł/opak. (było 5,99), nowa cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 33.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka Pieguski z czekoladą Milka 135 g – 5,99 zł/opak. (było 6,99), nowa cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 5.99 | szt 1 | jedn 44.37/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka Marmoladki kruche z nadzieniem wiśniowym Sondey 300 g – 4,69 zł/opak. (było 5,19), nowa cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.69 | szt 1 | jedn 15.63/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kruche ciastka z kawałkami czekolady Sondey 225 g – 5,79 zł/opak. (było 6,89), nowa cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 5.79 | szt 1 | jedn 25.73/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Herbatniki Maltanki w polewie kakaowej Krakuski 80 g – 2,79 zł/opak. (było 3,29), nowa cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 2.79 | szt 1 | jedn 34.88/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Markizy o smaku czekoladowym Hit 220 g – 4,99 zł/opak. (było 5,59), nowa cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 22.68/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Herbatniki z czekoladą mleczną Sondey 125 g – 5,99 zł/opak. (było 7,95), nowa cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 5.99 | szt 1 | jedn 47.92/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Herbatniki w polewie kakaowej Maltanki Krakuski 80 g – 2,79 zł/szt., cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 2.79 | szt 1 | jedn 34.88/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Biszkopty z galaretką pomarańczową Delicje Szampańskie 147 g – 4,99 zł/szt., cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 33.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka kruche z nadzieniem wiśniowym Marmoladki Sondey 300 g – 4,69 zł/szt., cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.69 | szt 1 | jedn 15.63/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok pomarańczowy 100% Solevita 1 l – 3,99 zł/szt., cena regularna, + kaucja 0,50 zł",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 3.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna do pieczenia Kasia 250 g – 3,49 zł/szt., cena regularna",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.49 | szt 1 | jedn 13.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Wyciskarka wolnoobrotowa z otworem XXL SilverCrest 400 W, 2,2 l – 279 zł/szt. (było 379), z kuponem Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-23",
+   "opis": "od 2026-12-14 | cena 279 | szt 1 | jedn 279/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zgrzewarka próżniowa z zestawem akcesoriów SilverCrest 130 W – 49 zł/szt. (było 149), z kuponem Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-23",
+   "opis": "od 2026-12-14 | cena 49 | szt 1 | jedn 49/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw rolek folii do zgrzewarki próżniowej SilverCrest 2 rolki 28 cm lub 3 rolki 20 cm – drugi, tańszy produkt -50%, z kuponem Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-23",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Patelnia z powłoką ceramiczną i szklaną pokrywką SilverCrest Ø 28 cm – 62,99 zł/szt. (było 89,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 62.99 | szt 1 | jedn 62.99/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Garnek z powłoką ceramiczną i szklaną pokrywką SilverCrest Ø 20 cm, 2,5 l – 48,99 zł/szt. (było 69,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 48.99 | szt 1 | jedn 48.99/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Garnek z powłoką ceramiczną i szklaną pokrywką SilverCrest Ø 24 cm, 4,5 l – 59,99 zł/szt. (było 85,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 59.99 | szt 1 | jedn 59.99/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Patelnia z powłoką ceramiczną SilverCrest Ø 24 cm – 48,99 zł/szt. (było 69,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 48.99 | szt 1 | jedn 48.99/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Patelnia z powłoką ceramiczną SilverCrest Ø 28 cm – 55,99 zł/szt. (było 79,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 55.99 | szt 1 | jedn 55.99/szt."
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Kostkarka do lodu Silvercrest, zbiornik na wodę 1,3 l – 249,00 zł/szt. (było 299,00), także na lidl.pl",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 249.00 | szt 1 | jedn 249.00/szt.",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Mandarynki luzem – 4,99 zł/kg (było 9,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 4.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Mandarynki luzem – 3,99 zł/kg (było 9,99), z kuponem Lidl Plus, limit 1 kg na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 3.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Pomarańcze deserowe luzem – 3,99 zł/kg (było 6,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 3.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Pomarańcze deserowe luzem – 2,99 zł/kg (było 6,99), z kuponem Lidl Plus, limit 2 kg na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 2.99 | szt 1 | jedn 2.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Pomarańcze BIO luzem – 9,99 zł/kg",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 9.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Pomelo czerwone luzem – 5,99 zł/kg (było 11,99), z kuponem Lidl Plus, limit 3 kg na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 5.99 | szt 1 | jedn 5.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Żurawina polska luzem 100 g – 2,99 zł/100 g (było 3,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 2.99 | szt 1 | jedn 29.90/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Gruszki polskie luzem – 3,99 zł/kg (było 6,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 3.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Jabłka polskie pinova luzem – 2,99 zł/kg (było 5,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 2.99 | szt 1 | jedn 2.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Kiwi 1 szt. – 0,99 zł/szt. przy 2 (było 2,49), z kuponem Lidl Plus, limit 6 szt. na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 0.99 | szt 2 | jedn 0.99/szt.",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Imbir luzem 100 g – 1,69 zł/100 g (było 2,49)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 1.69 | szt 1 | jedn 16.90/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Borówki amerykańskie 400 g – 19,99 zł/szt. (było 27,99), z kuponem Lidl Plus, limit 2 opak. na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 19.99 | szt 1 | jedn 49.98/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Minipomidory czekoladowe 500 g – 7,99 zł/szt. przy 2 (1+1 gratis, było 15,99), z kuponem Lidl Plus, limit 1 opak. gratis na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 7.99 | szt 2 | jedn 15.98/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Pomidory czekoladowe luzem – 14,99 zł/kg (było 22,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 14.99 | szt 1 | jedn 14.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Liczi luzem 100 g – 1,99 zł/100 g (było 3,99), z kuponem Lidl Plus, limit 2 kg na kupon",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 1 | jedn 19.90/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Papryka mix 500 g – 8,99 zł/szt. (było 12,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 17.98/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Minisałata rzymska 2 szt. – 3,99 zł/szt. (było 5,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 2.00/szt.",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Makowiec w polewie waniliowej Cukiernia Lidla 500 g – 12,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 12.99 | szt 1 | jedn 25.98/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Babka z czekoladą belgijską białą lub ciemną Deluxe 500 g – 14,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 14.99 | szt 1 | jedn 29.98/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Babka z nadzieniem mango-marakuja Deluxe 600 g – 14,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 14.99 | szt 1 | jedn 24.98/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Krajanka piernikowa Deluxe 500 g – 15,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 15.99 | szt 1 | jedn 31.98/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Piernik Deluxe 450 g – 15,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 15.99 | szt 1 | jedn 35.53/kg",
+   "sklep": "L"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciasto z prażonymi jabłkami i orzechami Cukiernia P. Chojecki 550 g – 22,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 22.99 | szt 1 | jedn 41.80/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Strucla z nadzieniem truskawkowym, owocowym lub serowym 450 g – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 15.53/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Keks Cukiernia P. Chojecki 450 g – 12,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 12.99 | szt 1 | jedn 28.87/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sernik czekoladowy ze śliwką Cukiernia P. Chojecki 650 g – 29,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 29.99 | szt 1 | jedn 46.14/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Babka piernikowa Szabelski 600 g – 19,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 19.99 | szt 1 | jedn 33.32/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Piernik Królewski ze Śliwką Nałęczowską 500 g – 26,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 26.99 | szt 1 | jedn 53.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Krajanka piernikowa 350 g – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 28.54/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Piernikowy ludek 43 g – 1,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 1 | jedn 46.28/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Babka piaskowa XXL Confiserie Firenze 600 g, waniliowa, limonkowa, marmurkowa lub krokant – 5,00 zł/szt. przy 2 (1+1 gratis, było 9,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 5.00 | szt 2 | jedn 8.33/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciasto w polewie Confiserie Firenze 400 g, stracciatella, marmurkowe, czekoladowe lub cytrynowe – 4,00 zł/szt. przy 2 (1+1 gratis, było 7,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 4.00 | szt 2 | jedn 9.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Bułka ze skyrem 80 g – 1,25 zł/szt. przy 4 (było 1,45)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 1.25 | szt 4 | jedn 15.63/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Bułka orkiszowa 80 g – 1,25 zł/szt. przy 2 (było 1,39)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 1.25 | szt 2 | jedn 15.63/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Chleb typu włoskiego 500 g – 3,95 zł/szt. przy 2 (było 4,49)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 3.95 | szt 2 | jedn 7.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Bułka wysokobiałkowa 80 g – 1,26 zł/szt. przy 4 (było 1,36)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 1.26 | szt 4 | jedn 15.75/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pasztecik z pieczarkami 105 g – 1,79 zł/szt. przy 3 (było 1,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 1.79 | szt 3 | jedn 17.05/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mały kapuśniak z pieczarkami 40 g – 0,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 0.99 | szt 1 | jedn 24.75/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Bułka fitness 80 g – 0,89 zł/szt. przy 4 (było 0,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 0.89 | szt 4 | jedn 11.13/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Bułka paryska 240 g – 2,59 zł/szt. przy 2 (było 2,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 2.59 | szt 2 | jedn 10.79/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Bagietka duża 440 g – 2,79 zł/szt. przy 2 (było 3,19)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 2.79 | szt 2 | jedn 6.34/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Chleb z jabłkami i rodzynkami 290 g – 4,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 17.21/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Minipizza z mozzarellą i sosem z suszonych pomidorów 160 g – 5,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 5.99 | szt 1 | jedn 37.44/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Minicalzone margherita z mozzarellą i pomidorami 110 g – 5,49 zł/szt. przy 2 (było 5,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 5.49 | szt 2 | jedn 49.91/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastko z jabłkiem i dodatkiem cynamonu 105 g – 1,99 zł/szt. przy 2 (było 2,38)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 2 | jedn 18.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pączek z nadzieniem korzennym i pokruszonym ciastkiem 85 g – 4,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.49 | szt 1 | jedn 52.82/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Gęś z farszem, wolno gotowana AMI – 34,99 zł/kg (było 49,99), limit 12 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 34.99 | szt 1 | jedn 34.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Gęś, pierś z kością, wolno gotowana AMI – 69,99 zł/kg (było 79,99), limit 5 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 69.99 | szt 1 | jedn 69.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Gęś, nogi, wolno gotowane AMI – 69,99 zł/kg (było 79,99), limit 5 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 69.99 | szt 1 | jedn 69.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Polska gęś biała kołudzka, tuszka Regionalne Szlaki – 19,99 zł/kg (było 29,99), limit 12 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 19.99 | szt 1 | jedn 19.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Indyk, tuszka Rzeźnik – 19,99 zł/kg (było 29,99), limit 9 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 19.99 | szt 1 | jedn 19.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Boczek XXL Rzeźnik – 9,99 zł/kg (było 14,99), limit 5 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 9.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Flaki wołowe Rzeźnik 500 g – 8,99 zł/szt. (było 10,99), limit 4 opak. na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 17.98/kg wołowego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Polski królik, tuszka z podrobami Rzeźnik – 29,90 zł/kg (było 34,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 29.90 | szt 1 | jedn 29.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Wołowina, ligawa Rzeźnik – 54,99 zł/kg (było 59,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 54.99 | szt 1 | jedn 54.99/kg wołowego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Wołowina, polędwica cygańska Rzeźnik – 54,99 zł/kg (było 59,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 54.99 | szt 1 | jedn 54.99/kg wołowego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kiełbasa biała surowa Rzeźnik 500 g – 8,99 zł/szt. przy 2 (było 10,99), z aplikacją Lidl Plus, limit 4 opak. na ofertę",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 2 | jedn 17.98/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Polski kurczak, medaliony z fileta z piersi Rzeźnik 700 g – 16,69 zł/szt. (było 20,98), z aplikacją Lidl Plus, limit 4 opak. na ofertę",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 16.69 | szt 1 | jedn 23.84/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Polski kurczak Biesiadny z chowu bez antybiotyków, uda lub podudzia Rzeźnik – 15,99 zł/kg (było 19,99), z aplikacją Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 15.99 | szt 1 | jedn 15.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Polski kurczak Biesiadny z chowu bez antybiotyków, filety z piersi Rzeźnik – 29,99 zł/kg (było 39,99), z aplikacją Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 29.99 | szt 1 | jedn 29.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Polski kurczak, polędwiczki XXL Rzeźnik – 24,99 zł/kg (było 31,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 24.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mięso mielone z łopatki wieprzowej XXL Rzeźnik 1 kg – 10,99 zł/szt. (było 21,98), limit 4 opak. na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 10.99 | szt 1 | jedn 10.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kaczka z jabłkami Deluxe – 11,99 zł/kg (było 20,99), limit 5 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 11.99 | szt 1 | jedn 11.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kaczka faszerowana boczkiem i ziemniakami lub grzybami i kaszą Deluxe – 11,99 zł/kg (było 20,99), limit 5 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 11.99 | szt 1 | jedn 11.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Karkówka po myśliwsku Skiba – 24,99 zł/kg (było 29,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 24.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Schab nadziewany śliwkami Skiba – 24,99 zł/kg (było 29,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 24.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Boczek lub szynka do pieczenia Krakus – 24,99 zł/kg (było 29,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 24.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mięso sznurowane do pieczenia lub wędzenia Rzeźnik – 24,99 zł/kg (było 29,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 24.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Polędwiczka do pieczenia Krakus – 25,99 zł/kg (było 29,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 25.99 | szt 1 | jedn 25.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Perliczka faszerowana żurawiną lub grzybami Drosed – 34,99 zł/kg (było 49,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 34.99 | szt 1 | jedn 34.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Perliczka, tuszka Deluxe – 19,99 zł/kg (było 39,99), limit 3 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 19.99 | szt 1 | jedn 19.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Karp świeży polski, płat ze skórą – 24,90 zł/kg (było 64,90)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 24.90 | szt 1 | jedn 24.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Karp świeży polski, płat ze skórą – 19,90 zł/kg (było 64,90), z kuponem Lidl Plus, limit 3 kg na kupon, każde kolejne 100 g po 2,49 zł",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 19.90 | szt 1 | jedn 19.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Karp świeży polski, filet nacinany ze skórą – 69,90 zł/kg",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 69.90 | szt 1 | jedn 69.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Porcja rybna na wywar – 11,90 zł/kg",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 11.90 | szt 1 | jedn 11.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Łosoś pacyficzny coho, filet ze skórą XXL Targ Rybny Lidla – 59,90 zł/kg",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 59.90 | szt 1 | jedn 59.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Dorada, tusza wędzona na gorąco – 59,90 zł/kg",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 59.90 | szt 1 | jedn 59.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sandacz, filet ze skórą Targ Rybny Lidla – 64,90 zł/kg",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 64.90 | szt 1 | jedn 64.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Dorsz atlantycki, polędwica Targ Rybny Lidla – 69,90 zł/kg (było 99,90), z aplikacją Lidl Plus, limit 3 kg na ofertę",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 69.90 | szt 1 | jedn 69.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mintaj mrożony, filet bez skóry XXL Ocean Sea 1 kg (950 g bez glazury) – 29,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 29.99 | szt 1 | jedn 31.57/kg mrożonej"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Morszczuk, tusza – 29,90 zł/kg",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 29.90 | szt 1 | jedn 29.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Łosoś wędzony na zimno, plastry XXL Nautica 300 g – 24,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 83.30/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ryba po grecku ze śledzia XXL Seko 1 kg – 15,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 15.99 | szt 1 | jedn 15.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Śledzie Nautica (wszystkie) – drugi, tańszy produkt 50% taniej, miksuj dowolnie, z kuponem Lidl Plus, limit 4 opak. na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Szynka jak z Karczmy Pikok – 24,90 zł/kg (było 36,90), z aplikacją Lidl Plus, limit 3 kg na ofertę",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 24.90 | szt 1 | jedn 24.90/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kiełbasa z Karczmy pieczona Pikok – 35,50 zł/kg",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 35.50 | szt 1 | jedn 35.50/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kiełbasa śląska, duża paczka Morliny – 11,90 zł/kg (było 26,90), limit 4 kg na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 11.90 | szt 1 | jedn 11.90/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Boczek surowy wędzony Pikok – 21,90 zł/kg (było 28,20), z aplikacją Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 21.90 | szt 1 | jedn 21.90/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Frankfurterki z szynki XXL Pikok 450 g – 10,99 zł/szt. (było 13,99), limit 6 opak. na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 10.99 | szt 1 | jedn 24.42/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kabanosy cienkie XXL Pikok 480 g, wieprzowe lub drobiowo-wieprzowe – 17,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 17.99 | szt 1 | jedn 37.48/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Wędliny w plastrach Pikok Pure (wszystkie) – drugi, tańszy produkt 30% taniej, miksuj dowolnie",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kabanoski pieczone z baraniną Pikok Od Krajana 300 g – 14,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 14.99 | szt 1 | jedn 49.97/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw konesera (wędliny) Pikok Od Krajana 120 g – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 74.92/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Filet pieczony z piersi kurczaka Pikok Od Krajana 200 g – 9,29 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.29 | szt 1 | jedn 46.45/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pasztet borowy Pikok Od Krajana 200 g – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 34.95/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kiełbasa podwawelska XXL Pikok 750 g – 9,99 zł/szt. (było 17,99), limit 4 opak. na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 13.32/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Winerki cielęco-wieprzowe Pikok 210 g – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 42.81/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Śmietanka 36% Pilos 200 g – 4,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.49 | szt 1 | jedn 22.45/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser gorgonzola Pilos 200 g, łagodna lub pikantna – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 49.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mleko świeże od rolnika Pilos 750 ml – 4,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 6.65/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Skyr pitny Pilos 320 g, wanilia, jagoda lub truskawka-kiwi – 3,87 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.87 | szt 1 | jedn 12.09/kg pitnego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser długodojrzewający w kawałku Skarby Serowara 180 g, różne rodzaje – 8,99 zł/szt. przy 2 (było 10,89)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 2 | jedn 49.94/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Jogurt pitny Activia Danone 280 g, różne rodzaje – 4,09 zł/szt. przy 3 (było 4,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.09 | szt 3 | jedn 14.61/kg pitnego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Serek puszysty Almette 150 g, klasyczny, lekki lub bez laktozy, różne rodzaje – 5,84 zł/szt. przy 2 (było 6,49), miksuj dowolnie",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 5.84 | szt 2 | jedn 38.93/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Masło klarowane Mlekovita 500 g – 15,99 zł/szt. (było 22,99), limit 3 opak. na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 15.99 | szt 1 | jedn 31.98/kg klarowanego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Chorizo sarta Deluxe 200 g, łagodne lub pikantne – 11,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 11.99 | szt 1 | jedn 59.95/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kiełbasa wieprzowa z dziczyzną Deluxe 400 g, z mięsem z dzika lub z jelenia – 18,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 18.99 | szt 1 | jedn 47.48/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Szynka serrano gran reserva Deluxe 70 g – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 128.43/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Szynka wieprzowa surowa, suszona, wędzona Deluxe 90 g – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 111.00/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mortadela z truflami w plastrach Deluxe 100 g – 7,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.99 | szt 1 | jedn 79.90/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Fiocchetto (wędlina) Deluxe 80 g, z truflami lub wędzone – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 124.88/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw pasztetów Deluxe 10 x 20 g – 10,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 10.99 | szt 1 | jedn 54.95/kg wędliny"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser brie z nadzieniem Deluxe 180 g, ze szczypiorkiem lub z pomidorami i bazylią – 12,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 12.99 | szt 1 | jedn 72.17/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser owczy Deluxe 170 g, czarne trufle lub czarny czosnek – 21,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 21.99 | szt 1 | jedn 129.35/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Tortelloni Deluxe 250 g, z ricottą i szpinakiem lub z grzybami – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 27.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Carpaccio wołowe z oliwą z oliwek i serem Deluxe 120 g – 16,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 16.99 | szt 1 | jedn 141.58/kg wołowego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Twaróg sernikowy Pilos 6% 1 kg – 4,89 zł/szt. przy 2 (1+1 gratis, było 9,79), z kuponem Lidl Plus, limit 2 opak. gratis na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.89 | szt 2 | jedn 4.89/kg sernikowego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna Kasia 250 g – 1,74 zł/szt. przy 4 (2+2 gratis, było 3,49), z aplikacją Lidl Plus, limit 6 opak. gratis",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 1.74 | szt 4 | jedn 6.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mascarpone Mlekovita Kuchmistrza 500 g – 13,99 zł/szt. (było 15,99), limit 6",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 13.99 | szt 1 | jedn 27.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mąka tortowa Kuchnia Lidla typ 450 XXL 2,5 kg – 3,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 1.60/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Wszystkie jaja z chowu ściółkowego Złota Nioska – drugi, tańszy produkt -50%, miksuj dowolnie, z kuponem Lidl Plus, limit 4 opak. na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mieszanka do wypieku pierniczków z foremką Dr. Oetker 350 g – 7,99 zł/szt., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.99 | szt 1 | jedn 22.83/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Cukier wanilinowy Gellwe XXL 300 g – 6,99 zł/szt., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 23.30/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Masa makowa z bakaliami Belbake 850 g – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 10.58/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mieszanka do piernika lub ciasta czekoladowego Delecta Duża Blacha 670 g / 680 g – 7,49 zł/szt., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.49 | szt 1 | jedn 11.18/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Miód wielokwiatowy Sądecki Bartnik 2 kg – 29,99 zł/szt., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 29.99 | szt 1 | jedn 15.00/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Śmietanka UHT 30% bez laktozy Łowicz 500 ml – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 19.98/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Wszystkie warzywa i owoce konserwowe Freshona – drugi, tańszy produkt -60%, miksuj dowolnie, z aplikacją Lidl Plus, limit 4 opak.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ziemniaki jadalne sałatkowe polskie Ryneczek Lidla 1,5 kg – 5,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 5.99 | szt 1 | jedn 3.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Marchew polska luzem 1 kg – 3,99 zł/kg",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 3.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Majonez klasyczny Kania z żółtkami jaj od kur z wolnego wybiegu 400 ml – 2,50 zł/szt. przy 2 (1+1 gratis, było 4,99), z kuponem Lidl Plus, limit 2 opak. gratis na kupon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 2.50 | szt 2 | jedn 6.24/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Musztarda Kania sarepska lub stołowa 210 g – 1,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 1.49 | szt 1 | jedn 7.10/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zakwas z buraków BIO Chef Select 250 ml – 4,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 19.96/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Barszcz czerwony z zakwasem z buraków Chef Select 900 g – 7,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 7.99 | szt 1 | jedn 8.88/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pierogi z kapustą i grzybami Virtu 400 g – 7,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.49 | szt 1 | jedn 18.73/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Uszka z kapustą i grzybami Chef Select 350 g – 7,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.49 | szt 1 | jedn 21.40/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Krokiety z pieczarkami i mozzarellą lub z kapustą i grzybami Chef Select 400 g – 7,29 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.29 | szt 1 | jedn 18.23/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kapusta kiszona BIO Charsznickie Pola Natury 1,2 kg – 14,38 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 14.38 | szt 1 | jedn 11.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kapusta kiszona Chef Select XXL 3 kg (2,4 kg po odsączeniu) – 10,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 10.99 | szt 1 | jedn 4.58/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ćwikła z chrzanem Krakus 300 g – 3,79 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.79 | szt 1 | jedn 12.63/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Chrzan tarty Krakus 180 g – 3,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.49 | szt 1 | jedn 19.39/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Barszcz czerwony Krakus 1,5 l – 7,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.99 | szt 1 | jedn 5.33/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Koncentrat barszczu czerwonego Krakus 300 ml – 5,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 5.49 | szt 1 | jedn 18.30/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Chipsy jabłkowe Alesto XXL 80 g – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 87.38/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Orzechy włoskie łuskane Alesto 200 g – 11,85 zł/szt. przy 2 (było 16,95), z aplikacją Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 11.85 | szt 2 | jedn 59.25/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Nasiona chia Alesto 160 g – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 43.69/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pestki dyni Alesto XXL 300 g – 9,29 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.29 | szt 1 | jedn 30.97/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Chlebek z suszonymi owocami Alesto z daktylami lub z figami 200 g – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 49.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Daktyle Alesto 250 g – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 27.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mieszanka królewska orzechów Alesto 200 g – 13,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 13.99 | szt 1 | jedn 69.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Wszystkie słodycze Favorina – drugi, tańszy produkt -60%, miksuj dowolnie",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Figurka Mikołaja z czekolady 60 g – 1,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 1 | jedn 33.17/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw figurek z czekolady mlecznej 120 g – 4,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 41.58/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Lizak w kształcie laski świątecznej 28 g – 1,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 1 | jedn 71.07/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Figurka Mikołaja Goplana 30 g – 1,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 1.49 | szt 1 | jedn 49.67/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka maślane w puszce 454 g – 17,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 17.99 | szt 1 | jedn 39.63/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Czekolada Ferrero Rocher różne rodzaje 90 g – 10,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 10.99 | szt 1 | jedn 122.11/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Praliny Ferrero Rocher Golden Stars mleczne, ciemne i karmelowe 115 g – 27,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 27.99 | szt 1 | jedn 243.39/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Praliny Ferrero Rocher choinka 10 pralin 150 g – 29,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 29.99 | szt 1 | jedn 199.93/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pralina Grand Ferrero Rocher 125 g – 27,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 27.99 | szt 1 | jedn 223.92/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Praliny Ferrero Collection choinka 12 pralin 129 g – 31,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 31.99 | szt 1 | jedn 247.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Czekolada Raffaello 90 g – 10,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 10.99 | szt 1 | jedn 122.11/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Praliny Raffaello, mały prezent 70 g – 14,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 14.99 | szt 1 | jedn 214.14/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Praliny Grand Raffaello 125 g – 27,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 27.99 | szt 1 | jedn 223.92/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Praliny Raffaello 260 g – 27,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 27.99 | szt 1 | jedn 107.65/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Praliny Merci Finest Selection XXL 400 g – 39,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 39.99 | szt 1 | jedn 99.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Czekoladowa figurka Świętego Mikołaja Kinder, mała 55 g – 7,69 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.69 | szt 1 | jedn 139.82/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Czekoladowa figurka Świętego Mikołaja Kinder, duża 110 g – 12,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 12.99 | szt 1 | jedn 118.09/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Serduszko z niespodzianką Kinder Surprise 53 g – 14,69 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 14.69 | szt 1 | jedn 277.17/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw słodyczy Kinder 1 zestaw – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 8.99/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw słodyczy Kinder Mix 102 g – 15,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 15.99 | szt 1 | jedn 156.76/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Czekolada Kinder Chocolate 200 g – 14,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 14.99 | szt 1 | jedn 74.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Czekolada Kinder, pół metra czekolady 300 g – 16,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 16.99 | szt 1 | jedn 56.63/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Batoniki Kinder Bueno, 3-pak, classic lub dark 129 g – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 77.44/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Batoniki Kinder Crispy, 3-pak 102 g – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 88.14/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Czekoladki Kinder Schoko-Bons 200 g – 16,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 16.99 | szt 1 | jedn 84.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Wafelki z kremem Kinder Cards 128 g – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 78.05/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Herbatniki Kinder Duo 150 g – 12,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 12.99 | szt 1 | jedn 86.60/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka Kinder Delice 156 g – 12,59 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 12.59 | szt 1 | jedn 80.71/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Czekolada Kinder Country 94 g – 9,59 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.59 | szt 1 | jedn 102.02/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Alpejskie Mleczko Milka waniliowe w mlecznej czekoladzie 330 g – 9,00 zł/szt. przy 2 (1+1 gratis, było 17,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.00 | szt 2 | jedn 27.27/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Praliny nadziewane Lindt Lindor 200 g – 18,50 zł/szt. przy 2 (1+1 gratis, było 36,99), limit 3 opak. gratis na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 18.50 | szt 2 | jedn 92.50/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ptasie Mleczko E.Wedel, różne rodzaje 340 g – 16,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 16.99 | szt 1 | jedn 49.97/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Śliwka Nałęczowska Solidarność 190 g – 15,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 15.99 | szt 1 | jedn 84.16/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Czekolada Schogetten, mleczna, nadziewana lub gorzka 100 g – 4,00 zł/szt. przy 2 (1+1 gratis, było 7,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 4.00 | szt 2 | jedn 40.00/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Wafelki Prince Polo XXL (wszystkie) – 4+1 za grosz, piąty, najtańszy za grosz, miksuj dowolnie",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka z kremem orzechowym Nutella Biscuits 124,2 g – 8,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.49 | szt 1 | jedn 68.36/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Wafelki Nutella B-ready 132 g – 8,59 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.59 | szt 1 | jedn 65.08/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka z kremem orzechowym Nutella Biscuits 193 g – 12,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 12.99 | szt 1 | jedn 67.31/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Krem do smarowania Nutella XXL 825 g – 33,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 33.99 | szt 1 | jedn 41.20/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Herbatniki kakaowe Yarych Petit Beurre Brown 400 g – 4,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 4.49 | szt 1 | jedn 11.23/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Paluszki czekoladowe Mister Choc Juicy Splash 150 g – 5,99 zł/szt. przy 2 (było 7,49)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 5.99 | szt 2 | jedn 39.93/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Biszkopty Lubisie z nadzieniem czekoladowym 150 g – 5,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 5.49 | szt 1 | jedn 36.60/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciasteczka korzenne Lotus Biscoff, różne rodzaje 154 g – 8,39 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.39 | szt 1 | jedn 54.48/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Miodowe kulki z cynamonem Marlenka 235 g – 21,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 21.99 | szt 1 | jedn 93.57/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Delicje Szampańskie o smaku malinowym 294 g – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 30.58/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciasteczko Frank & Oli, różne rodzaje 45 g – 2,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 2.99 | szt 1 | jedn 66.44/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciasteczko Frank & Oli, różne rodzaje 50 g – 2,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 2.99 | szt 1 | jedn 59.80/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Przekąska owocowa w paskach Bob Snail, różne rodzaje 84 g – 11,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 11.99 | szt 1 | jedn 142.74/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Baton proteinowy WK Dzik o smaku brownie 78 g – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 115.26/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mini batoniki z nerkowców Dobra Kaloria, różne rodzaje 102 g – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 97.94/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mini batoniki z nerkowców Dobra Kaloria, różne rodzaje 108 g – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 92.50/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Rogaliki z nadzieniem Maitre Jean-Pierre, orzechowo-kakaowe lub mleczne 5 x 48 g – 5,59 zł/szt. przy 2 (było 6,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 5.59 | szt 2 | jedn 23.29/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Chałwa Crownfield, waniliowa lub waniliowo-kakaowa 100 g – 1,99 zł/szt. przy 2 (było 2,49), z aplikacją Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 1.99 | szt 2 | jedn 19.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Dropsy czekoladowe M&M's peanut 125 g – 8,99 zł/szt. przy 2 (było 11,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 2 | jedn 71.92/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Dropsy czekoladowe M&M's choco 125 g – 9,99 zł/szt. przy 2 (było 11,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 2 | jedn 79.92/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kawa mielona w puszce Lavazza Qualità Oro 250 g – 28,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 28.99 | szt 1 | jedn 115.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kapsułki do kawy Lavazza Espresso Gourmet 10 szt. – 19,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 19.99 | szt 1 | jedn 2.00/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kawa mielona Lavazza Qualità Oro 750 g – 74,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 74.99 | szt 1 | jedn 99.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kawa ziarnista Lavazza Caffè Crema Infinito 1 kg – 69,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 69.99 | szt 1 | jedn 69.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kawa ziarnista Lavazza Espresso Classico 1 kg – 99,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 99.99 | szt 1 | jedn 99.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kawa ziarnista Lavazza Maestro Espresso 750 g – 89,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 89.99 | szt 1 | jedn 119.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kawa ziarnista Kimbo Amalfi lub Capri 1 kg – 69,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 69.99 | szt 1 | jedn 69.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kawa ziarnista MK Café Select 1 kg – 69,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 69.99 | szt 1 | jedn 69.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kawa mielona Jacobs Krönung 500 g – 29,99 zł/szt. przy 2 (było 37,89), z aplikacją Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 29.99 | szt 2 | jedn 59.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Herbatka ziołowa Dobrostany, rozgrzanie, otulenie lub pocieszenie, 20 torebek – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 0.45/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Herbatka Pukka, różne rodzaje, 20 torebek – 16,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 16.99 | szt 1 | jedn 0.85/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pomarańcza suszona w plastrach lub mieszanka zimowa z pomarańczą 150 g – 14,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 14.99 | szt 1 | jedn 99.93/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój Coca-Cola Zero, Coca-Cola, Fanta lub Sprite, dwusztuk 2 x 1 l – 9,98 zł/szt. (2 x 4,99 zł za butelkę), + kaucja 1,00 zł",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.98 | szt 1 | jedn 4.99/l"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Napój gazowany Pepsi, Pepsi Zero lub Pepsi Twist czterosztuk 4 x 2 l – 25,96 zł/opak. (6,49 zł za butelkę)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 25.96 | szt 1 | jedn 3.25/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Napój gazowany Coca-Cola Zero Zero czterosztuk 4 x 1 l – 19,96 zł/opak. (4,99 zł za butelkę)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 19.96 | szt 1 | jedn 4.99/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Napój gazowany Schweppes 1,35 l, różne rodzaje – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 5.18/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Oranżada czerwona Hellena 1,25 l – 4,79 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 4.79 | szt 1 | jedn 3.83/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Napoje Oshee (wszystkie) – 2+1 za grosz, trzeci najtańszy za grosz, miksuj dowolnie",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-31",
+   "nazwa": "Napój owocowy Tymbark 2 l, pomarańcza-brzoskwinia, arbuz lub białe winogrono – 3,09 zł/szt. przy 2 (było 3,49)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 3.09 | szt 2 | jedn 1.55/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Woda mineralna niegazowana Nałęczowianka sześciosztuk 6 x 1,5 l – 11,34 zł/opak. (1,89 zł za butelkę)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 11.34 | szt 1 | jedn 1.26/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Sok 100% tłoczony NFC Oleofarm 490 ml, czarny bez, żurawina lub granat – 19,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 19.99 | szt 1 | jedn 40.80/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Woda kokosowa 100% tłoczona z młodego kokosa Coconaut 500 ml – 5,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 5.99 | szt 1 | jedn 11.98/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Chipsy Lay's Oven Baked 180 g, kurki w śmietanowym sosie lub grillowane warzywa – 9,49 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 9.49 | szt 1 | jedn 52.72/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Chipsy Wiejskie Ziemniaczki Lorenz 130 g, karmelizowana cebulka lub masło z solą – 6,59 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 6.59 | szt 1 | jedn 50.69/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Prażynki Reksio Przysnacki 150 g, solone lub keczupowe – 7,39 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 7.39 | szt 1 | jedn 49.27/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Obwarzanki Bublini 375 g, z czarnuszką lub z solą – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 26.64/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Chrupki kukurydziane Tygryski XXL 230 g – 4,49 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 4.49 | szt 1 | jedn 19.52/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Kulki kukurydziane o smaku owocowym Fruitusie XXL 120 g – 5,59 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 5.59 | szt 1 | jedn 46.58/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Chrupki Sombreros Lorenz 140 g, serowe lub paprykowe – 6,49 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 6.49 | szt 1 | jedn 46.36/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Daktyle smakowe True Dates 100 g, kokosowe lub pistacjowe – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 89.90/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Precelki z solą Beskidzkie XXL 400 g – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 17.48/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Chipsy hummus Snack Day XXL 80 g – 4,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 62.38/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Chipsy ziemniaczane Moonsy 60 g, pizza lub ostra papryka – 4,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 83.17/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Chrupki Loopea's 50 g, kokos i trawa cytrynowa lub słodkie chili i limonka – 4,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 4.99 | szt 1 | jedn 99.80/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Pizza mrożona Guseppe salami & cheddar sauce Dr. Oetker 418 g – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 23.90/kg mrożonej",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Makaron Lubella 3-pak 1 kg, sprężynki, gwiazdki i uszka – 9,99 zł/opak.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 9.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Mąka poznańska do pierogów Basia 1 kg – 3,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 3.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Bułki graham do hamburgerów Oskroba 300 g – 5,49 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 5.49 | szt 1 | jedn 18.30/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Ketchup Heinz 1 kg, łagodny lub pikantny – 14,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 14.99 | szt 1 | jedn 14.99/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Majonez smakowy Hellmann's 250 ml, różne rodzaje – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 27.96/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Mieszanka kompotowa wigilijna 200 g – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 34.95/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Śliwki suszone tradycyjnie Suska Sechlońska 250 g – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 35.96/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Krem 100% z orzeszków ziemnych Maribel 900 g, smooth lub crunchy – 19,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 19.99 | szt 1 | jedn 22.21/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Mandarynki w syropie Helcom 312 g (175 g po odsączeniu) – 5,49 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 5.49 | szt 1 | jedn 31.37/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Kurki marynowane całe Leśne Skarby 280 g (130 g po odsączeniu) – 10,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 10.99 | szt 1 | jedn 84.54/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Bajgle klasyczne Smashed 300 g – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 23.30/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Warzywa na patelnię mrożone Hortex XXL 750 g, z bazylią i tymiankiem, z ziołami i papryką, orientalne lub klasyczne – 7,99 zł/szt. przy 2 (było 9,99), miksuj dowolnie",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 7.99 | szt 2 | jedn 10.65/kg mrożonej",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Przecier owocowy 100% Freshona 300 g, wiśnia-jabłko, mango, brzoskwinia, guawa, ananas lub jabłko – 5,49 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 5.49 | szt 1 | jedn 18.30/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Lody z nadzieniem Bon Gelati 900 ml, różne rodzaje – 7,74 zł/szt. przy 2 (1+1 gratis, było 15,49)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 7.74 | szt 2 | jedn 8.60/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Lody w kubku Ben & Jerry's 465 ml, różne rodzaje – 24,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 53.74/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Lody na patyku Bon Gelati 6-pak 6 x 100 ml, różne rodzaje – 12,99 zł/opak. przy 2 (było 16,66)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 12.99 | szt 2 | jedn 21.65/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Lody na patyku Magnum 90–110 ml, classic, la-pistache, almond lub euphoria – 6,65 zł/szt. przy 2 (było 7,49)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 6.65 | szt 2 | jedn 6.65/szt.",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Gwiazda betlejemska czerwona, wys. ok. 32 cm, doniczka 12 cm – 9,99 zł/szt. przy 3 (2+1 gratis, było 14,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 3 | jedn 9.99/szt.",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Gwiazda betlejemska mini czerwona, wys. ok. 12 cm, doniczka 6 cm – 2,99 zł/szt. przy 4 (2+2 gratis, było 5,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 2.99 | szt 4 | jedn 2.99/szt.",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Kaktus bożonarodzeniowy, różne kolory, wys. ok. 22 cm, doniczka 9 cm – 7,99 zł/szt. przy 2 (było 9,99)",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 7.99 | szt 2 | jedn 7.99/szt.",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Gałązka jodła szlachetna, jodła kaukaska, sosna lub mix gałązek, wys. ok. 20 cm – 13,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 13.99 | szt 1 | jedn 13.99/szt.",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Jemioła polska, wys. ok. 20 cm – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 6.99/szt.",
+   "sklep": "L"
+  },
+  {
+   "do": "2026-12-16",
+   "nazwa": "Gwiazda betlejemska maxi czerwona, wys. ok. 42 cm, doniczka 17 cm – 24,99 zł/szt.",
+   "od": "2026-12-14",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 24.99/szt.",
+   "sklep": "L"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kredki, galaretka, lawa lub jajo z niespodzianką do kąpieli Chlapu Chlap 50-140 g, 4 szt., różne rodzaje – 6,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 6.99 | szt 1 | jedn 6.99/opak."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Różdżka do malowania po wodzie Chlapu Chlap 3 x 30 g – 21,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 21.99 | szt 1 | jedn 21.99/opak."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pieluchomajtki Pampers Active Baby Pants rozmiar 5, 11-17 kg, 96 szt., megapaka – 99,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 99.99 | szt 1 | jedn 1.04/pielucha"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pieluchomajtki Pampers Active Baby Pants rozmiar 6, 13-19 kg, 84 szt., megapaka – 99,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 99.99 | szt 1 | jedn 1.19/pielucha"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pieluszki Lupilu Soft & Dry (wszystkie) – drugi, tańszy produkt -40%, mieszaj dowolnie, limit 10 opak. na paragon",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Produkty Oral-B (wszystkie) – drugi, tańszy produkt -50%, mieszaj dowolnie, z aplikacją Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Maszynki do golenia Wilkinson (wszystkie) – drugi, tańszy produkt -50%, mieszaj dowolnie, z aplikacją Lidl Plus",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Dezodorant w sztyfcie dla mężczyzn Old Spice 50 ml, różne rodzaje – 14,59 zł/szt. przy 2 (było 18,49)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 14.59 | szt 2 | jedn 291.80/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Antyperspirant w kulce dla kobiet Garnier Mineral 50 ml, różne rodzaje – 9,99 zł/szt. przy 2 (było 12,99)",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 2 | jedn 199.80/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Podpaski Bella Perfecta XXL maxi blue, rose, blue lub green 26 szt. – 11,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 11.99 | szt 1 | jedn 0.46/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Podpaski Bella Perfecta XXL maxi blue, rose, blue lub green 32 szt. – 11,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 11.99 | szt 1 | jedn 0.37/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mydło w płynie Luksja, opakowanie uzupełniające 900 ml, różne rodzaje – 7,49 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 7.49 | szt 1 | jedn 8.32/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Peeling do twarzy w żelu, serum, żel do mycia twarzy lub tonik Ziaja Witamina C.B3 30-190 ml – 11,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 11.99 | szt 1 | jedn 11.99/opak."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kosmetyki Elseve (wszystkie) – drugi, tańszy produkt -70%, mieszaj dowolnie, z aplikacją Lidl Plus, limit 6 opak. na ofertę",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Maska do włosów Ziaja 350 ml, różne rodzaje – 17,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 17.99 | szt 1 | jedn 51.40/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Peeling, mus lub krem do ciała Ziaja 270 ml, różne rodzaje – 21,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 21.99 | szt 1 | jedn 81.44/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Peeling, mus lub krem do ciała Ziaja 300 ml, różne rodzaje – 21,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 21.99 | szt 1 | jedn 73.30/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Żel pod prysznic Ziaja 500 ml, różne rodzaje – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 19.98/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Szampon do włosów Ziaja 400 ml, różne rodzaje – 12,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 12.99 | szt 1 | jedn 32.48/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mleczko do ciała z pompką Ziaja 400 ml, różne rodzaje – 12,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 12.99 | szt 1 | jedn 32.48/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Skarpetki lub podkolanówki damskie Gabriella Nora, Sana lub Glam 1 para – 16,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 16.99 | szt 1 | jedn 16.99/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Rajstopy wzorzyste Gabriella Velora, Cherie lub Galia 40 DEN 1 para – 24,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 24.99/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Rajstopy Gabriella Stars, Puntina, Supreme lub Microfibra 1 para – 17,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 17.99 | szt 1 | jedn 17.99/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Rajstopy Gabriella Lurex 1 para – 24,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 24.99/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Woda perfumowana dla kobiet lub dla mężczyzn Suddenly/G. Bellini 50 ml, różne rodzaje – 11,99 zł/szt. przy 2 (było 14,99), mieszaj dowolnie",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 11.99 | szt 2 | jedn 239.80/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw prezentowy Gentleman's Set: kosmetyczka, szampon Head & Shoulders, żel pod prysznic i antyperspirant Old Spice, żel do golenia Gillette, 1 zestaw – 69,99 zł/szt.",
+   "od": "2026-11-09",
+   "do": "2026-12-16",
+   "opis": "od 2026-11-09 | cena 69.99 | szt 1 | jedn 69.99/opak."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw z kosmetyczką Gillette Sensor3+: maszynka, ostrza i skarpetki, 1 zestaw – 42,99 zł/szt.",
+   "od": "2026-11-09",
+   "do": "2026-12-16",
+   "opis": "od 2026-11-09 | cena 42.99 | szt 1 | jedn 42.99/opak."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw z kosmetyczką All'Aura: szczotka do włosów i maseczka w płachcie, 1 zestaw – 27,99 zł/szt.",
+   "od": "2026-11-09",
+   "do": "2026-12-16",
+   "opis": "od 2026-11-09 | cena 27.99 | szt 1 | jedn 27.99/opak."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw prezentowy Dove Advanced: dezodorant w sprayu i żel pod prysznic, 1 zestaw – 26,99 zł/szt.",
+   "od": "2026-11-09",
+   "do": "2026-12-16",
+   "opis": "od 2026-11-09 | cena 26.99 | szt 1 | jedn 26.99/opak."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw prezentowy Spectra: pianka do mycia ciała i balsam do ciała, 1 zestaw, różne rodzaje – 29,99 zł/szt.",
+   "od": "2026-11-23",
+   "do": "2026-12-16",
+   "opis": "od 2026-11-23 | cena 29.99 | szt 1 | jedn 29.99/opak."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw prezentowy Pantene: kosmetyczka, szampon, odżywka, olejek i serum, 1 zestaw – 79,99 zł/szt.",
+   "od": "2026-11-09",
+   "do": "2026-12-16",
+   "opis": "od 2026-11-09 | cena 79.99 | szt 1 | jedn 79.99/opak."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zestaw prezentowy dla mężczyzn HiSkin The Perfect Beard: żel 2 w 1, pasta do włosów i brody, szczotka do układania brody, 1 zestaw – 34,99 zł/szt.",
+   "od": "2026-11-30",
+   "do": "2026-12-16",
+   "opis": "od 2026-11-30 | cena 34.99 | szt 1 | jedn 34.99/opak."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Żel pod prysznic The Body Shop 250 ml, różne rodzaje – 29,99 zł/szt.",
+   "od": "2026-11-16",
+   "do": "2026-12-16",
+   "opis": "od 2026-11-16 | cena 29.99 | szt 1 | jedn 119.96/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Koreański krem lub serum do twarzy Skin 627 50 ml, różne rodzaje – 34,99 zł/szt.",
+   "od": "2026-11-30",
+   "do": "2026-12-16",
+   "opis": "od 2026-11-30 | cena 34.99 | szt 1 | jedn 699.80/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Woda toaletowa dla kobiet lub dla mężczyzn Calvin Klein 100 ml, różne rodzaje – 99,99 zł/szt.",
+   "od": "2026-11-09",
+   "do": "2026-12-16",
+   "opis": "od 2026-11-09 | cena 99.99 | szt 1 | jedn 999.90/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kapsułki do prania kolorów Vizir 70 szt. – 54,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 54.99 | szt 1 | jedn 0.79/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Żel do prania kolorów Persil 3,96 l – 59,99 zł/szt., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 59.99 | szt 1 | jedn 15.15/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Proszek do prania kolorów Persil 4,4 kg – 59,99 zł/szt., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 59.99 | szt 1 | jedn 13.64/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płyn do prania Perwoll 3 l, różne rodzaje – 34,99 zł/szt., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 34.99 | szt 1 | jedn 11.66/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Proszek do prania kolorów E 5 kg – 49,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 49.99 | szt 1 | jedn 10.00/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płyn do płukania Doussy XXL sensitive 3 l – 9,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 9.99 | szt 1 | jedn 3.33/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płyn do płukania Silan XXL 2,772 l, różne rodzaje – 24,99 zł/szt., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 9.02/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płyn do płukania Silan XXL 2,86 l, różne rodzaje – 24,99 zł/szt., tylko w wybranych sklepach",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 24.99 | szt 1 | jedn 8.74/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ręczniki papierowe Floralys (wszystkie) – drugi, tańszy produkt -50%, mieszaj dowolnie, z aplikacją Lidl Plus, limit 4 opak. na ofertę",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kapsułki do zmywarki Finish Quantum 111 szt. – 79,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 79.99 | szt 1 | jedn 0.72/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Uniwersalne ścierki na rolce Maxxline 80 szt. – 8,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 8.99 | szt 1 | jedn 0.11/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Worki na śmieci z taśmą Jan Niezbędny flex & strong 35 l XXL 50 szt. – 16,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 16.99 | szt 1 | jedn 0.34/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Worki na śmieci z taśmą Jan Niezbędny flex & strong 60 l XXL 40 szt. – 20,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 20.99 | szt 1 | jedn 0.52/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Papier toaletowy Floralys Premium 4-warstwowy XXL 16 rolek – 23,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 23.99 | szt 1 | jedn 1.50/rolka"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Serwetki z nadrukiem Floralys 3-warstwowe 20 szt., różne rodzaje – 3,99 zł/szt.",
+   "od": "2026-12-14",
+   "do": "2026-12-16",
+   "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 0.20/szt."
   }
  ]
 }
