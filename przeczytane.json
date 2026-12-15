@@ -1,0 +1,21 @@
+[
+ {
+  "sklep": "B",
+  "id": "927e1068-98ea-49a1-bd7a-da95a23e717f",
+  "nazwa": "Codziennie niskie ceny L - oferta od 16.12",
+  "od": "2026-12-16",
+  "do": "2026-12-19",
+  "stron": 95,
+  "ofert": 448,
+  "id_wariant_p": "03bcb6ca-c288-4e7e-a315-62a565571bb0"
+ },
+ {
+  "sklep": "B",
+  "id": "b6e2c33a-45ca-4753-a612-ce37ded27bb3",
+  "nazwa": "Drogeria od 16.12",
+  "od": "2026-12-16",
+  "do": "2026-12-19",
+  "stron": 16,
+  "ofert": 35
+ }
+]

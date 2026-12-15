@@ -24,6 +24,11 @@ for o in json.load(open("oferty.json", encoding="utf-8"))["oferty"]:
     w += ["BEGIN:VEVENT", "UID:" + hashlib.sha1("|".join(k).encode()).hexdigest() + "@gazetki", "DTSTAMP:20260101T000000Z",
           "DTSTART;VALUE=DATE:" + od.strftime("%Y%m%d"), "DTEND;VALUE=DATE:" + (do + d.timedelta(1)).strftime("%Y%m%d"),
           "SUMMARY:" + esc(o["nazwa"]), "DESCRIPTION:" + esc(o["opis"]), "LOCATION:" + LISTY[o["sklep"]], "END:VEVENT"]
+spr = json.load(open("oferty.json", encoding="utf-8")).get("sprawdzono")
+if spr:
+    x = d.date.fromisoformat(spr)
+    w += ["BEGIN:VEVENT", "UID:sprawdzono@gazetki", "DTSTAMP:20260101T000000Z", "DTSTART;VALUE=DATE:" + x.strftime("%Y%m%d"),
+          "DTEND;VALUE=DATE:" + (x + d.timedelta(1)).strftime("%Y%m%d"), "SUMMARY:Sprawdzono gazetki", "LOCATION:sprawdzono", "END:VEVENT"]
 w.append("END:VCALENDAR")
 open("gazetki.ics", "w", encoding="utf-8", newline="").write("\r\n".join(map(zlam, w)) + "\r\n")
 print("ofert:", len(widziane))
