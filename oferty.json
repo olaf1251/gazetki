@@ -1,4 +1,5 @@
 {
+ "sprawdzono": "2026-12-15",
  "oferty": [
   {
    "sklep": "B",
@@ -3509,13 +3510,6 @@
   },
   {
    "sklep": "B",
-   "nazwa": "Masło ekstra z Polskiej Mleczarni lub Polmlek 200 g – 1,99 zł/szt. przy 3 (było 5,99), z kartą, mieszaj dowolnie, limit dzienny 3 szt. na kartę",
-   "od": "2026-12-14",
-   "do": "2026-12-14",
-   "opis": "od 2026-12-14 | cena 1.99 | szt 3 | jedn 9.95/kg"
-  },
-  {
-   "sklep": "B",
    "nazwa": "Pomarańcze deserowe na wagę – 2,99 zł/kg, z aplikacją, limit łączny 2 kg na konto",
    "od": "2026-12-14",
    "do": "2026-12-15",
@@ -3555,13 +3549,6 @@
    "od": "2026-12-14",
    "do": "2026-12-19",
    "opis": "od 2026-12-14 | cena 5.99 | szt 4 | jedn 3.42/l"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Owoce w puszkach Nasza Spiżarnia (wszystkie) – drugi za 1 zł, drugi tańszy produkt za 1 zł, mieszaj dowolnie, z kartą, limit dzienny 3 szt. za 1 zł na kartę",
-   "od": "2026-12-14",
-   "do": "2026-12-14",
-   "opis": "od 2026-12-14"
   },
   {
    "sklep": "B",
@@ -7408,13 +7395,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Masło 82% Pilos Mleczna Krowa 200 g – 1,99 zł/szt. przy 3 (było 4,99), z kuponem Lidl Plus, tylko w poniedziałek",
-   "od": "2026-12-14",
-   "do": "2026-12-14",
-   "opis": "od 2026-12-14 | cena 1.99 | szt 3 | jedn 9.95/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Słodycze Kinder (wszystkie) – 2+1 za grosz",
    "od": "2026-12-14",
    "do": "2026-12-16",
@@ -7440,13 +7420,6 @@
    "od": "2026-12-14",
    "do": "2026-12-16",
    "opis": "od 2026-12-14 | cena 1.99 | szt 1 | jedn 19.90/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Masło 82% Pilos Mleczna Krowa 200 g – 1,99 zł/szt. przy 3 (było 4,99), z kuponem Lidl Plus, limit 3 opak. na kupon, tylko w poniedziałek",
-   "od": "2026-12-14",
-   "do": "2026-12-14",
-   "opis": "od 2026-12-14 | cena 1.99 | szt 3 | jedn 9.95/kg"
   },
   {
    "sklep": "L",
@@ -7614,13 +7587,6 @@
    "nazwa": "Śledzie Nautica (wszystkie) – drugi, tańszy produkt -50%, miksuj dowolnie, z kuponem Lidl Plus, limit 4 opak. na kupon",
    "od": "2026-12-14",
    "opis": "od 2026-12-14",
-   "sklep": "L"
-  },
-  {
-   "do": "2026-12-14",
-   "nazwa": "Krem do smarowania Nutella 350 g – 9,50 zł/szt. przy 2 (1+1 gratis, było 18,99), z kuponem Lidl Plus, limit 3 opak. gratis na kupon",
-   "od": "2026-12-14",
-   "opis": "od 2026-12-14 | cena 9.50 | szt 2 | jedn 27.13/kg",
    "sklep": "L"
   },
   {
@@ -10128,6 +10094,1028 @@
    "od": "2026-12-14",
    "do": "2026-12-16",
    "opis": "od 2026-12-14 | cena 3.99 | szt 1 | jedn 0.20/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka Delicje Szampańskie o smaku pomarańczowym 147 g – 4,99 zł/szt. (było 5,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 33.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka Delicje Szampańskie o smaku pomarańczowym 147 g – 4,99 zł/szt. (było 5,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 33.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka Pieguski z czekoladą Milka 135 g – 5,99 zł/szt. (było 6,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.99 | szt 1 | jedn 44.37/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka kruche Marmoladki z nadzieniem wiśniowym Sondey 300 g – 4,69 zł/szt. (było 5,19)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.69 | szt 1 | jedn 15.63/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastka kruche z kawałkami czekolady Sondey 225 g – 5,79 zł/szt. (było 6,89)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.79 | szt 1 | jedn 25.73/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Herbatniki Maltanki w polewie kakaowej Krakuski 80 g – 2,79 zł/szt. (było 3,29)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.79 | szt 1 | jedn 34.88/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Markizy o smaku czekoladowym Hit 220 g – 4,99 zł/szt. (było 5,59)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 22.68/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Herbatniki maślane z czekoladą mleczną Sondey 125 g – 5,99 zł/szt. (było 7,95)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.99 | szt 1 | jedn 47.92/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser gouda w plastrach XXL Pilos 500 g – 11,99 zł/szt. (było 13,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 11.99 | szt 1 | jedn 23.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser Carski w plastrach w opakowaniu typu koperta Pilos 130 g – 3,99 zł/szt. (było 4,32)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 30.69/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser w plastrach edam lub gouda Pilos 150 g – 4,49 zł/szt. (było 4,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.49 | szt 1 | jedn 29.93/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser gouda w plastrach Pilos 300 g – 8,49 zł/szt. (było 9,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 8.49 | szt 1 | jedn 28.30/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser Carski w plastrach Pilos 300 g – 8,99 zł/szt. (było 10,79)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 8.99 | szt 1 | jedn 29.97/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser salami w plastrach Pilos 300 g – 8,99 zł/szt. (było 9,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 8.99 | szt 1 | jedn 29.97/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser tylżycki w plastrach Pilos 300 g – 8,99 zł/szt. (było 9,97)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 8.99 | szt 1 | jedn 29.97/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser Carski w plastrach XXL Pilos 500 g – 11,99 zł/szt. (było 13,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 11.99 | szt 1 | jedn 23.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser gouda w plastrach XXL Pilos 500 g – 11,99 zł/szt. (było 13,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 11.99 | szt 1 | jedn 23.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ser gouda w plastrach XXL Pilos 1 kg – 22,99 zł/szt. (było 29,89)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 22.99 | szt 1 | jedn 22.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój wysokobiałkowy czekoladowy lub waniliowy Pilos 350 g/330 ml – 3,99 zł/szt. (było 4,99), tylko w wybranych sklepach",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 12.09/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój wysokobiałkowy czekoladowy Pilos 350 g/330 ml – 3,99 zł/szt. (było 4,99), tylko w wybranych sklepach",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 12.09/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój wysokobiałkowy Pilos różne rodzaje 350 g/330 ml – 4,49 zł/szt. (było 4,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.49 | szt 1 | jedn 13.61/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pełnowartościowy posiłek w butelce Tasty różne rodzaje 500 ml – 7,99 zł/szt. (było 9,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 7.99 | szt 1 | jedn 15.98/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Deser twarogowy wysokobiałkowy Pilos różne rodzaje 125 g – 3,39 zł/szt. (było 3,49)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.39 | szt 1 | jedn 27.12/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Jogurt owocowy wysokobiałkowy Pilos różne rodzaje 200 g – 2,99 zł/szt. (było 3,49)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.99 | szt 1 | jedn 14.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Deser mleczno-ryżowy wysokobiałkowy Pilos różne rodzaje 200 g – 3,19 zł/szt. (było 3,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.19 | szt 1 | jedn 15.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kaszka wysokobiałkowa Pilos różne rodzaje 200 g – 3,39 zł/szt. (było 3,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.39 | szt 1 | jedn 16.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pudding wysokobiałkowy Pilos różne rodzaje 200 g – 3,39 zł/szt. (było 4,35)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.39 | szt 1 | jedn 16.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój owsiany BIO Vemondo 1 l – 3,99 zł/szt. (było 4,49), tylko w wybranych sklepach",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 3.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój owsiany BIO Vemondo 1 l – 3,99 zł/szt. (było 4,49), tylko w wybranych sklepach",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 3.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój kokosowy BIO bez dodatku cukrów Vemondo 1 l – 4,99 zł/szt. (było 6,19)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 4.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój migdałowy BIO bez dodatku cukrów Vemondo 1 l – 4,99 zł/szt. (było 6,19)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 4.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój sojowy BIO bez dodatku cukrów Vemondo 1 l – 3,99 zł/szt. (było 4,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 3.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój owsiany kakaowy BIO Vemondo 1 l – 4,99 zł/szt. (było 6,49)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 4.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój roślinny Barista kokos, owies lub migdał Alpro 750 ml – 7,99 zł/szt. (było 9,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 7.99 | szt 1 | jedn 10.65/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna Słynne MR 500 g – 5,79 zł/szt. (było 5,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.79 | szt 1 | jedn 11.58/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mix tłuszczowy do smarowania klasyczny Finuu 200 g – 7,29 zł/szt. (było 7,49)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 7.29 | szt 1 | jedn 36.45/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płatki kukurydziane Crownfield 500 g – 4,49 zł/szt. (było 4,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.49 | szt 1 | jedn 8.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój owocowy Kubuś Play 400 ml – 2,39 zł/szt. (było 2,49), + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.39 | szt 1 | jedn 5.98/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płyn do prania Perwoll różne rodzaje 2 l – 32,99 zł/szt. (było 34,99)",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 32.99 | szt 1 | jedn 16.50/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Croissant maślany 60 g – 1,59 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 1.59 | szt 1 | jedn 26.50/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Croissant maślany 60 g – 1,59 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 1.59 | szt 1 | jedn 26.50/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ciastko pain au chocolate z czekoladą 70 g – 2,39 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.39 | szt 1 | jedn 34.14/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Hot dog 100 g – 2,79 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.79 | szt 1 | jedn 27.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pizza z pieca kamiennego Chef Select 400 g, 4 sery, capricciosa lub z kurczakiem – 9,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 9.99 | szt 1 | jedn 24.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pierogi Chef Select 400 g, ruskie, z serem, z mięsem, ze szpinakiem i serem lub z serem i jagodami – 5,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.99 | szt 1 | jedn 14.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zapiekanka z mozzarellą i pieczarkami Chef Select 235 g – 4,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.49 | szt 1 | jedn 19.11/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Lasagne po bolońsku Chef Select 1 kg – 14,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 14.99 | szt 1 | jedn 14.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kotlet mielony z purée ziemniaczanym i buraczkami lub kotlet drobiowy z purée ziemniaczanym i marchewką z groszkiem Chef Select 400 g – 8,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 8.99 | szt 1 | jedn 22.48/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kotlet de volaille z purée ziemniaczanym i marchewką z groszkiem lub kotlet schabowy z purée ziemniaczanym i kapustą zasmażaną Chef Select 400 g – 9,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 9.49 | szt 1 | jedn 23.73/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pierogi Chef Select 400 g, ruskie, z serem, z mięsem, ze szpinakiem i serem lub z serem i jagodami – 5,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.99 | szt 1 | jedn 14.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pizza z pieca kamiennego Chef Select 400 g, 4 sery, capricciosa lub z kurczakiem – 9,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 9.99 | szt 1 | jedn 24.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok 100% jabłko Solevita 1 l – 2,49 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.49 | szt 1 | jedn 2.49/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok 100% pomarańcza Solevita 1 l – 3,99 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 3.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok 100% pomarańcza Solevita 1 l – 3,99 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 3.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok 100% jabłko Solevita 1 l – 2,49 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.49 | szt 1 | jedn 2.49/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok multiwitamina Solevita 1 l – 3,79 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.79 | szt 1 | jedn 3.79/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Nektar z czerwonych grejpfrutów Solevita 1 l – 3,29 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.29 | szt 1 | jedn 3.29/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Nektar owocowo-warzywny Solevita 1 l, różne rodzaje – 2,49 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.49 | szt 1 | jedn 2.49/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój Ice Tea Freeway 1,5 l, różne rodzaje – 2,99 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.99 | szt 1 | jedn 1.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Nektar jabłkowy Solevita 1,5 l – 2,49 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.49 | szt 1 | jedn 1.66/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok 100% tłoczony z jabłek Solevita 3 l – 9,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 9.99 | szt 1 | jedn 3.33/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój Ice Tea Lipton 1,5 l, cytryna, brzoskwinia lub zielona – 5,49 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.49 | szt 1 | jedn 3.66/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój owocowy Tymbark 2 l, różne rodzaje – 3,49 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.49 | szt 1 | jedn 1.75/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój Ice Tea Lipton 1,5 l, różne rodzaje – 5,49 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.49 | szt 1 | jedn 3.66/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój Dr Witt 1 l, różne rodzaje – 4,49 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.49 | szt 1 | jedn 4.49/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok 100% jabłko Tymbark 1 l – 4,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 4.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok 100% pomarańcza Tymbark 1 l – 7,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 7.49 | szt 1 | jedn 7.49/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Napój Tropical Duo Hortex 1 l, różne rodzaje – 2,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.99 | szt 1 | jedn 2.99/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Sok 100% Kubuś 300 ml, różne rodzaje – 2,49 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.49 | szt 1 | jedn 8.30/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Woda witaminowa Oshee 555 ml, różne rodzaje – 3,79 zł/szt., + kaucja 0,50 zł",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.79 | szt 1 | jedn 6.83/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ketchup Pudliszki 480 g, łagodny lub pikantny – 5,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.99 | szt 1 | jedn 12.48/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ketchup łagodny lub pikantny Pudliszki 480 g – 5,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.99 | szt 1 | jedn 12.48/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ketchup łagodny lub pikantny XXL Pudliszki 990 g – 8,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 8.99 | szt 1 | jedn 9.08/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ketchup łagodny lub pikantny Kotlin 450 g – 4,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 11.09/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ketchup bez dodatku cukru łagodny lub pikantny Kotlin 420 g – 4,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 11.88/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ketchup łagodny lub pikantny Kania 560 g – 3,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.49 | szt 1 | jedn 6.23/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Majonez dekoracyjny Winiary 400 ml – 7,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 7.99 | szt 1 | jedn 19.98/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Majonez klasyczny z żółtkami jaj od kur z wolnego wybiegu Kania 400 ml – 4,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 12.48/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kapsułki do prania kolorowych tkanin XL Vizir 38 szt. – 39,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 39.99 | szt 1 | jedn 1.05/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płyn do płukania Lenor 987 ml, różne rodzaje – 16,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 16.49 | szt 1 | jedn 16.71/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płyn do płukania Lenor 1,239 l, różne rodzaje – 16,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 16.49 | szt 1 | jedn 13.31/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kapsułki do prania XXL Mill 50 szt., różne rodzaje – 39,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 39.99 | szt 1 | jedn 0.80/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kapsułki do prania kolorowych tkanin XL Vizir 38 szt. – 39,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 39.99 | szt 1 | jedn 1.05/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kapsułki do prania kolorowych tkanin Ariel 38 szt. – 49,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 49.99 | szt 1 | jedn 1.32/szt."
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Żel do prania XL Persil 2,475 l, różne rodzaje – 49,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 49.99 | szt 1 | jedn 20.20/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Proszek do prania XL Persil 2,475 kg, różne rodzaje – 49,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 49.99 | szt 1 | jedn 20.20/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Proszek do prania XL Persil 2,75 kg, różne rodzaje – 49,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 49.99 | szt 1 | jedn 18.18/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Proszek do prania XL Vizir 2,75 kg, różne rodzaje – 42,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 42.99 | szt 1 | jedn 15.63/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Oliwa z oliwek Chania Kritis CHOG Deluxe 500 ml – 24,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 24.99 | szt 1 | jedn 49.98/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Włoska oliwa z oliwek Deluxe 500 ml – 25,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 25.99 | szt 1 | jedn 51.98/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna Kasia 250 g – 3,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.49 | szt 1 | jedn 13.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna Joasia Vita d'Or 250 g – 1,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 1.99 | szt 1 | jedn 7.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna Classic Rama 400 g – 7,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 7.49 | szt 1 | jedn 18.73/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna Original Flora 400 g – 8,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 8.49 | szt 1 | jedn 21.23/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna de Luxe Smakowita 400 g – 5,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.49 | szt 1 | jedn 13.73/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna Maślany Smak Smakowita 450 g – 4,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 11.09/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna Wyśmienita Vita d'Or 500 g – 3,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.49 | szt 1 | jedn 6.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Margaryna Delma 500 g – 4,79 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.79 | szt 1 | jedn 9.58/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mąka pszenna tortowa typ 450 Belbake 1 kg – 1,69 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 1.69 | szt 1 | jedn 1.69/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mąka orkiszowa typ 630 lub pełnoziarnista Belbake 1 kg – 4,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 4.99/kg orkiszowej"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mąka Szymanowska pszenna typ 480 Polskie Młyny 1,2 kg – 3,59 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.59 | szt 1 | jedn 2.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Skrobia ziemniaczana Belbake 1 kg – 5,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 5.49 | szt 1 | jedn 5.49/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mąka pszenna tortowa typ 450 Belbake 1 kg – 1,69 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 1.69 | szt 1 | jedn 1.69/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mąka pszenna luksusowa typ 550 Belbake 1 kg – 1,79 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 1.79 | szt 1 | jedn 1.79/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron spaghetti z pszenicy durum Combino 500 g – 2,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.49 | szt 1 | jedn 4.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron orzo z pszenicy durum Combino 500 g – 3,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 7.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron spaghetti z pszenicy durum Combino 500 g – 2,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.49 | szt 1 | jedn 4.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron pipe rigate z pszenicy durum Combino 500 g – 3,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.49 | szt 1 | jedn 6.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron mini fusilli express z pszenicy durum Combino 500 g – 3,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.49 | szt 1 | jedn 6.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron lasagne z pszenicy durum Combino 500 g – 4,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 9.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron bez glutenu fusilli, penne lub spaghetti Combino 500 g – 3,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 7.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron fusilli z pszenicy durum Combino 500 g – 2,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.99 | szt 1 | jedn 5.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron penne rigate z pszenicy durum Combino 500 g – 2,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.99 | szt 1 | jedn 5.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron gniazdka anielski włos z pszenicy durum Combino 250 g – 2,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.99 | szt 1 | jedn 11.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron spaghetti z pszenicy durum Combino 500 g – 2,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.49 | szt 1 | jedn 4.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ryż biały długoziarnisty Kuchnia Lidla 4 x 150 g – 2,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.99 | szt 1 | jedn 4.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron bez glutenu Combino spaghetti, fusilli lub penne 500 g – 3,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 7.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron spaghetti Barilla 1 kg – 9,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 9.99 | szt 1 | jedn 9.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron świderki Combino 1 kg – 3,79 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.79 | szt 1 | jedn 3.79/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron tradycyjny z Ludwina 4-jajeczny Polmak 250 g – 3,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 15.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron 100% warzywny Combino fusilli lub penne 250 g – 4,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 19.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron pióra Lubella 400 g – 4,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.49 | szt 1 | jedn 11.23/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron spaghetti Lubella 400 g – 4,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.49 | szt 1 | jedn 11.23/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Makaron krajanka 5-jajeczna Lubella 400 g – 4,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.99 | szt 1 | jedn 12.48/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ręcznik papierowy 2-warstwowy big size Floralys 1 rolka, 500 listków – 9,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 9.99 | szt 1 | jedn 9.99/rolka"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Papier toaletowy rumiankowy 3-warstwowy Floralys 8 rolek, 150 listków – 7,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 7.99 | szt 1 | jedn 1.00/rolka"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Papier toaletowy nawilżany dla dzieci Floralys 60 szt., różne rodzaje – 3,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 3.99 | szt 1 | jedn 0.07/chusteczka"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ręcznik papierowy 2-warstwowy big size Floralys 1 rolka, 500 listków – 9,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 9.99 | szt 1 | jedn 9.99/rolka"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ręcznik papierowy 3-warstwowy Big & Strong Floralys 1 rolka, 350 listków – 9,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 9.99 | szt 1 | jedn 9.99/rolka"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Ręcznik papierowy 3-warstwowy Velvet Turbo 1 rolka, 340 listków – 12,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 12.99 | szt 1 | jedn 12.99/rolka"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mleko następne po 6. miesiącu Bebilon Advance Pronutra 2, 3, 4 lub 5 Nutricia 1000 g – 67,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 67.99 | szt 1 | jedn 67.99/kg modyfikowanego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mleko Bebiko 2, 2R, 3, 3R, 4 lub 5 Nutricia 550 g – 32,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 32.99 | szt 1 | jedn 59.98/kg modyfikowanego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mleko następne po 6. miesiącu Bio Combiotik 2 Hipp 550 g – 38,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 38.99 | szt 1 | jedn 70.89/kg modyfikowanego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mleko następne po 6. miesiącu Bebilon Advance Pronutra 2, 3, 4 lub 5 Nutricia 1000 g – 67,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 67.99 | szt 1 | jedn 67.99/kg modyfikowanego"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Mus owocowy BoboVita 100 g, różne rodzaje – 4,89 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.89 | szt 1 | jedn 48.90/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Kaszka mleczno-ryżowa Nestlé 230 g, różne rodzaje – 8,69 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 8.69 | szt 1 | jedn 37.78/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Danie lub zupka dla niemowląt BoboVita 200 g, różne rodzaje – 4,79 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 4.79 | szt 1 | jedn 23.95/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Danie lub zupka dla juniora Gerber 250 g, różne rodzaje – 6,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 6.49 | szt 1 | jedn 25.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Zupka BIO dla juniora Hipp 250 g, różne rodzaje – 6,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 6.99 | szt 1 | jedn 27.96/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Batonik owocowy BIO Lupilu banan-jabłko-aronia 25 g – 2,29 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 2.29 | szt 1 | jedn 91.60/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pieluszki Premium Lupilu rozmiar 1, 2-5 kg, 26 szt. – 9,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 9.99 | szt 1 | jedn 0.38/pielucha"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płatki czekoladowe Psi Patrol w kształcie kostek i piesków Crownfield 750 g – 9,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 9.99 | szt 1 | jedn 13.32/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płatki śniadaniowe Nestlé KitKat lub Lion Triple Crunchy 350 g – 12,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 12.49 | szt 1 | jedn 35.69/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płatki kukurydziane Corn Flakes XXL Nestlé 800 g – 15,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 15.99 | szt 1 | jedn 19.99/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płatki śniadaniowe XXL Crownfield Choco Kulki, Choco Muszelki, Choco Cookies, Cinni Bits, Duo Kulki, Miodowe Ringos lub Goldini 500 g – 6,49 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 6.49 | szt 1 | jedn 12.98/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Płatki śniadaniowe XXL Nestlé Nesquik, Chocapic, Cheerios, Cookie Crisp, Lion lub Cini Minis 600 g – 15,99 zł/szt.",
+   "od": "2026-12-13",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-13 | cena 15.99 | szt 1 | jedn 26.65/kg"
   }
  ]
 }
