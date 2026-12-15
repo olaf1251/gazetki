@@ -35,5 +35,15 @@
   "do": "2026-12-19",
   "stron": 5,
   "ofert": 12
+ },
+ {
+  "sklep": "B",
+  "id": "4bd9f4b4-df59-4957-949f-558205073376",
+  "nazwa": "Codziennie niskie ceny L - oferta od 14.12",
+  "od": "2026-12-14",
+  "do": "2026-12-19",
+  "stron": 105,
+  "ofert": 552,
+  "id_wariant_p": "055ed7c4-c9b0-4293-a232-5b9cb48382b0"
  }
 ]
