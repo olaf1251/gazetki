@@ -1,0 +1,55 @@
+{
+  "sprawdzono": "2026-12-17",
+  "oferty": [
+    {
+      "produkt": "tabletki do zmywarki",
+      "sklep": "Media Expert",
+      "nazwa": "Finish Powerball Ultimate All in 1 Lemon 120 szt.",
+      "cena": 69.99,
+      "dostawa": 0,
+      "ilosc": 120,
+      "jednostka": "szt",
+      "link": "https://www.mediaexpert.pl/supermarket/srodki-czystosci/tabletki-do-zmywarek/kapsulki-do-zmywarki-finish-powerball-ultimate-all-in-1-lemon-120-szt"
+    },
+    {
+      "produkt": "sól do zmiękczacza",
+      "sklep": "Erli",
+      "nazwa": "Sól w tabletkach do zmiękczaczy wody Ciech/Qemetica 25 kg",
+      "cena": 38.90,
+      "dostawa": 49.99,
+      "ilosc": 25,
+      "jednostka": "kg",
+      "link": "https://erli.pl/produkt/sol-w-tabletkach-do-zmiekczaczy-wody-ciech-25-kg-xl-qemetica-tabletki-solne,310788239"
+    },
+    {
+      "produkt": "sól do zmiękczacza",
+      "sklep": "Castorama",
+      "nazwa": "Tabletki solne 25 kg",
+      "cena": 38.98,
+      "dostawa": 0,
+      "ilosc": 25,
+      "jednostka": "kg",
+      "link": "https://www.castorama.pl/tabletki-solne-25-kg/5906508403501_CAPL.prd"
+    },
+    {
+      "produkt": "sól do zmiękczacza",
+      "sklep": "Leroy Merlin",
+      "nazwa": "Sól tabletkowa do zmiękczacza wody 25 kg I&KK",
+      "cena": 38.99,
+      "dostawa": 0,
+      "ilosc": 25,
+      "jednostka": "kg",
+      "link": "https://www.leroymerlin.pl/produkty/sol-tabletkowa-do-zmiekczacza-wody-25-kg-i-kk-79213945.html"
+    },
+    {
+      "produkt": "sól do zmiękczacza",
+      "sklep": "OBI",
+      "nazwa": "Sól tabletkowana do zmiękczacza wody 25 kg",
+      "cena": 44.99,
+      "dostawa": 0,
+      "ilosc": 25,
+      "jednostka": "kg",
+      "link": "https://www.obi.pl/produkt/sol-tabletkowana-do-zmiekczacza-wody-25-kg/3876549/"
+    }
+  ]
+}
