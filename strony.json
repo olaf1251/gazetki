@@ -3484,5 +3484,40 @@
   "ofert_zapisanych": 0,
   "strona": 123,
   "uwagi": "Strona informacyjna: system kaucyjny, zwrot 50 gr za butelkę/puszkę z logo i 10 gr bez logo, bez ofert produktowych."
+ },
+ {
+  "gazetka": "c48caea2-9483-4fd8-909f-bece14d7c3ef",
+  "strona": 1,
+  "ofert_widocznych": 10,
+  "ofert_zapisanych": 10,
+  "uwagi": "Tani weekend 18.12-19.12, strona 1. Limit dzienny 3 szt. z rabatem przypisany do wędzonych łososi Marinero (tekst pod tą kolumną); przy wędlinach paczkowanych limitu nie wydrukowano."
+ },
+ {
+  "gazetka": "c48caea2-9483-4fd8-909f-bece14d7c3ef",
+  "strona": 2,
+  "ofert_widocznych": 16,
+  "ofert_zapisanych": 16,
+  "uwagi": "Tani weekend 18.12-19.12, strona 2. Margaryna Kasia: wydrukowana cena jednostkowa 7,16 zł/kg nie zgadza się z ceną 4,99 zł i 1+1 gratis (średnio 2,50 zł/szt., 9,98 zł/kg); zapisano wg ceny i warunku."
+ },
+ {
+  "gazetka": "c48caea2-9483-4fd8-909f-bece14d7c3ef",
+  "strona": 3,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Tani weekend 18.12-19.12: wszystkie mandarynki minimum 50% taniej, bez konkretnej ceny."
+ },
+ {
+  "gazetka": "c48caea2-9483-4fd8-909f-bece14d7c3ef",
+  "strona": 4,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Voucher 75 zł tylko w piątek 18.12 przy zakupach za min. 399 zł, do wykorzystania w niedzielę 20.12 przy zakupach za min. 399 zł."
+ },
+ {
+  "gazetka": "c48caea2-9483-4fd8-909f-bece14d7c3ef",
+  "strona": 5,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Strona informacyjna: godziny otwarcia 19.12 do co najmniej 23:30 i 20.12 do co najmniej 23:00, bez ofert produktowych."
  }
 ]

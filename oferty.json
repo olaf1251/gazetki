@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-17",
+ "sprawdzono": "2026-12-18",
  "oferty": [
   {
    "sklep": "B",
@@ -42,20 +42,6 @@
    "od": "2026-12-16",
    "do": "2026-12-19",
    "opis": "od 2026-12-16"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Cukierki na wagę wszystkie – kup min. 1 kg i zapłać 50% taniej, z kartą lub aplikacją, limit 2 kg",
-   "od": "2026-12-17",
-   "do": "2026-12-17",
-   "opis": "od 2026-12-17"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Kukurydza słodka Nasza Spiżarnia 340 g/285 g – 2+2 gratis (było 3,99 zł/szt.), z kartą lub aplikacją, limit 2",
-   "od": "2026-12-17",
-   "do": "2026-12-17",
-   "opis": "od 2026-12-17 | cena 2.00 | szt 4 | jedn 7.00/kg"
   },
   {
    "sklep": "B",
@@ -119,13 +105,6 @@
    "od": "2026-12-18",
    "do": "2026-12-19",
    "opis": "od 2026-12-18 | cena 1.99 | szt 3 | jedn 9.95/kg"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Masło Ekstra z Polskiej Mleczarni lub Masło ekstra Polmlek 200 g – 2,99 zł/szt. przy 3 (było 5,99), z kartą lub aplikacją, limit 9",
-   "od": "2026-12-16",
-   "do": "2026-12-17",
-   "opis": "od 2026-12-16 | cena 2.99 | szt 3 | jedn 14.95/kg"
   },
   {
    "sklep": "B",
@@ -3451,13 +3430,6 @@
    "od": "2026-12-14",
    "do": "2026-12-19",
    "opis": "od 2026-12-14 | cena 5.99 | szt 4 | jedn 3.42/l"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Masło ekstra z Polskiej Mleczarni lub Polmlek 200 g – 2,99 zł/szt. przy 3 (było 5,99), z kartą, mieszaj dowolnie, limit dzienny 9 szt. na kartę",
-   "od": "2026-12-15",
-   "do": "2026-12-17",
-   "opis": "od 2026-12-15 | cena 2.99 | szt 3 | jedn 14.95/kg"
   },
   {
    "sklep": "B",
@@ -8249,13 +8221,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Kawy Lavazza (wszystkie) – drugi, tańszy produkt -60%, z kuponem Lidl Plus",
-   "od": "2026-12-17",
-   "do": "2026-12-17",
-   "opis": "od 2026-12-17"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Masło ekstra Pilos 82% 200 g – 1,99 zł/szt. przy 3 (było 4,99), z kuponem Lidl Plus",
    "od": "2026-12-18",
    "do": "2026-12-20",
@@ -8337,13 +8302,6 @@
    "od": "2026-12-19",
    "do": "2026-12-19",
    "opis": "od 2026-12-19 | cena 7.99 | szt 1 | jedn 15.98/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Kawy Lavazza (wszystkie) – drugi, tańszy produkt -60%, mieszaj dowolnie, z kuponem Lidl Plus, limit 4 opak. na kupon",
-   "od": "2026-12-17",
-   "do": "2026-12-17",
-   "opis": "od 2026-12-17"
   },
   {
    "sklep": "L",
@@ -11109,6 +11067,202 @@
    "od": "2026-12-01",
    "opis": "od 2026-12-01",
    "sklep": "L"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Banany na wagę – 2,99 zł/kg (było 6,99), z aplikacją, limit 2 kg",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 2.99 | szt 1 | jedn 2.99/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Pomidory na gałązce na wagę – 7,99 zł/kg (było 12,99)",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 7.99 | szt 1 | jedn 7.99/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Jaja z chowu ściółkowego Moja Kurka rozmiar M 30 szt. – 14,99 zł/opak.",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 14.99 | szt 1 | jedn 0.50/szt."
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Schab wieprzowy bez kości pakowany próżniowo Kraina Mięs – 7,99 zł/kg (było 15,95), z kartą lub aplikacją, limit dzienny 5 kg, tylko w sklepach bez lady tradycyjnej",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 7.99 | szt 1 | jedn 7.99/kg mięsa"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Szynka wieprzowa bez kości – 11,99 zł/kg (było 18,99), tylko w sklepach z ladą tradycyjną",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 11.99 | szt 1 | jedn 11.99/kg mięsa"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Łopatka wieprzowa bez kości pakowana próżniowo Kraina Mięs – 7,99 zł/kg (było 13,49), z kartą lub aplikacją, limit dzienny 5 kg, tylko w sklepach bez lady tradycyjnej",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 7.99 | szt 1 | jedn 7.99/kg mięsa"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Płat ze skórą z karpia świeżego Marinero – zwrot 100% wartości na voucher przy zakupie produktów za min. 99 zł, z kartą lub aplikacją, limit dzienny 1 kg, voucher do wykorzystania 30.12-31.12.2026 przy zakupach za min. wartość vouchera + 1 zł",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Wędliny paczkowane Kraina Wędlin wszystkie – 2+1 gratis, najtańszy produkt gratis, mieszaj dowolnie, z kartą lub aplikacją",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Łososie wędzone Marinero wszystkie – drugi 60% taniej, drugi tańszy produkt 60% taniej, mieszaj dowolnie, z kartą lub aplikacją, limit dzienny 3 szt. z rabatem",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Filety śledziowe wiejskie w oleju Marinero 600 g/474 g – 9,00 zł/szt. przy 2, 1+1 gratis (było 17,99), z kartą lub aplikacją, limit dzienny 2 szt. gratis",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 9.00 | szt 2 | jedn 18.98/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Masło Ekstra z Polskiej Mleczarni lub Masło ekstra Polmlek 200 g – 1,99 zł/szt. przy 3 (było 5,99), z kartą lub aplikacją, limit 3",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 1.99 | szt 3 | jedn 9.95/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Margaryna Kasia 250 g – 2,50 zł/szt. przy 2, 1+1 gratis (było 4,99), z kartą lub aplikacją, limit dzienny 3 szt. gratis",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 2.50 | szt 2 | jedn 9.98/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Praliny Raffaello 150 g – 11,99 zł/szt. przy 2 (było 19,99), z kartą lub aplikacją, limit dzienny 6",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 11.99 | szt 2 | jedn 79.93/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Czekoladki Merci 210 g-250 g, różne rodzaje – drugi za 8 zł przy 2 (było 23,99), mieszaj dowolnie",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 16.00 | szt 2 | jedn 16.00/szt."
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Czekolady Wedel wszystkie – 2+1 gratis, najtańszy produkt gratis, mieszaj dowolnie",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Miody wszystkie – drugi 50% taniej, drugi tańszy produkt 50% taniej, mieszaj dowolnie",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Krem do smarowania Nutella – drugi 50% taniej, drugi tańszy produkt 50% taniej, mieszaj dowolnie",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Frytki karbowane Mr. Potato 1 kg – 5,99 zł/szt. przy 2, 1+1 gratis (było 11,99), z kartą lub aplikacją, limit dzienny 2 szt. gratis",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 5.99 | szt 2 | jedn 5.99/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Napój gazowany Coca-Cola, Coca-Cola Zero Sugar, Cola zero-zero, Sprite, Sprite Zero lub Fanta 1,75 l – 5,99 zł/szt. przy 4 (było 9,59), + kaucja",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 5.99 | szt 4 | jedn 3.42/l"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Napój gazowany Dzik Zero 1,5 l, cola-lemon lub orange – 4,00 zł/szt. przy 2, 1+1 gratis (było 7,99), mieszaj dowolnie, limit dzienny 6 szt. gratis na paragon",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18 | cena 4.00 | szt 2 | jedn 2.66/l"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Produkty Eden wszystkie – 2+2 gratis, 2 najtańsze produkty gratis, mieszaj dowolnie, z kartą lub aplikacją, limit dzienny 4 szt. gratis",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Produkty Persil wszystkie – drugi za 1 zł przy 2, drugi tańszy produkt za 1 zł, mieszaj dowolnie, z kartą lub aplikacją, limit dzienny 2 szt. za 1 zł",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Piernik choinka lub gwiazdka 160 g-200 g – drugi za 1 zł przy 2, drugi tańszy produkt za 1 zł",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Zestawy kosmetyczne wszystkie – 1+1 gratis, tańszy produkt gratis, mieszaj dowolnie, z kartą lub aplikacją, limit dzienny 2 szt. gratis",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Perfumy, wody toaletowe i perfumowane wszystkie – 1+1 gratis, tańszy produkt gratis, mieszaj dowolnie, z kartą lub aplikacją, limit dzienny 2 szt. gratis",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Znicze Choinka wszystkie – 2+2 gratis, 2 najtańsze produkty gratis, mieszaj dowolnie, z kartą lub aplikacją, limit dzienny 4 szt. gratis",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Mandarynki wszystkie – minimum 50% taniej",
+   "od": "2026-12-18",
+   "do": "2026-12-19",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Voucher 75 zł – przy jednorazowych zakupach za min. 399 zł w piątek 18.12, do wykorzystania w niedzielę 20.12 przy jednorazowych zakupach za min. 399 zł, limit 1 voucher na transakcję",
+   "od": "2026-12-18",
+   "do": "2026-12-18",
+   "opis": "od 2026-12-18"
   }
  ]
 }

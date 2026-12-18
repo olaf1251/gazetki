@@ -58,26 +58,6 @@ DESCRIPTION:od 2026-12-16
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:68ed9c641d24397742fae515db778ff14c3354c4@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Cukierki na wagę wszystkie – kup min. 1 kg i zapłać 50% tan
- iej\, z kartą lub aplikacją\, limit 2 kg
-DESCRIPTION:od 2026-12-17
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:f1e90c996b864af293dbb7ef2eba74612d6078db@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Kukurydza słodka Nasza Spiżarnia 340 g/285 g – 2+2 gratis (b
- yło 3\,99 zł/szt.)\, z kartą lub aplikacją\, limit 2
-DESCRIPTION:od 2026-12-17 | cena 2.00 | szt 4 | jedn 7.00/kg
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
 UID:bbba7e4877e95ce32279c7de95cac2516b17c5b1@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -167,17 +147,6 @@ SUMMARY:Masło Ekstra z Polskiej Mleczarni lub Masło ekstra Polmlek 200
   g – 1\,99 zł/szt. przy 3 (było 5\,99)\, z kartą lub aplikacją\, 
  limit 3
 DESCRIPTION:od 2026-12-18 | cena 1.99 | szt 3 | jedn 9.95/kg
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:f01cc2167813317519b76c29a4bc0c1b1727b757@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261218
-SUMMARY:Masło Ekstra z Polskiej Mleczarni lub Masło ekstra Polmlek 200
-  g – 2\,99 zł/szt. przy 3 (było 5\,99)\, z kartą lub aplikacją\, 
- limit 9
-DESCRIPTION:od 2026-12-16 | cena 2.99 | szt 3 | jedn 14.95/kg
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
@@ -4565,17 +4534,6 @@ SUMMARY:Napój gazowany Coca-Cola\, Coca-Cola Zero Sugar\, Cola zero-zer
  o\, Sprite Zero\, Sprite\, Fanta 1\,75 l – 5\,99 zł/szt. przy 4\, mi
  eszaj dowolnie
 DESCRIPTION:od 2026-12-14 | cena 5.99 | szt 4 | jedn 3.42/l
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:1e5ac05df5f636734b74ecb7e0735d282f2ba773@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261218
-SUMMARY:Masło ekstra z Polskiej Mleczarni lub Polmlek 200 g – 2\,99 z
- ł/szt. przy 3 (było 5\,99)\, z kartą\, mieszaj dowolnie\, limit dzie
- nny 9 szt. na kartę
-DESCRIPTION:od 2026-12-15 | cena 2.99 | szt 3 | jedn 14.95/kg
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
@@ -11143,16 +11101,6 @@ DESCRIPTION:od 2026-12-17 | cena 11.99 | szt 1 | jedn 5.21/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:e940239c3b9cb9c9cc496e130b7a1377a1af5ae7@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Kawy Lavazza (wszystkie) – drugi\, tańszy produkt -60%\, z ku
- ponem Lidl Plus
-DESCRIPTION:od 2026-12-17
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:2779109b4fac26fd5cb287628d0af73c69a269e7@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -11273,16 +11221,6 @@ DTEND;VALUE=DATE:20261220
 SUMMARY:Winogrona jasne bezpestkowe 500 g – 7\,99 zł/szt. (było 14\,
  99)\, z kuponem Lidl Plus\, limit 2 opak. na kupon
 DESCRIPTION:od 2026-12-19 | cena 7.99 | szt 1 | jedn 15.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:6b51c6e2d2d996f3d5c6e1cca5be49b0df6f7942@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Kawy Lavazza (wszystkie) – drugi\, tańszy produkt -60%\, mies
- zaj dowolnie\, z kuponem Lidl Plus\, limit 4 opak. na kupon
-DESCRIPTION:od 2026-12-17
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -14997,10 +14935,273 @@ DESCRIPTION:od 2026-12-01
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
+UID:a6f387e726e4003cc45655a1ecba3abf07e146b7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pomidory na gałązce na wagę – 7\,99 zł/kg (było 12\,99)
+DESCRIPTION:od 2026-12-18 | cena 7.99 | szt 1 | jedn 7.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:16addacc7664e2e08e4909f6bb985f88cfcac681@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schab wieprzowy bez kości pakowany próżniowo Kraina Mięs –
+  7\,99 zł/kg (było 15\,95)\, z kartą lub aplikacją\, limit dzienny 
+ 5 kg\, tylko w sklepach bez lady tradycyjnej
+DESCRIPTION:od 2026-12-18 | cena 7.99 | szt 1 | jedn 7.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1a1df5b75db02a103ca65d22e808922b808e2f7b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Szynka wieprzowa bez kości – 11\,99 zł/kg (było 18\,99)\, t
+ ylko w sklepach z ladą tradycyjną
+DESCRIPTION:od 2026-12-18 | cena 11.99 | szt 1 | jedn 11.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d0b928ef33bcac51fc32457da1a0dca02cc0e368@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Łopatka wieprzowa bez kości pakowana próżniowo Kraina Mięs 
+ – 7\,99 zł/kg (było 13\,49)\, z kartą lub aplikacją\, limit dzien
+ ny 5 kg\, tylko w sklepach bez lady tradycyjnej
+DESCRIPTION:od 2026-12-18 | cena 7.99 | szt 1 | jedn 7.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e8a8f2d9c0872375c43793fd78b5ab8492b271f2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Płat ze skórą z karpia świeżego Marinero – zwrot 100% war
+ tości na voucher przy zakupie produktów za min. 99 zł\, z kartą lub
+  aplikacją\, limit dzienny 1 kg\, voucher do wykorzystania 30.12-31.12
+ .2026 przy zakupach za min. wartość vouchera + 1 zł
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bd57ec55dc30da398962c09442c084251cbc56a7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Wędliny paczkowane Kraina Wędlin wszystkie – 2+1 gratis\, na
+ jtańszy produkt gratis\, mieszaj dowolnie\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:21c4bc05dccc0c75e46ba9ba4b50a8b1503ca735@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Łososie wędzone Marinero wszystkie – drugi 60% taniej\, drug
+ i tańszy produkt 60% taniej\, mieszaj dowolnie\, z kartą lub aplikacj
+ ą\, limit dzienny 3 szt. z rabatem
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b656da65c96ebe24e5bfad41762f3c7e006fe1fc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Filety śledziowe wiejskie w oleju Marinero 600 g/474 g – 9\,0
+ 0 zł/szt. przy 2\, 1+1 gratis (było 17\,99)\, z kartą lub aplikacją
+ \, limit dzienny 2 szt. gratis
+DESCRIPTION:od 2026-12-18 | cena 9.00 | szt 2 | jedn 18.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c714d06ee1bcdf6396447bbe898b5621a19e26b2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Margaryna Kasia 250 g – 2\,50 zł/szt. przy 2\, 1+1 gratis (by
+ ło 4\,99)\, z kartą lub aplikacją\, limit dzienny 3 szt. gratis
+DESCRIPTION:od 2026-12-18 | cena 2.50 | szt 2 | jedn 9.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:eb6e226d3b6fc4887ce23c443898f8c0630fd28d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Praliny Raffaello 150 g – 11\,99 zł/szt. przy 2 (było 19\,99
+ )\, z kartą lub aplikacją\, limit dzienny 6
+DESCRIPTION:od 2026-12-18 | cena 11.99 | szt 2 | jedn 79.93/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1b4f1e004bc2b74cfa096b512d1b4ea088ffa46b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Czekoladki Merci 210 g-250 g\, różne rodzaje – drugi za 8 z
+ ł przy 2 (było 23\,99)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-18 | cena 16.00 | szt 2 | jedn 16.00/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:525feeefb23a6f53ab35f32dcf2a9125eea7f802@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Czekolady Wedel wszystkie – 2+1 gratis\, najtańszy produkt gr
+ atis\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d867dbd943c9e7ebe282f4bcdccba1c983e4cc31@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Miody wszystkie – drugi 50% taniej\, drugi tańszy produkt 50%
+  taniej\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5f50186660f93bcd2cbb4f00945d98573ae72089@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Krem do smarowania Nutella – drugi 50% taniej\, drugi tańszy 
+ produkt 50% taniej\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d7938feb4cf7aa42df4d7244a47a63aba76524f9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Frytki karbowane Mr. Potato 1 kg – 5\,99 zł/szt. przy 2\, 1+1
+  gratis (było 11\,99)\, z kartą lub aplikacją\, limit dzienny 2 szt.
+  gratis
+DESCRIPTION:od 2026-12-18 | cena 5.99 | szt 2 | jedn 5.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:13dfc862da42329022cac447c5af534e4451996d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Napój gazowany Coca-Cola\, Coca-Cola Zero Sugar\, Cola zero-zer
+ o\, Sprite\, Sprite Zero lub Fanta 1\,75 l – 5\,99 zł/szt. przy 4 (b
+ yło 9\,59)\, + kaucja
+DESCRIPTION:od 2026-12-18 | cena 5.99 | szt 4 | jedn 3.42/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9e08b77f0c871844cb6ee109450183aa2d6f924e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Napój gazowany Dzik Zero 1\,5 l\, cola-lemon lub orange – 4\,
+ 00 zł/szt. przy 2\, 1+1 gratis (było 7\,99)\, mieszaj dowolnie\, limi
+ t dzienny 6 szt. gratis na paragon
+DESCRIPTION:od 2026-12-18 | cena 4.00 | szt 2 | jedn 2.66/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2ef570fe80d35345410cd8ede15d4aef03c8907f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produkty Eden wszystkie – 2+2 gratis\, 2 najtańsze produkty g
+ ratis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 4 sz
+ t. gratis
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e0d01522f156c98b01121d4661948fa8b5a82f9b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produkty Persil wszystkie – drugi za 1 zł przy 2\, drugi tań
+ szy produkt za 1 zł\, mieszaj dowolnie\, z kartą lub aplikacją\, lim
+ it dzienny 2 szt. za 1 zł
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1cf71553ca6d1787f1f997bd7fa23a4cc9f28d52@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Piernik choinka lub gwiazdka 160 g-200 g – drugi za 1 zł przy
+  2\, drugi tańszy produkt za 1 zł
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4299457ee6d88d8387c5f06c7f5f704ca58769e1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Zestawy kosmetyczne wszystkie – 1+1 gratis\, tańszy produkt g
+ ratis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 2 sz
+ t. gratis
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fae238de93504fc239c303c0182caaf77f4644b2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Perfumy\, wody toaletowe i perfumowane wszystkie – 1+1 gratis\
+ , tańszy produkt gratis\, mieszaj dowolnie\, z kartą lub aplikacją\,
+  limit dzienny 2 szt. gratis
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:849558f8527ae7d1a3c8c39eca25342469f22645@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Znicze Choinka wszystkie – 2+2 gratis\, 2 najtańsze produkty 
+ gratis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 4 s
+ zt. gratis
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:93ea5f1e3246caed93be740fbd36fac51c0bb28d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mandarynki wszystkie – minimum 50% taniej
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:17c00513bc72b0b636c8076a7ef8e16134e899a4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Voucher 75 zł – przy jednorazowych zakupach za min. 399 zł w
+  piątek 18.12\, do wykorzystania w niedzielę 20.12 przy jednorazowych
+  zakupach za min. 399 zł\, limit 1 voucher na transakcję
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
 UID:sprawdzono@gazetki
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:Sprawdzono gazetki
 LOCATION:sprawdzono
 END:VEVENT

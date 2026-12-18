@@ -72,5 +72,14 @@
   "do": "2026-12-20",
   "stron": 123,
   "ofert": 412
+ },
+ {
+  "sklep": "B",
+  "id": "c48caea2-9483-4fd8-909f-bece14d7c3ef",
+  "nazwa": "Tani weekend od 18.12",
+  "od": "2026-12-18",
+  "do": "2026-12-19",
+  "stron": 5,
+  "ofert": 28
  }
 ]
