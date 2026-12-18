@@ -1,105 +1,105 @@
 {
+  "sprawdzono": "2026-12-18",
   "oferty": [
     {
+      "produkt": "tabletki do zmywarki",
+      "sklep": "Allegro",
+      "nazwa": "Finish Ultimate All in 1 100 szt.",
       "cena": 54.56,
       "dostawa": 0,
       "ilosc": 100,
       "jednostka": "szt",
-      "link": "https://allegro.pl/oferta/finish-kapsulki-tabletki-do-zmywarki-ultimate-powerball-all-in1-100-sztuk-18936346826",
-      "nazwa": "Finish Ultimate All in 1 100 szt.",
-      "produkt": "tabletki do zmywarki",
-      "sklep": "Allegro"
+      "link": "https://allegro.pl/oferta/finish-kapsulki-tabletki-do-zmywarki-ultimate-powerball-all-in1-100-sztuk-18936346826"
     },
     {
+      "produkt": "tabletki do zmywarki",
+      "sklep": "Allegro",
+      "nazwa": "Finish Ultimate All in 1 200 szt. (2 x 100)",
       "cena": 109.29,
       "dostawa": 0,
       "ilosc": 200,
       "jednostka": "szt",
-      "link": "https://allegro.pl/oferta/finish-kapsulki-tabletki-do-zmywarki-ultimate-powerball-all-in1-200-sztuk-18939610388",
-      "nazwa": "Finish Ultimate All in 1 200 szt. (2 x 100)",
-      "produkt": "tabletki do zmywarki",
-      "sklep": "Allegro"
+      "link": "https://allegro.pl/oferta/finish-kapsulki-tabletki-do-zmywarki-ultimate-powerball-all-in1-200-sztuk-18939610388"
     },
     {
+      "produkt": "tabletki do zmywarki",
+      "sklep": "Allegro",
+      "nazwa": "Finish Powerball Ultimate All in 1 Fresh 80 szt.",
       "cena": 44.45,
       "dostawa": 0,
       "ilosc": 80,
       "jednostka": "szt",
-      "link": "https://allegro.pl/oferta/finish-kapsulki-tabletki-do-zmywarki-ultimate-powerball-all-in-1-80-sztuk-19072537853",
-      "nazwa": "Finish Powerball Ultimate All in 1 Fresh 80 szt.",
-      "produkt": "tabletki do zmywarki",
-      "sklep": "Allegro"
+      "link": "https://allegro.pl/oferta/finish-kapsulki-tabletki-do-zmywarki-ultimate-powerball-all-in-1-80-sztuk-19072537853"
     },
     {
+      "produkt": "tabletki do zmywarki",
+      "sklep": "Media Expert",
+      "nazwa": "Finish Powerball Ultimate All in 1 Lemon 120 szt.",
       "cena": 69.99,
       "dostawa": 0,
       "ilosc": 120,
       "jednostka": "szt",
-      "link": "https://www.mediaexpert.pl/supermarket/srodki-czystosci/tabletki-do-zmywarek/kapsulki-do-zmywarki-finish-powerball-ultimate-all-in-1-lemon-120-szt",
-      "nazwa": "Finish Powerball Ultimate All in 1 Lemon 120 szt.",
-      "produkt": "tabletki do zmywarki",
-      "sklep": "Media Expert"
+      "link": "https://www.mediaexpert.pl/supermarket/srodki-czystosci/tabletki-do-zmywarek/kapsulki-do-zmywarki-finish-powerball-ultimate-all-in-1-lemon-120-szt"
     },
     {
+      "produkt": "sól do zmiękczacza",
+      "sklep": "Leroy Merlin",
+      "nazwa": "Sól do zmiękczacza wody tabletkowa 25 kg BARBÓRKA",
       "cena": 35.88,
       "dostawa": 14.99,
       "ilosc": 25,
       "jednostka": "kg",
-      "link": "https://www.leroymerlin.pl/produkty/sol-do-zmiekczacza-wody-tabletkowa-25-kg-barborka-82556832.html",
-      "nazwa": "Sól do zmiękczacza wody tabletkowa 25 kg BARBÓRKA",
-      "produkt": "sól do zmiękczacza",
-      "sklep": "Leroy Merlin"
+      "link": "https://www.leroymerlin.pl/produkty/sol-do-zmiekczacza-wody-tabletkowa-25-kg-barborka-82556832.html"
     },
     {
+      "produkt": "sól do zmiękczacza",
+      "sklep": "Erli",
+      "nazwa": "Sól w tabletkach do zmiękczaczy wody Ciech/Qemetica 25 kg",
       "cena": 38.9,
       "dostawa": 49.99,
       "ilosc": 25,
       "jednostka": "kg",
-      "link": "https://erli.pl/produkt/sol-w-tabletkach-do-zmiekczaczy-wody-ciech-25-kg-xl-qemetica-tabletki-solne,310788239",
-      "nazwa": "Sól w tabletkach do zmiękczaczy wody Ciech/Qemetica 25 kg",
-      "produkt": "sól do zmiękczacza",
-      "sklep": "Erli"
+      "link": "https://erli.pl/produkt/sol-w-tabletkach-do-zmiekczaczy-wody-ciech-25-kg-xl-qemetica-tabletki-solne,310788239"
     },
     {
+      "produkt": "sól do zmiękczacza",
+      "sklep": "Castorama",
+      "nazwa": "Tabletki solne 25 kg",
       "cena": 38.98,
       "dostawa": null,
       "ilosc": 25,
       "jednostka": "kg",
-      "link": "https://www.castorama.pl/tabletki-solne-25-kg/5906508403501_CAPL.prd",
-      "nazwa": "Tabletki solne 25 kg",
-      "produkt": "sól do zmiękczacza",
-      "sklep": "Castorama"
+      "link": "https://www.castorama.pl/tabletki-solne-25-kg/5906508403501_CAPL.prd"
     },
     {
+      "produkt": "sól do zmiękczacza",
+      "sklep": "Leroy Merlin",
+      "nazwa": "Sól do zmiękczacza wody w tabletkach 25 kg AQUALITY",
       "cena": 38.99,
       "dostawa": 0,
       "ilosc": 25,
       "jednostka": "kg",
-      "link": "https://www.leroymerlin.pl/produkty/sol-do-zmiekczacza-wody-w-tabletkach-25-kg-sr-2-5-cm-aquality-86732766.html",
-      "nazwa": "Sól do zmiękczacza wody w tabletkach 25 kg AQUALITY",
-      "produkt": "sól do zmiękczacza",
-      "sklep": "Leroy Merlin"
+      "link": "https://www.leroymerlin.pl/produkty/sol-do-zmiekczacza-wody-w-tabletkach-25-kg-sr-2-5-cm-aquality-86732766.html"
     },
     {
+      "produkt": "filtr do rekuperatora",
+      "sklep": "Allegro",
+      "nazwa": "DEFRO Filtr DRT H 362x288x35 komplet 2 szt. F7 FKPF7TH250H",
       "cena": 206.0,
       "dostawa": 0,
       "ilosc": 2,
       "jednostka": "szt",
-      "link": "https://allegro.pl/oferta/defro-filtr-drt-h-362x288x35-komplet-2szt-f7-19152849858",
-      "nazwa": "DEFRO Filtr DRT H 362x288x35 komplet 2 szt. F7 FKPF7TH250H",
-      "produkt": "filtr do rekuperatora",
-      "sklep": "Allegro"
+      "link": "https://allegro.pl/oferta/defro-filtr-drt-h-362x288x35-komplet-2szt-f7-19152849858"
     },
     {
+      "produkt": "filtr do rekuperatora",
+      "sklep": "wentsklep.pl",
+      "nazwa": "Oryginalny filtr F7 DEFRO AIR DRT H 362x288x35 mm",
       "cena": 113.0,
       "dostawa": null,
       "ilosc": 1,
       "jednostka": "szt",
-      "link": "https://wentsklep.pl/oryginalny-filtr-f7-do-defro-air-drt-h-362x288x35-mm-p-5506.html",
-      "nazwa": "Oryginalny filtr F7 DEFRO AIR DRT H 362x288x35 mm",
-      "produkt": "filtr do rekuperatora",
-      "sklep": "wentsklep.pl"
+      "link": "https://wentsklep.pl/oryginalny-filtr-f7-do-defro-air-drt-h-362x288x35-mm-p-5506.html"
     }
-  ],
-  "sprawdzono": "2026-12-17"
+  ]
 }
