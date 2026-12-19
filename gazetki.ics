@@ -58,26 +58,6 @@ DESCRIPTION:od 2026-12-16
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:bbba7e4877e95ce32279c7de95cac2516b17c5b1@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Produkty Ariel wszystkie – 1+1 gratis\, z kartą lub aplikacj
- ą\, limit 4
-DESCRIPTION:od 2026-12-18
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:1b355a8a6c119da5804aa3a551da494111835446@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Ogórki Krakus wszystkie – 2+2 gratis\, z kartą lub aplikacj
- ą\, limit 4
-DESCRIPTION:od 2026-12-18
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
 UID:ba4f0bf506ed00b276eb1a0b742db165ffc10689@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261219
@@ -11204,16 +11184,6 @@ DESCRIPTION:od 2026-12-18 | cena 12.99 | szt 1 | jedn 12.99/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:0262fa7167d69593b69ad686b427bd26fe0b1445@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Banany luzem 1 kg – 2\,99 zł/kg (było 6\,99)\, z kuponem Lid
- l Plus\, limit 2 kg na kupon
-DESCRIPTION:od 2026-12-18 | cena 2.99 | szt 1 | jedn 2.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:bd5530c98d71b6413fedd9505de0678ac7185bc3@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261219
@@ -11221,16 +11191,6 @@ DTEND;VALUE=DATE:20261220
 SUMMARY:Winogrona jasne bezpestkowe 500 g – 7\,99 zł/szt. (było 14\,
  99)\, z kuponem Lidl Plus\, limit 2 opak. na kupon
 DESCRIPTION:od 2026-12-19 | cena 7.99 | szt 1 | jedn 15.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:9c5bf27254e36e56e6bb72e56e3c97fb6f287bfd@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Produkty Finish (wszystkie) – -50% przy zakupie 2\, mieszaj do
- wolnie\, z kuponem Lidl Plus\, limit 4 opak. na kupon
-DESCRIPTION:od 2026-12-18
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -15187,21 +15147,481 @@ DESCRIPTION:od 2026-12-18
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:17c00513bc72b0b636c8076a7ef8e16134e899a4@gazetki
+UID:51a774cf9635fe8a8357ffc4d0c4acce8e4313c8@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Voucher 75 zł – przy jednorazowych zakupach za min. 399 zł w
-  piątek 18.12\, do wykorzystania w niedzielę 20.12 przy jednorazowych
-  zakupach za min. 399 zł\, limit 1 voucher na transakcję
+DTEND;VALUE=DATE:20261228
+SUMMARY:Voucher na start – 30 zł rabatu na pierwsze zamówienie za mi
+ n. 90 zł\, tylko w aplikacji Biek\, dla nowych użytkowników (1. i 2.
+  zamówienie)\, do odwołania\, kody promocyjne i vouchery nie łączą
+  się ze sobą
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5b5c2e40cd2e1049c0c632e623dd25424cd75b35@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Voucher na start – darmowa dostawa na zamówienie za min. 50 z
+ ł\, tylko w aplikacji Biek\, dla nowych użytkowników (1. i 2. zamów
+ ienie)\, do odwołania\, kody promocyjne i vouchery nie łączą się z
+ e sobą
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b1e39ff262fe970d4743522b3159a036bc53cf47@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Kod promocyjny GWIAZDKA45 – -45 zł na zamówienie za min. 150
+  zł\, w aplikacjach Biek i Glovo\, limit 1 użycia na użytkownika prz
+ ez cały czas akcji
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6bbf3c3636946667f310d97ab9cffb9a21c989e8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Pomarańcza deserowa luz – 5\,59 zł/kg (było 6\,99)\, w apli
+ kacji Biek
+DESCRIPTION:od 2026-12-18 | cena 5.59 | szt 1 | jedn 5.59/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:89ebbb323250c82817ca7b2853330b3abc7c6f91@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Jabłko polskie czerwone luz – 3\,59 zł/kg (było 4\,49)\, w 
+ aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 3.59 | szt 1 | jedn 3.59/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7980f4044d0be5c5811bc7118aec8dd2afb516bc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mandarynka luz – 7\,99 zł/kg (było 9\,99)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 7.99 | szt 1 | jedn 7.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2faf8616ef4b2d66ae22ffe7a6b6952acfb003e4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Żurawina opak. 250 g – 9\,59 zł/opak. (było 11\,99)\, w apl
+ ikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 9.59 | szt 1 | jedn 38.36/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e533d1d0e850caeb15a9bc4468df8b5355e44f30@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Czekolada mleczna Milka 250 g – 15\,99 zł/szt. (było 19\,99)
+ \, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 15.99 | szt 1 | jedn 63.96/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:88d42d337705aec4833fd843f0893e67d969365f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Parówki z serem Berlinki 250 g – 5\,19 zł/szt. (było 6\,49)
+ \, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 5.19 | szt 1 | jedn 20.76/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a8f5cde00bdc4d5e09a296c373a3cd004635308a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Twaróg sernikowy mielony Piątnica 1 kg – 12\,79 zł/szt. (by
+ ło 15\,99)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 12.79 | szt 1 | jedn 12.79/kg sernikowe
+ go
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:015acd2887abed010d9cecae3b00ca21bb548cd4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Boczek rolowany / Karczek sądecki tradycyjny Biedronka 100 g 
+ – 5\,49 zł/szt. (było 6\,95)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 5.49 | szt 1 | jedn 54.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c77521a5fdf18910623af41777bbd2f2f52b2335@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deser Zott Monte 150 g – 3\,29 zł/szt. (było 4\,19)\, w apli
+ kacji Biek
+DESCRIPTION:od 2026-12-18 | cena 3.29 | szt 1 | jedn 21.93/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3bc0f470eba52b216c3e9adc6a0f0c585fbebf3b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Polędwica / Szynka wiejska sądecka tradycyjna Biedronka 100 g 
+ – 5\,49 zł/szt. (było 6\,95)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 5.49 | szt 1 | jedn 54.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0b8066c69a2f8f729aa8a3aeacd105021c3904@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Rurki z kremem Bonitki 280 g\, smak waniliowy\, słony karmel\, 
+ kokos – 3\,19 zł/szt. (było 3\,99\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 3.19 | szt 1 | jedn 11.39/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a2c1bec755f7ee50a22449127078ce6a7e1e343f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Herbatka Rozgrzej się! Remsey 20 torebek 40 g\, różne smaki 
+ – 3\,59 zł/szt. (było 4\,49\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 3.59 | szt 1 | jedn 89.75/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a7d8a56eb7309b1eef67496f1f6242d9fe9f9deb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Kawa rozpuszczalna Jacobs Cronat Gold 200 g – 30\,29 zł/szt. 
+ (było 37\,89\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 30.29 | szt 1 | jedn 151.45/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6d5588d2d1bcfbf9c4bc3091701c1ee02bab71fe@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Lasagne bolognese Donatello 450 g – 8\,39 zł/szt. (było 10\,
+ 49\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 8.39 | szt 1 | jedn 18.64/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:97089d57aef0da31fe41708914ee75ea56164799@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Napój gazowany Fanta o smaku pomarańczowym zero cukru 1 l – 
+ 5\,99 zł/szt. (było 7\,49\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 5.99 | szt 1 | jedn 5.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:150c09d3339cd758f7bebdbdd2c9d71b2962bda9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Napój gazowany Sprite o smaku cytrynowo-limonkowym zero cukru 1
+  l – 5\,99 zł/szt. (było 7\,49\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 5.99 | szt 1 | jedn 5.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:948f01d726dd55dee113d9b8ca25ad9b1569990e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Spray do czyszczenia Mr Magic 750 ml\, różne warianty – 5\,3
+ 9 zł/szt. (było 6\,75\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 5.39 | szt 1 | jedn 7.19/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5171cec318e45d613a669fbbf08d497ae39e48d1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Kapsułki do zmywarki Fairy All In One Original Cytryna 29 szt. 
+ – 31\,99 zł/szt. (było 39\,99\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 31.99 | szt 1 | jedn 1.10/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:36390c600ac9f14ae9d7e5f12c88fc6d29000354@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Chusteczki czterowarstwowe Queen Balsam 74 szt. – 4\,79 zł/sz
+ t. (było 5\,99\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 4.79 | szt 1 | jedn 0.06/chusteczka
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6415b6d5d39eb325fb5527a33f18c1fc65601163@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Worki na śmieci z recyklingu z taśmą ściągającą Zosia Sam
+ osia 120 l 10 szt. – 4\,39 zł/szt. (było 5\,49\, -20%)\, w aplikacj
+ i Biek
+DESCRIPTION:od 2026-12-18 | cena 4.39 | szt 1 | jedn 0.44/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:52b0df8c07d1fd1b36dfb4f1874f6409858cb336@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Ręczniki kuchenne Queen Milla 2 x 96 listków – 3\,69 zł/szt
+ . (było 4\,69\, -21%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 3.69 | szt 1 | jedn 1.85/rolka
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1139209bd82df9e922c1078a0c4ac7080c14dd28@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Ścierka domowa Zosia Samosia 4 szt. – 1\,59 zł/szt. (było 1
+ \,99\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 1.59 | szt 1 | jedn 0.40/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5b154c13198c8d5111dbe9ef8cc4429740402fe7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mieszanka oleju rzepakowego i oliwy z oliwek extra virgin 5% Wyb
+ orny 1 l – 7\,99 zł/szt. (było 9\,99\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 7.99 | szt 1 | jedn 7.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6dadc7aa953c6da7d004c9cf238d3a29d71df911@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Chipsy ziemniaczane pieczone formowane Lay's Oven Baked o smaku 
+ grillowanej papryki 110 g – 6\,89 zł/szt. (było 8\,69\, -20%)\, w a
+ plikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 6.89 | szt 1 | jedn 62.64/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6040dca85ef44c09d75dccb69b714b0f6864086b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Jajko czekoladowe Kinder Joy 20 g – 4\,79 zł/szt. (było 5\,9
+ 9\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 4.79 | szt 1 | jedn 239.50/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:10e87256403df23628c2a76d1e72f73baf98703d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Czekolada mleczna z białą czekoladą Milka Sweet Winter 90 g 
+ – 5\,59 zł/szt. (było 6\,99\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 5.59 | szt 1 | jedn 62.11/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e0fee41dc979cbabd47252d07362154a9080d019@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Ciasteczka z kawałkami czekolady mlecznej Milka Pieguski Choco 
+ Cookies 135 g – 5\,59 zł/szt. (było 6\,99\, -20%)\, w aplikacji Bie
+ k
+DESCRIPTION:od 2026-12-18 | cena 5.59 | szt 1 | jedn 41.41/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0fa531b59a20f05a538fbabd0c056f35756645ab@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Czekolada mleczna Milka 90 g – 5\,59 zł/szt. (było 6\,99\, -
+ 20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 5.59 | szt 1 | jedn 62.11/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7c77ef1c9e9b51656549001debcd69849114735f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Czekolada Milka 92-100 g\, biała\, mleczna z nadzieniem toffi\,
+  Oreo Sandwich – 5\,59 zł/szt. (było 6\,99\, -20%)\, w aplikacji Bi
+ ek
+DESCRIPTION:od 2026-12-18 | cena 5.59 | szt 1 | jedn 5.59/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3c290e899b40609a6fc3137dbf71b15419d9fa52@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Pizza pepperoni bacon Donatello 600 g – 13\,99 zł/szt. (było
+  17\,49\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 13.99 | szt 1 | jedn 23.32/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a3dad7d5cc8e1bf7693c8817edfae70ae31888e8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Spaghetti alla carbonara Makłowicz i Synowie 350 g – 10\,39 z
+ ł/szt. (było 12\,99\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 10.39 | szt 1 | jedn 29.69/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b08497940f9e1348c576788a43ee3cd7a92e363b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Kotlet schabowy wieprzowy z buraczkami zasmażanymi i puree ziem
+ niaczanym Nasze Smaki 400 g – 8\,79 zł/szt. (było 10\,99\, -20%)\, 
+ w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 8.79 | szt 1 | jedn 21.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b72667785e2986df9057ea78629d19e1deef8266@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Kotlet De Volaille\, roladka z mięsa z kurczaka z masłem\, z m
+ archewką z groszkiem i puree ziemniaczanym Nasze Smaki 400 g – 8\,79
+  zł/szt. (było 10\,99\, -20%)\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 8.79 | szt 1 | jedn 21.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6bb4eb599293ff203630ac820dcd880de4fc3c5b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Twarożek kanapkowo-sernikowy Mój Ulubiony Wieluń 1 kg – 14\
+ ,99 zł/szt.\, nowość\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 14.99 | szt 1 | jedn 14.99/kg sernikowe
+ go
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:12ad14ea6cba79b351397cf98c2c7b6f4234a9f3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Śliwki suszone BakaD'Or Selection 300 g – 10\,99 zł/szt.\, n
+ owość\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 10.99 | szt 1 | jedn 36.63/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2cf36f1e3dd80e6172361346f3fab56f3450a762@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Czekolada do gotowania 52% Meltie 200 g – 8\,99 zł/szt.\, now
+ ość\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 8.99 | szt 1 | jedn 44.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:031b184ad869e765f6b68791fc88fba5ed192b47@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Uszka z grzybami Smaki Świąt U Jędrusia 300 g – 7\,99 zł/s
+ zt.\, nowość\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 7.99 | szt 1 | jedn 26.63/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2e7e0d5e4c3d6db60fa0e9a28ce5aab5bf70c52a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Makowiec Premium w belgijskiej białej czekoladzie z bakaliami D
+ akri 500 g – 16\,99 zł/szt.\, nowość\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 16.99 | szt 1 | jedn 33.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e3a65e8d41a3c27ec6fb645a32583605e42e0d89@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Bigos z grzybami i śliwką Szubryt 480 g – 9\,99 zł/szt.\, n
+ owość\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 9.99 | szt 1 | jedn 20.81/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3aa2cdb8c52360a692a891afe304b8efbcf4c7db@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Barszcz czerwony na zakwasie Szubryt 840 g – 9\,99 zł/szt.\, 
+ nowość\, w aplikacji Biek
+DESCRIPTION:od 2026-12-18 | cena 9.99 | szt 1 | jedn 11.89/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:226bf28216e8185ea0f784d71b8c7b03a4a7ba7b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Dostawa – od 0 zł z GlovoPrime\, w aplikacji Glovo
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:01150fe903dd6a04358491b433874c2d1904ee59@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Wybrane produkty – -20% przez cały tydzień\, w aplikacji Glo
+ vo (Biek)
+DESCRIPTION:od 2026-12-18
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:245dd47c37e8c9dd3c7eebfba60645a69f111b42@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270101
+SUMMARY:Kod rabatowy BIEK30 – 30 zł mniej na pierwsze zamówienie za 
+ min. 90 zł\, w aplikacji Glovo
 DESCRIPTION:od 2026-12-18
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
 UID:sprawdzono@gazetki
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 SUMMARY:Sprawdzono gazetki
 LOCATION:sprawdzono
 END:VEVENT

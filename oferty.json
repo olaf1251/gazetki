@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-18",
+ "sprawdzono": "2026-12-19",
  "oferty": [
   {
    "sklep": "B",
@@ -42,20 +42,6 @@
    "od": "2026-12-16",
    "do": "2026-12-19",
    "opis": "od 2026-12-16"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Produkty Ariel wszystkie – 1+1 gratis, z kartą lub aplikacją, limit 4",
-   "od": "2026-12-18",
-   "do": "2026-12-18",
-   "opis": "od 2026-12-18"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Ogórki Krakus wszystkie – 2+2 gratis, z kartą lub aplikacją, limit 4",
-   "od": "2026-12-18",
-   "do": "2026-12-18",
-   "opis": "od 2026-12-18"
   },
   {
    "sklep": "B",
@@ -8291,24 +8277,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Banany luzem 1 kg – 2,99 zł/kg (było 6,99), z kuponem Lidl Plus, limit 2 kg na kupon",
-   "od": "2026-12-18",
-   "do": "2026-12-18",
-   "opis": "od 2026-12-18 | cena 2.99 | szt 1 | jedn 2.99/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Winogrona jasne bezpestkowe 500 g – 7,99 zł/szt. (było 14,99), z kuponem Lidl Plus, limit 2 opak. na kupon",
    "od": "2026-12-19",
    "do": "2026-12-19",
    "opis": "od 2026-12-19 | cena 7.99 | szt 1 | jedn 15.98/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Produkty Finish (wszystkie) – -50% przy zakupie 2, mieszaj dowolnie, z kuponem Lidl Plus, limit 4 opak. na kupon",
-   "od": "2026-12-18",
-   "do": "2026-12-18",
-   "opis": "od 2026-12-18"
   },
   {
    "sklep": "L",
@@ -11259,10 +11231,325 @@
   },
   {
    "sklep": "B",
-   "nazwa": "Voucher 75 zł – przy jednorazowych zakupach za min. 399 zł w piątek 18.12, do wykorzystania w niedzielę 20.12 przy jednorazowych zakupach za min. 399 zł, limit 1 voucher na transakcję",
+   "nazwa": "Voucher na start – 30 zł rabatu na pierwsze zamówienie za min. 90 zł, tylko w aplikacji Biek, dla nowych użytkowników (1. i 2. zamówienie), do odwołania, kody promocyjne i vouchery nie łączą się ze sobą",
    "od": "2026-12-18",
-   "do": "2026-12-18",
+   "do": "2026-12-27",
    "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Voucher na start – darmowa dostawa na zamówienie za min. 50 zł, tylko w aplikacji Biek, dla nowych użytkowników (1. i 2. zamówienie), do odwołania, kody promocyjne i vouchery nie łączą się ze sobą",
+   "od": "2026-12-18",
+   "do": "2026-12-27",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Kod promocyjny GWIAZDKA45 – -45 zł na zamówienie za min. 150 zł, w aplikacjach Biek i Glovo, limit 1 użycia na użytkownika przez cały czas akcji",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Pomarańcza deserowa luz – 5,59 zł/kg (było 6,99), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.59 | szt 1 | jedn 5.59/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Jabłko polskie czerwone luz – 3,59 zł/kg (było 4,49), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 3.59 | szt 1 | jedn 3.59/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Mandarynka luz – 7,99 zł/kg (było 9,99), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 7.99 | szt 1 | jedn 7.99/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Żurawina opak. 250 g – 9,59 zł/opak. (było 11,99), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 9.59 | szt 1 | jedn 38.36/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Czekolada mleczna Milka 250 g – 15,99 zł/szt. (było 19,99), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 15.99 | szt 1 | jedn 63.96/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Parówki z serem Berlinki 250 g – 5,19 zł/szt. (było 6,49), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.19 | szt 1 | jedn 20.76/kg wędliny"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Twaróg sernikowy mielony Piątnica 1 kg – 12,79 zł/szt. (było 15,99), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 12.79 | szt 1 | jedn 12.79/kg sernikowego"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Boczek rolowany / Karczek sądecki tradycyjny Biedronka 100 g – 5,49 zł/szt. (było 6,95), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.49 | szt 1 | jedn 54.90/kg wędliny"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Deser Zott Monte 150 g – 3,29 zł/szt. (było 4,19), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 3.29 | szt 1 | jedn 21.93/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Polędwica / Szynka wiejska sądecka tradycyjna Biedronka 100 g – 5,49 zł/szt. (było 6,95), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.49 | szt 1 | jedn 54.90/kg wędliny"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Rurki z kremem Bonitki 280 g, smak waniliowy, słony karmel, kokos – 3,19 zł/szt. (było 3,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 3.19 | szt 1 | jedn 11.39/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Herbatka Rozgrzej się! Remsey 20 torebek 40 g, różne smaki – 3,59 zł/szt. (było 4,49, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 3.59 | szt 1 | jedn 89.75/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Kawa rozpuszczalna Jacobs Cronat Gold 200 g – 30,29 zł/szt. (było 37,89, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 30.29 | szt 1 | jedn 151.45/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Lasagne bolognese Donatello 450 g – 8,39 zł/szt. (było 10,49, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 8.39 | szt 1 | jedn 18.64/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Napój gazowany Fanta o smaku pomarańczowym zero cukru 1 l – 5,99 zł/szt. (było 7,49, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.99 | szt 1 | jedn 5.99/l"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Napój gazowany Sprite o smaku cytrynowo-limonkowym zero cukru 1 l – 5,99 zł/szt. (było 7,49, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.99 | szt 1 | jedn 5.99/l"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Spray do czyszczenia Mr Magic 750 ml, różne warianty – 5,39 zł/szt. (było 6,75, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.39 | szt 1 | jedn 7.19/l"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Kapsułki do zmywarki Fairy All In One Original Cytryna 29 szt. – 31,99 zł/szt. (było 39,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 31.99 | szt 1 | jedn 1.10/szt."
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Chusteczki czterowarstwowe Queen Balsam 74 szt. – 4,79 zł/szt. (było 5,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 4.79 | szt 1 | jedn 0.06/chusteczka"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Worki na śmieci z recyklingu z taśmą ściągającą Zosia Samosia 120 l 10 szt. – 4,39 zł/szt. (było 5,49, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 4.39 | szt 1 | jedn 0.44/szt."
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Ręczniki kuchenne Queen Milla 2 x 96 listków – 3,69 zł/szt. (było 4,69, -21%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 3.69 | szt 1 | jedn 1.85/rolka"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Ścierka domowa Zosia Samosia 4 szt. – 1,59 zł/szt. (było 1,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 1.59 | szt 1 | jedn 0.40/szt."
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Mieszanka oleju rzepakowego i oliwy z oliwek extra virgin 5% Wyborny 1 l – 7,99 zł/szt. (było 9,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 7.99 | szt 1 | jedn 7.99/l"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Chipsy ziemniaczane pieczone formowane Lay's Oven Baked o smaku grillowanej papryki 110 g – 6,89 zł/szt. (było 8,69, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 6.89 | szt 1 | jedn 62.64/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Jajko czekoladowe Kinder Joy 20 g – 4,79 zł/szt. (było 5,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 4.79 | szt 1 | jedn 239.50/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Czekolada mleczna z białą czekoladą Milka Sweet Winter 90 g – 5,59 zł/szt. (było 6,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.59 | szt 1 | jedn 62.11/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Ciasteczka z kawałkami czekolady mlecznej Milka Pieguski Choco Cookies 135 g – 5,59 zł/szt. (było 6,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.59 | szt 1 | jedn 41.41/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Czekolada mleczna Milka 90 g – 5,59 zł/szt. (było 6,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.59 | szt 1 | jedn 62.11/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Czekolada Milka 92-100 g, biała, mleczna z nadzieniem toffi, Oreo Sandwich – 5,59 zł/szt. (było 6,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 5.59 | szt 1 | jedn 5.59/szt."
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Pizza pepperoni bacon Donatello 600 g – 13,99 zł/szt. (było 17,49, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 13.99 | szt 1 | jedn 23.32/kg"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Spaghetti alla carbonara Makłowicz i Synowie 350 g – 10,39 zł/szt. (było 12,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "do": "2026-12-20",
+   "opis": "od 2026-12-18 | cena 10.39 | szt 1 | jedn 29.69/kg"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Kotlet schabowy wieprzowy z buraczkami zasmażanymi i puree ziemniaczanym Nasze Smaki 400 g – 8,79 zł/szt. (było 10,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18 | cena 8.79 | szt 1 | jedn 21.98/kg",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-20",
+   "nazwa": "Kotlet De Volaille, roladka z mięsa z kurczaka z masłem, z marchewką z groszkiem i puree ziemniaczanym Nasze Smaki 400 g – 8,79 zł/szt. (było 10,99, -20%), w aplikacji Biek",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18 | cena 8.79 | szt 1 | jedn 21.98/kg",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-27",
+   "nazwa": "Twarożek kanapkowo-sernikowy Mój Ulubiony Wieluń 1 kg – 14,99 zł/szt., nowość, w aplikacji Biek",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18 | cena 14.99 | szt 1 | jedn 14.99/kg sernikowego",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-27",
+   "nazwa": "Śliwki suszone BakaD'Or Selection 300 g – 10,99 zł/szt., nowość, w aplikacji Biek",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18 | cena 10.99 | szt 1 | jedn 36.63/kg",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-27",
+   "nazwa": "Czekolada do gotowania 52% Meltie 200 g – 8,99 zł/szt., nowość, w aplikacji Biek",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18 | cena 8.99 | szt 1 | jedn 44.95/kg",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-27",
+   "nazwa": "Uszka z grzybami Smaki Świąt U Jędrusia 300 g – 7,99 zł/szt., nowość, w aplikacji Biek",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18 | cena 7.99 | szt 1 | jedn 26.63/kg",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-27",
+   "nazwa": "Makowiec Premium w belgijskiej białej czekoladzie z bakaliami Dakri 500 g – 16,99 zł/szt., nowość, w aplikacji Biek",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18 | cena 16.99 | szt 1 | jedn 33.98/kg",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-27",
+   "nazwa": "Bigos z grzybami i śliwką Szubryt 480 g – 9,99 zł/szt., nowość, w aplikacji Biek",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18 | cena 9.99 | szt 1 | jedn 20.81/kg",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-27",
+   "nazwa": "Barszcz czerwony na zakwasie Szubryt 840 g – 9,99 zł/szt., nowość, w aplikacji Biek",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18 | cena 9.99 | szt 1 | jedn 11.89/kg",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-27",
+   "nazwa": "Dostawa – od 0 zł z GlovoPrime, w aplikacji Glovo",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-27",
+   "nazwa": "Wybrane produkty – -20% przez cały tydzień, w aplikacji Glovo (Biek)",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18",
+   "sklep": "B"
+  },
+  {
+   "do": "2026-12-31",
+   "nazwa": "Kod rabatowy BIEK30 – 30 zł mniej na pierwsze zamówienie za min. 90 zł, w aplikacji Glovo",
+   "od": "2026-12-18",
+   "opis": "od 2026-12-18",
+   "sklep": "B"
   }
  ]
 }
