@@ -15618,6 +15618,4603 @@ DESCRIPTION:od 2026-12-18
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
+UID:cae54f113ba9fd79dda64af81b74a787de5dd6ab@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Banan na wagę – 2\,99 zł/kg\, tylko z aplikacją\, limit ł
+ ączny 2 kg na konto MB
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 1 | jedn 2.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:47bd82689f5079a12ce3df258e0333ff4b0fcdd8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Wszystkie polskie jabłka na wagę – 2\,99 zł/kg
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 1 | jedn 2.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fd97fb5c297f7a98888aaa76cbca72254d98a104@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Schab wieprzowy bez kości pakowany próżniowo Kraina Mięs –
+  7\,99 zł/kg\, z kartą lub aplikacją\, limit dzienny 5 kg na kartę 
+ MB\, oferta dostępna w sklepach bez lady tradycyjnej
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 7.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2f9d42a2beba2f101e008bea5b8127300c6ce9ec@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Masło ekstra Polskie Mlekovita 200 g – 1\,99 zł/szt. przy za
+ kupie 3\, z kartą lub aplikacją\, limit dzienny 3 szt. na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 1.99 | szt 3 | jedn 9.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:42bfb219053019701f4744e1361b56147144adef@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szynka klasyczna Kraina Wędlin – 1\,99 zł/100 g (19\,90 zł/
+ kg)\, z kartą lub aplikacją\, limit dzienny 3 kg na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 19.90 | szt 1 | jedn 19.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:018e2d847122a7ec3bfaf02ae40adfec53970a8b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie figurki świąteczne – 2+2 gratis\, mieszaj dowolnie
+ \, 2 najtańsze produkty gratis
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a7988d3297e8ef38df4347a787f3ba008c93bd9e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój Coca-Cola\, Coca-Cola Zero\, Fanta\, Sprite 1\,75 l – 5
+ \,98 zł/szt. przy zakupie 4\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20 | cena 5.98 | szt 4 | jedn 3.42/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1f873f0c432cb6f4209e93e0da15744c63f136b1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Płat ze skórą z karpia świeżego Marinero – 1\,79 zł/100 
+ g (17\,90 zł/kg\, było 6\,49 zł/100 g)\, tylko z aplikacją
+DESCRIPTION:od 2026-12-20 | cena 17.90 | szt 1 | jedn 17.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0976f90eb1b5b7471a1a97c2ab51c0588f249e5d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Płat ze skórą z karpia świeżego Marinero – 2\,49 zł/100 
+ g (24\,90 zł/kg\, było 6\,49 zł/100 g)\, bez aplikacji (wariant LUB)
+DESCRIPTION:od 2026-12-20 | cena 24.90 | szt 1 | jedn 24.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ec867e0113913050a696d61d0df4e0f590bfb130@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Karp filet Marinero – 6\,99 zł/100 g (69\,90 zł/kg)
+DESCRIPTION:od 2026-12-20 | cena 69.90 | szt 1 | jedn 69.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:775cf73e59600a06f510308daa90f431c17c3b91@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Świeży filet z łososia atlantyckiego Marinero – 4\,99 zł/1
+ 00 g (49\,90 zł/kg\, było 7\,99 zł/100 g)\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20 | cena 49.90 | szt 1 | jedn 49.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6b4d98f00beee7a3f3ef816f9eabd8f0703a89af@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Masło ekstra Polskie Mlekovita 200 g – 1\,99 zł/szt. przy za
+ kupie 3 (było 5\,99)\, z kartą lub aplikacją\, limit dzienny 3 szt. 
+ na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 1.99 | szt 3 | jedn 9.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8eecc9f852a9d4aa548d848ddc4133ea4c65ab89@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Masło Ekstra Mleczna Dolina 200 g – 3\,99 zł/szt. przy 2\, d
+ rugi 40% taniej (było 4\,99)\, z kartą lub aplikacją\, limit dzienny
+  8 szt. na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 2 | jedn 19.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:47f7dcfa7c4a348519132e261bfd965a9f87f416@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Ser w plastrach Światowid 2x250 g/500 g Morski\, Gouda – 8\,9
+ 9 zł/szt. przy zakupie 2 (było Morski 15\,99\, Gouda 11\,99 bez karty
+ /poza limitem)\, z kartą lub aplikacją\, limit dzienny 4 szt. na kart
+ ę MB
+DESCRIPTION:od 2026-12-20 | cena 8.99 | szt 2 | jedn 17.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e09e658829bc6c44571185b6f535544313450fed@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Jaja z chowu ściółkowego Moja Kurka 10 i 20 szt. – drugi 40
+ % taniej\, drugi tańszy produkt 40% taniej\, mieszaj dowolnie\, z kart
+ ą lub aplikacją\, limit dzienny 2 opak. z rabatem na kartę MB
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:41657faa3cf0de66cf4d8fd5b0df42c17e10d460@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mleko UHT 3\,2% Twój Kubek Mlekovita 1 l – 1\,99 zł/szt. prz
+ y zakupie 6 (było 3\,29)\, z kartą lub aplikacją\, limit dzienny 12 
+ szt. na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 1.99 | szt 6 | jedn 1.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4144d19bbdfb26579f216eb5df044ae5160e2656@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mleka świeże Mleczna Dolina 1 l – drugi 50% taniej\, drugi t
+ ańszy produkt 50% taniej\, z kartą lub aplikacją\, limit dzienny 4 s
+ zt. z rabatem na kartę MB
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1d6e23b758a749f129eef66ed3eee3ad97af80eb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szynka klasyczna Kraina Wędlin – 1\,99 zł/100 g (19\,90 zł/
+ kg\, było 3\,49 zł/100 g)\, z kartą lub aplikacją\, limit dzienny 3
+  kg na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 19.90 | szt 1 | jedn 19.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a9d40fbfda49aa4f6ee8dd25c09219e3c0ca0129@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kiełbasa Podwawelska Kraina Wędlin – 1\,29 zł/100 g (12\,90
+  zł/kg\, było 2\,38 zł/100 g)\, z kartą lub aplikacją\, limit dzie
+ nny 3 kg na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 12.90 | szt 1 | jedn 12.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:26871b9fd81add530851c7e530688b4789e8ef06@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie wędliny Gusto Bello – 2+1 gratis\, najtańszy produ
+ kt gratis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 
+ 2 szt. gratis na kartę MB
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f5e0b3d7424159af29a039b83d185de53a63063d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie paczkowane kabanosy Tarczyński – drugi 70% taniej\,
+  drugi tańszy produkt 70% taniej\, mieszaj dowolnie\, z kartą lub apl
+ ikacją\, limit dzienny 6 szt. z rabatem na kartę MB
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:182b014e08fb0c7aa21e64e5181108a70200c9fe@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie paczkowane wędliny Krakus – drugi 50% taniej\, drug
+ i tańszy produkt 50% taniej\, mieszaj dowolnie\, z kartą lub aplikacj
+ ą\, limit dzienny 3 szt. z rabatem na kartę MB
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:19155e0dd7889fd320e4a66d992c31178c16d5de@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie boczki Kraina Wędlin – drugi 60% taniej\, drugi ta
+ ńszy produkt 60% taniej\, mieszaj dowolnie\, z kartą lub aplikacją\,
+  limit dzienny 3 szt. z rabatem na kartę MB
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:62d05950a6730adb364a8ebc5fc1bd942b411c3c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie parówki Berlinki – drugi 50% taniej\, drugi tańszy
+  produkt 50% taniej\, mieszaj dowolnie\, z kartą lub aplikacją\, limi
+ t dzienny 3 szt. z rabatem na kartę MB
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a37a905771fa8b8736fca910014029b7872d76fa@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szynka zawędzana Kraina Wędlin 250 g – 6\,49 zł/szt. przy 2
+ \, drugi 70% taniej (było 9\,99)\, z kartą lub aplikacją\, limit dzi
+ enny 6 szt. na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 6.49 | szt 2 | jedn 25.96/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fd2379229bf418cc043dfda497dab5b75ab4abd9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szynka gotowana w plastrach Kraina Wędlin Na co dzień 250 g 
+ – 5\,99 zł/szt. przy 2\, drugi 80% taniej (było 9\,99)\, z kartą l
+ ub aplikacją\, limit dzienny 6 szt. na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 5.99 | szt 2 | jedn 23.96/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7e2bd329b5d4581ff92c3c0c6b1dfe29921721df@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szynka w stylu włoskim Kraina Wędlin 400 g – 11\,99 zł/szt.
+  przy 2\, drugi 50% taniej (było 15\,99)\, z kartą lub aplikacją\, l
+ imit dzienny 6 szt. na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 11.99 | szt 2 | jedn 29.98/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:00f4760c593ff0d3296894e1bfafd0c6fdd49e99@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szynka z wędzarni Kraina Wędlin Select – 3\,49 zł/100 g (34
+ \,90 zł/kg\, było 4\,19 zł/100 g)\, z kartą lub aplikacją\, limit 
+ dzienny 3 kg na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 34.90 | szt 1 | jedn 34.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a4b27aa193fc737d95eeec207699b1ae744b2a0c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szynka z Wędzarni lub Schab z Wędzarni Kraina Wędlin Select 2
+ 00 g – 8\,99 zł/szt. przy 2\, drugi 60% taniej (było 12\,99)\, z ka
+ rtą lub aplikacją\, limit dzienny 6 szt. na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 8.99 | szt 2 | jedn 44.95/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:de692c92682ea19b9671a08077e3035670fdc50d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Schab lub szynka w plastrach ciemnowędzone Kraina Wędlin 400 g
+  – 12\,99 zł/szt. przy 2\, drugi 46% taniej (było 16\,99)\, z kart
+ ą lub aplikacją
+DESCRIPTION:od 2026-12-20 | cena 12.99 | szt 2 | jedn 32.48/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7d393df3e8ab29c5eeeb8033420ea47bbc4892e0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kiełbasa Żywiecka Kraina Wędlin Na co dzień 700 g – 14\,99
+  zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 14.99 | szt 1 | jedn 21.41/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7d921e61b8a39a9385463182e625b71bd58d536c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Salami Biedronka 80 g\, różne rodzaje – 7\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 99.88/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:859e3affbd10d01c0946aa6b816825fd86e0d84b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pasztet belgijski Biedronka 125 g\, różne rodzaje – 5\,99 z
+ ł/szt.
+DESCRIPTION:od 2026-12-20 | cena 5.99 | szt 1 | jedn 47.92/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2b4844e22ef5e2f9646fd1e4d235c1ab9ae39532@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kiełbasa śląska z szynki Kraina Wędlin Select – 2\,99 zł/
+ 100 g (29\,90 zł/kg)
+DESCRIPTION:od 2026-12-20 | cena 29.90 | szt 1 | jedn 29.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1b4e705e726e429805859a93dbd55ecce7ed4bf9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szynka wiejska lub schab z Mościbród Kraina Wędlin Select –
+  4\,49 zł/100 g (44\,90 zł/kg)
+DESCRIPTION:od 2026-12-20 | cena 44.90 | szt 1 | jedn 44.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2361a6b50d6ed5591f7bb4299e358b8e585a2a93@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Polędwiczka szlachetna Kraina Wędlin Select – 5\,49 zł/100 
+ g (54\,90 zł/kg)
+DESCRIPTION:od 2026-12-20 | cena 54.90 | szt 1 | jedn 54.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fa74ca37474cef9fa7aec92d97905498a63cde29@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Filet z piersi kaczki pieczony Biedronka – 7\,99 zł/100 g (79
+ \,90 zł/kg)
+DESCRIPTION:od 2026-12-20 | cena 79.90 | szt 1 | jedn 79.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2468aba2ffd71b3d2f177e7b9b796998245fb1c1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kiełbasa krakowska Biedronka 100 g\, wołowina\, gęsina – 7\
+ ,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 79.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ab48e3df82bda3222f65297d99f31982367c9287@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mięso Prosto do piekarnika Biedronka: schab wieprzowy ze śliwk
+ ą\, karkówka wieprzowa\, szynka świąteczna wieprzowa – 1+1 opakow
+ anie gratis\, opakowanie o mniejszej wadze gratis\, mieszaj dowolnie (b
+ yło 29\,99 zł/kg)\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e52b27b7b78a56ab878156ec9df80a1db388f625@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty z linii Wolno Gotowane Kraina Mięs – drugi
+  50% taniej\, drugi tańszy produkt 50% taniej\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b216cac626218f7a66be23e75cc9cbf3dc50c9c5@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Porcje z fileta z łososia atlantyckiego Marinero – 6\,99 zł/
+ 100 g (było 8\,99)\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 1 | jedn 69.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e7de23f175d8fd46839bc834e0a9a6ba3bf31f32@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Dorsz atlantycki filet ze skórą\, porcja rodzinna – 8\,99 z
+ ł/100 g
+DESCRIPTION:od 2026-12-20 | cena 8.99 | szt 1 | jedn 89.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ce202989d13df234d3df769b00daa35f3a5f6b61@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Filet z dorsza atlantyckiego z Grenlandii Marinero – 5\,99 zł
+ /100 g (było 7\,99)\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20 | cena 5.99 | szt 1 | jedn 59.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5284ab9ebc62c793e8a8bbb8e3f124423460649d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pstrąg filet rodzinna porcja Marinero – 4\,99 zł/100 g
+DESCRIPTION:od 2026-12-20 | cena 4.99 | szt 1 | jedn 49.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:236de63e6ea50b6993740830841c30f051bd1244@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Polędwica z dorsza atlantyckiego Ocean Blue – 9\,99 zł/100 g
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 1 | jedn 99.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f8c8bdaa837f68ae57305749e53e9e2b25fd9fd9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Łosoś pieczony Marinero z grzybami / z suszoną śliwką – 1
+ 2\,99 zł/100 g
+DESCRIPTION:od 2026-12-20 | cena 12.99 | szt 1 | jedn 129.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5b326d3a0fd1d79d80cb40945af83f217b1f95c2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Filet z sandacza ze skórą Marinero – 6\,49 zł/100 g
+DESCRIPTION:od 2026-12-20 | cena 6.49 | szt 1 | jedn 64.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1c09b9d65bca6a7adbe16671bd4c5f14626e53a1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Wszystkie produkty Winiary – 2+1 gratis\, najtańszy produkt g
+ ratis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 4 sz
+ t. gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c1ab2f23071a27d3ec5daa02e3bc68c4bf07e830@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie śledzie – 2+1 gratis\, najtańszy produkt gratis\, 
+ mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 2 szt. grati
+ s na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7511ddd7051029df74909b174a86810ff4d16f75@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie ryby mrożone – 2+1 gratis\, najtańszy produkt grat
+ is\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5ee9272117904eeeabb84e1d2599c3e56000289c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie chłodzone pierogi\, krokiety i uszka – 2+1 gratis\,
+  najtańszy produkt gratis\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e14d69b03e2451366dd296d24365f5f87d022efe@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie mąki i skrobia – 2+1 gratis\, najtańszy produkt gr
+ atis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 4 szt
+ . gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3444d8cd942be68ee5c1d097a9d4e6035686c59d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Jodła kaukaska kopana\, wysokość 150-180 cm – 89\,99 zł/sz
+ t.
+DESCRIPTION:od 2026-12-20 | cena 89.99 | szt 1 | jedn 89.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:42768bbc3e18a0eef857235695e464c5c066af1c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Jemioła polska – 6\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 1 | jedn 6.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:15aea89f0f8d685a0da9fc47860fa771f884e15a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Goldcrest Wilma\, średnica doniczki 13 cm – 10\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 10.99 | szt 1 | jedn 10.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7fb1652bb628aad079d365313de9fda54c269e72@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Poinsecja 7-pędowa\, średnica doniczki 17 cm – 24\,99 zł/sz
+ t.
+DESCRIPTION:od 2026-12-20 | cena 24.99 | szt 1 | jedn 24.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8b37f9112f81ccbc2de940e92879d0389a07c1dc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Poinsecja 5-pędowa\, średnica doniczki 13 cm – 15\,99 zł/sz
+ t.
+DESCRIPTION:od 2026-12-20 | cena 15.99 | szt 1 | jedn 15.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f0fcb50384870b1db7529c3df88c54bd62ec2ab0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Schlumbergera w papierowej osłonce\, średnica doniczki 9 cm 
+ – 8\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 8.99 | szt 1 | jedn 8.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9d5df8f7b1c38cc967aa9bec757de9ba0e519a24@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kawy MK Café – drugi 60% taniej\, drugi tańszy pro
+ dukt 60% taniej\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dz
+ ienny 2 szt. z rabatem na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0213a6c7fc4049eb48d6dc6a8ae57db3b776f505@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kawy rozpuszczalne Cafe d'Or – drugi 60% taniej\, dr
+ ugi tańszy produkt 60% taniej\, mieszaj dowolnie\, z kartą lub aplika
+ cją\, limit dzienny 2 szt. z rabatem na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3293b1921f941c4b6c9b7def5ff306d719c14f19@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Herbaty Lipton 20 torebek – drugi za 1 zł\, drugi tańszy pro
+ dukt za 1 zł\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzie
+ nny 3 opak. za 1 zł na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a2e18265c3cf7b5502346daf111bdbc8b0f0f9f4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Soki\, smoothies i napoje Vital Fresh – drugi 50% taniej\, dru
+ gi tańszy produkt 50% taniej\, mieszaj dowolnie\, opłata kaucyjna
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ff8119f1a73e365e857d2ff46024636ebe7af3f8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie soki\, nektary i napoje Riviva – 2+1 gratis\, najta
+ ńszy produkt gratis\, mieszaj dowolnie\, opłata kaucyjna
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a0c7650ad34ca2fd28cf08929e66f279a73b1d99@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Makowiec z bakaliami Biedronka 600 g – 16\,99 zł/szt. (było 
+ 18\,99)
+DESCRIPTION:od 2026-12-20 | cena 16.99 | szt 1 | jedn 28.32/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9f6531d8f8f67d3761b89fe554d2d5ae2a1f3724@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Sernik z polewą czekoladową E. Wedel 600 g – 21\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 21.99 | szt 1 | jedn 36.65/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:70a9a726773d1345592f1f2035cba507ca1ed542@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Ciasto marchewkowa fantazja 380 g – 20\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 20.99 | szt 1 | jedn 55.24/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bac69d41df05716639f63ebb14a724827549a767@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Ciasto orzechowiec 450 g – 21\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 21.99 | szt 1 | jedn 48.87/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1fd2fe874d9aaf3f7caae5bcff9b962fbbcc45ae@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Tarta serowa 400 g – 20\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 20.99 | szt 1 | jedn 52.48/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:19924656b3b5cef49a93b2892ea25be856ff165e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Tort makowy 700 g – 25\,99 zł/szt.\, tylko w wybranych sklepa
+ ch
+DESCRIPTION:od 2026-12-20 | cena 25.99 | szt 1 | jedn 37.13/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cf171f93d7cb11c86cb87b9bf970013b3d49543f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Mini serniki w polewach 6 szt. 540 g – 26\,99 zł/opak.\, tylk
+ o w wybranych sklepach
+DESCRIPTION:od 2026-12-20 | cena 26.99 | szt 1 | jedn 49.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:accfeea4c914c122c89fa52ce02a6863bf507b19@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Ciasto świąteczne brownie 350 g – 24\,99 zł/szt.\, tylko w 
+ wybranych sklepach
+DESCRIPTION:od 2026-12-20 | cena 24.99 | szt 1 | jedn 71.40/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:071e1182247f14b23f19631a21c6ef4697d2f2e6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Ciasto czekolmak 520 g – 22\,99 zł/szt.\, tylko w wybranych s
+ klepach
+DESCRIPTION:od 2026-12-20 | cena 22.99 | szt 1 | jedn 44.21/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f9e08a639457ae3ce577564ad7cbdb204aa39ea1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Ciasto makowe świąteczne 550 g – 21\,99 zł/szt.\, tylko w w
+ ybranych sklepach
+DESCRIPTION:od 2026-12-20 | cena 21.99 | szt 1 | jedn 39.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cb107018671164579e1d0165c229e52b7004d862@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie pierniki Kopernik – 2+2 gratis\, 2 najtańsze produk
+ ty gratis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 
+ 2 szt. gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7d8104e9d2080641b6bb59445d8e15d5d1764785@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie czekolady Milka\, Kinder\, Lindt i Nussbeisser – 3+1
+  gratis\, najtańszy produkt gratis\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ecfd00beca4f863a91b20cc7ee59bfa7e19bb9db@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Czekoladki Merci 210-250 g – 14\,95 zł/szt. przy 2 (było 23\
+ ,99)\, z kartą lub aplikacją\, limit dzienny 4 szt. na kartę
+DESCRIPTION:od 2026-12-20 | cena 14.95 | szt 2 | jedn 71.19/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7243fc5201a8053e4d410a11a5af4176dde57b51@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Praliny Toffifee 200 g – 10\,79 zł/szt. przy 2 (było 15\,99)
+DESCRIPTION:od 2026-12-20 | cena 10.79 | szt 2 | jedn 53.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cccfabec0ac626f1f54a3cc3e68615bfeda778b9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie czekolady E. Wedel – 2+2 gratis\, 2 najtańsze produ
+ kty gratis\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny
+  4 szt. gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4fb562d9998801584006be5c0ed62165087b1d2d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie świąteczne cukierki na wagę – kup min. 400 g i za
+ płać 30% taniej\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ae9571b96e26834b9ec9bc1dfddaa7d55493f71a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie ciastka i wafle Bonitki – drugi za 1 zł (drugi tań
+ szy produkt za 1 zł)\, mieszaj dowolnie\, z kartą lub aplikacją\, li
+ mit dzienny 4 szt. za 1 zł na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5a07126e33d6a86ce525b225aa2d1bc440ddfb26@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie słodycze Meltié – 2+1 gratis (najtańszy produkt g
+ ratis)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c27d9dc6ed9537a060a9e6863c61f97458b9c20c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie figurki świąteczne – 2+2 gratis (2 najtańsze prod
+ ukty gratis)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:462f9538f8698a1606c0e387b7da4bf7c3419f9e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie świąteczne słodycze Magnetic – 2+2 gratis (2 najt
+ ańsze produkty gratis)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:db8263ff084e52287134f931df5b650f2e1b8773@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie bakalie Bakad'Or – 2+1 gratis (najtańszy produkt gr
+ atis)\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 2 sz
+ t. gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9fd3d19a650e8bdfa17cd3840334451baf8d7c1a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie słodycze Biedronka – drugi 50% taniej (drugi tańsz
+ y produkt 50% taniej)\, mieszaj dowolnie\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:aa3f80542942de86a0d28490dad94059018f8212@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Sok 100% jabłko Hortex 1 l – 3+3 gratis\, średnio 1\,90 zł/
+ szt. przy 6 (było 3\,79)\, z kartą lub aplikacją\, limit dzienny 3 s
+ zt. gratis na kartę
+DESCRIPTION:od 2026-12-20 | cena 1.90 | szt 6 | jedn 1.90/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3cf7695527ba786f4ea0cf815d9dd9d515080d9b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój gazowany Coca-Cola\, Coca-Cola Zero\, Fanta\, Sprite 1\,7
+ 5 l – 5\,98 zł/szt. przy 4 (było 9\,59)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20 | cena 5.98 | szt 4 | jedn 3.42/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a241ce5886736b3ef3cf8d2db64b6bad7864734a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój niegazowany Ice Tea Remsey 1\,5 l\, różne rodzaje – 1
+ \,99 zł/szt. przy 3 (było 3\,49)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20 | cena 1.99 | szt 3 | jedn 1.33/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:52e03db797756cf87842b8e5b5407f2ac1e47eec@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Woda mineralna Muszynianka 1\,5 l\, gazowana i niegazowana – 1
+ \,99 zł/szt. przy 12 (było 3\,29)
+DESCRIPTION:od 2026-12-20 | cena 1.99 | szt 12 | jedn 1.33/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f9ec12d43984bcb25a4103cc64fafc5dc45b5e8a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój gazowany Coca-Cola 2\,5 l\, original taste i zero cukru 
+ – 7\,49 zł/szt. przy 2 (było 8\,99)
+DESCRIPTION:od 2026-12-20 | cena 7.49 | szt 2 | jedn 3.00/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1cbbeeb984f9a2a069e6bc864629637acc32cdd2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój gazowany 1 l: Coca-Cola\, Coca-Cola Zero\, Coca-Cola Zero
+  Zero\, Fanta\, Fanta Zero\, Sprite\, Sprite Zero – 4\,95 zł/szt. pr
+ zy 3 (było 7\,49)\, mieszaj dowolnie\, dodatkowo przy zakupie 2 dowoln
+ ych napojów Coca-Cola 1 l puszka Coca-Coli 200 ml gratis
+DESCRIPTION:od 2026-12-20 | cena 4.95 | szt 3 | jedn 4.95/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1a4d7a3b8971b4d43a9f1096de61d5d5ca756f56@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie zestawy kosmetyczne – 1+1 gratis (tańszy produkt gr
+ atis)\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 2 op
+ ak. gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d35afd7efc0f6c77ba50c5c3c27b5a689c8d8fbc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty do golenia Gillette – 1+1 gratis (tańszy p
+ rodukt gratis)\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzi
+ enny 2 opak. gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:43432b40e50459964ac3c1c3b7ddd02dc286a9dd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kosmetyki do makijażu Niuqi – 2+2 gratis (2 najtań
+ sze produkty gratis)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e9808474865470aba7443508f8049f64e579b3f7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie mydła Linda – 2+1 gratis (najtańszy produkt gratis
+ )\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:580e6a90a462bf43394435d8ed22467fb7df868c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kosmetyki Made in Lab – 1+1 gratis (tańszy produkt 
+ gratis)\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 2 
+ szt. gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:da9c377dd3dee771a66bea705314a6837d7ee179@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kosmetyki Axe – 1+1 gratis (tańszy produkt gratis)\
+ , mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 2 szt. gra
+ tis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0a4ce08f961ec9fbe1bfa8d32c463414e02c6882@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kosmetyki do włosów Elseve – 1+1 gratis (tańszy p
+ rodukt gratis)\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzi
+ enny 2 szt. gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:700bc7d536c1a98c0d61156ec3ab7d48f05eefa2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kosmetyki do włosów Taft – drugi 70% taniej (drugi
+  tańszy produkt 70% taniej)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:849c64fcff06a55b78b0ee93c5a051fb9843f6b9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płatki kosmetyczne Be Beauty – 2+1 gratis (najtańszy produkt
+  gratis)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b961aeb1a1face6c570020881f4b47218860dbcd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Elmex – drugi za 5 zł (drugi tańszy produ
+ kt za 5 zł)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f94f03780fa65a3ebb5fedb4798f59c3f4635b5c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Oral-B – drugi za 1 zł (drugi tańszy prod
+ ukt za 1 zł)\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzie
+ nny 2 opak. za 1 zł na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c73bb9bc2075e36bf4c6c57b1d60c6f26b65b852@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Cif i Domestos – 1+1 gratis (tańszy produk
+ t gratis)\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 
+ 2 szt. gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e6a47a1c4c97817b26cbaf901e30b8c630263b2e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Fairy – drugi 80% taniej (drugi tańszy pro
+ dukt 80% taniej)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:63acb30a547cf7aa3e01d240384eecc05cd49782@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Ariel – drugi 80% taniej (drugi tańszy pro
+ dukt 80% taniej)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3e85effff111b5260563de8f87f9151abd3659c1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Lenor – drugi 80% taniej (drugi tańszy pro
+ dukt 80% taniej)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f48029072d3eca08594d7cc3da6358c6c0ea178a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Air Wick – drugi 80% taniej (drugi tańszy 
+ produkt 80% taniej)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e6b97ea6b5e6d3e9451d711db77fdf9987365c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Lovela (produkty dla niemowląt/dzieci) – d
+ rugi 70% taniej (drugi tańszy produkt 70% taniej)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9c05d8b3d26e666ca9cf3a5ed1147ea4ae8d5555@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Ultra – drugi 70% taniej (drugi tańszy pro
+ dukt 70% taniej)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3e87f4704e7c62261caae2d093d7f813bea9d8fe@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie worki na śmieci – 3+3 gratis (3 najtańsze produkty
+  gratis)\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny 6
+  opak. gratis na kartę
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2599535e03c8e00bc1f564e4abd141af1b4db7ac@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kapsułki do prania Vizir All in 1 Pods 22 szt.\, alpejska świe
+ żość i do kolorów – 1+1 gratis\, średnio 18\,35 zł/opak. przy 2
+  (było 36\,69)\, z kartą lub aplikacją\, limit dzienny 2 opak. grati
+ s na kartę
+DESCRIPTION:od 2026-12-20 | cena 18.35 | szt 2 | jedn 0.83/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7b6effa981589f181d35ab5d81458ef9dc6994a9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Eden – drugi 70% taniej (drugi tańszy prod
+ ukt 70% taniej)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b4ebe355726e561b91cf0d3a676f3034baa58fe1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie pieluchomajtki Dada Extra Care Pants – drugi 75% tan
+ iej (drugi tańszy produkt 75% taniej)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c695285e96fca4cf64e0386d5ff50b425dec8c44@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie pieluszki Dada Extra Care – drugi 80% taniej (drugi 
+ tańszy produkt 80% taniej)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0f1d86050745544fe5c01801d10778610f12dc01@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Banany na wagę – 2\,99 zł/kg (było 6\,99)\, tylko z aplikac
+ ją\, limit łączny 2 kg na konto w okresie promocji
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 1 | jedn 2.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5d64d5f025543035d4dedd3ea6302a0ba015765b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Pomidory papryczkowe na wagę\, czerwone i pomarańczowe – 12\
+ ,99 zł/kg (było 29\,99)
+DESCRIPTION:od 2026-12-20 | cena 12.99 | szt 1 | jedn 12.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ff5041cf458df56d18b90debb382c943697666bf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Winogrono jasne bezpestkowe na wagę – 14\,99 zł/kg (było 19
+ \,99)
+DESCRIPTION:od 2026-12-20 | cena 14.99 | szt 1 | jedn 14.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:db51c8306f4da26a485b57669f15530a5c56a332@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Ziemniaki jadalne polskie na wagę – 0\,99 zł/kg (było 1\,99
+ )
+DESCRIPTION:od 2026-12-20 | cena 0.99 | szt 1 | jedn 0.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:617ca3afb534dea705fa23a756d7134f95172316@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Pomidor malinowy polski układany na wagę – 16\,99 zł/kg (by
+ ło 24\,99)
+DESCRIPTION:od 2026-12-20 | cena 16.99 | szt 1 | jedn 16.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:24f1d9b560d2b08229eb7640148fe616d35d54a3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Kaki szt. – 1+1 gratis\, każda z 2 szt. 2\,49 zł/szt. (było
+  4\,99)
+DESCRIPTION:od 2026-12-20 | cena 2.49 | szt 2 | jedn 2.49/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:069dbd6d88547e6ca05006e98ccaf83e3fe4e859@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Pomarańcze deserowe na wagę – 2\,49 zł/kg (było 6\,99)\, t
+ ylko z aplikacją\, limit łączny 2 kg na konto w okresie promocji
+DESCRIPTION:od 2026-12-20 | cena 2.49 | szt 1 | jedn 2.49/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3b29401f875c1bd811127cbf96247b57c706d49f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Pomidor śliwkowy opak. 500 g – 4\,99 zł/opak. (było 8\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.99 | szt 1 | jedn 9.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d0b1494f1939a13640587f5f5e13c167d19661c5@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Winogrono mołdawskie na wagę – 7\,99 zł/kg (było 9\,99)
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 7.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:119d4ba1cc13f73a2a19eaff08fd343ea9c473f5@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Artykuły przemysłowe\, tekstylia\, zabawki i książki – 50%
+  rabatu na każdy przy zakupie min. 4 produktów promocyjnych\, mieszaj
+  dowolnie\, z kartą lub aplikacją\, limit dzienny 12 szt. z rabatem n
+ a kartę\, wyłączone m.in. gadżety WOŚP\, fajerwerki\, LEGO\, Dafi\
+ , Gatta\, Carla Bonetti\, ekspresy Delta\, skarpety i rajstopy Clevé\,
+  żarówki Philips\, papier ksero\, szczoteczki Oral-B\, gry Rebel\, se
+ kretny wideopamiętnik\, wideo walkie-talkie\, Soccer Dash i Soccer Bot
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:22156571680fc94ea378333220f2db7e80120bc1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261224
+SUMMARY:Fajerwerki – 2+1 gratis (przy zakupie 3 produktów promocyjnyc
+ h najtańszy gratis)\, mieszaj dowolnie\, z kartą lub aplikacją\, lim
+ it dzienny 3 szt. gratis na kartę
+DESCRIPTION:od 2026-12-19
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bd0909d7dc3d7ef64ffa42b80d611a2aa8999fb9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Mandarynka na wagę – 3\,99 zł/kg (było 9\,99)\, tylko z apl
+ ikacją\, limit łączny 2 kg na konto w okresie promocji
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 1 | jedn 3.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7d9b178ebea54cf7ab9e1cfb22bad2b9a5635471@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Mandarynka opak. 1 kg – 2\,99 zł/opak. (było 8\,99)
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 1 | jedn 2.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1b53484b16fb34eccf610d260be09fddf1ddba90@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Borówki amerykańskie opak. 300 g – 14\,99 zł/opak. (było 2
+ 2\,99)
+DESCRIPTION:od 2026-12-20 | cena 14.99 | szt 1 | jedn 49.97/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8bcad281c1610ef46dc20d671382d4131cc40302@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Borówka amerykańska Driscoll's opak. 125 g – 6\,99 zł/opak.
+  (było 8\,99)
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 1 | jedn 55.92/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9468439beb9c170fdd8a237bd3b259b39f03e6a1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Malina Driscoll's 125 g – 7\,99 zł/opak. (było 9\,99)
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 63.92/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8674643089f8600619485a8974c61d262bfd43c1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Truskawki opak. 250 g – 1+1 gratis\, każde z 2 opak. 7\,49 z
+ ł/opak. (było 14\,99)
+DESCRIPTION:od 2026-12-20 | cena 7.49 | szt 2 | jedn 29.96/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:484ca8644f61588e95b1f9b89fe37f3088201ef7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Żurawina opak. 250 g – 9\,99 zł/opak. (było 11\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 1 | jedn 39.96/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:314913082705df47f731f751ac23ae8b1234e2f2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Mandarynki na wagę – zwrot 100% na voucher wartości mandaryn
+ ek przy zakupach za min. 49 zł\, z kartą lub aplikacją\, limit dzien
+ ny 1 kg na kartę\, voucher do wykorzystania 28-29.12.2026
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6cecc5a46eba7425df2b754acc34de6c9d69638a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Smoczy owoc – 11\,99 zł/szt. (było 24\,99)\, tylko w wybrany
+ ch sklepach
+DESCRIPTION:od 2026-12-20 | cena 11.99 | szt 1 | jedn 11.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bc240ce7bf56ee41374be7415cf8458f1996601f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Rzodkiewka pęczek – 1\,49 zł/szt. przy 2\, 1+1 gratis (było
+  2\,99)
+DESCRIPTION:od 2026-12-20 | cena 1.49 | szt 2 | jedn 1.49/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6dcee1c9ac67e37dbe5929f8bae0e29134929c88@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Brokuł 500 g – 3\,99 zł/opak. (było 5\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 1 | jedn 7.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e14cd8bd380baf885c05ab1cd6582a8778526aea@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Awokado Hass – 3\,49 zł/szt. przy 2\, 1+1 gratis (było 6\,99
+ )
+DESCRIPTION:od 2026-12-20 | cena 3.49 | szt 2 | jedn 3.49/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:49e44e9f17d7824eaf91f9b6e16439c05dbad647@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Kiwi Gold – 2\,49 zł/szt. (było 3\,49)
+DESCRIPTION:od 2026-12-20 | cena 2.49 | szt 1 | jedn 2.49/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ed8a62854ec6f1c34d859bdb7a1a2732dd03aa14@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Melon Cantaloupe – 8\,99 zł/szt. (było 12\,99)
+DESCRIPTION:od 2026-12-20 | cena 8.99 | szt 1 | jedn 8.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:82c6b97e3b708f48ccb41d49fce8d3a61677651b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Jabłka świąteczne 3 kg – 4\,99 zł/opak. (było 14\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.99 | szt 1 | jedn 1.66/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e6da681334e46fc94778705657e77ed6cb32cfc6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Świeży filet z piersi kurczaka Kraina Mięs Mega Paka – 12\,
+ 99 zł/kg (było 24\,90)\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20 | cena 12.99 | szt 1 | jedn 12.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cf6b04344af14358a65b9924f6d64c707cc2204a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Świeża ćwiartka kurczaka pakowana próżniowo Kraina Mięs 
+ – 4\,99 zł/kg (było 10\,49)
+DESCRIPTION:od 2026-12-20 | cena 4.99 | szt 1 | jedn 4.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:20289a3aec4ac053b8ee5ee779d796debf5d01e1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Schab wieprzowy bez kości pakowany próżniowo Kraina Mięs –
+  7\,99 zł/kg (było 15\,95)\, z kartą lub aplikacją\, limit dzienny 
+ 5 kg na kartę
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 7.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:894f73f078e42f82ad437339575c9c4878c68ef4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Szynka wieprzowa bez kości pakowana próżniowo Kraina Mięs 
+ – 7\,99 zł/kg (było 15\,49)\, z kartą lub aplikacją\, limit dzien
+ ny 5 kg na kartę
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 7.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bcbfb70d58391c2971d0f8e5c2dffd58c3474fc7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Łopatka wieprzowa bez kości pakowana próżniowo Kraina Mięs 
+ – 7\,99 zł/kg (było 13\,49)\, z kartą lub aplikacją\, limit dzien
+ ny 5 kg na kartę
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 7.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:af744508035462a7a56fc59b01a45965f371337b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Boczek wieprzowy bez kości i skóry pakowany próżniowo Kraina
+  Mięs – 9\,99 zł/kg (było 16\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 1 | jedn 9.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b72021f20a50fddc2f2d2569fbec6195dbb17d86@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Kaczka świeża bez podrobów Kraina Mięs – 9\,99 zł/kg (by
+ ło 16\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 1 | jedn 9.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:80fe2271a5e8eae5a4b4bc70385b55504a437928@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Kiełbasa biała surowa premium Kraina Mięs 500 g\, zawartość
+  mięsa 93% – 9\,99 zł/szt. przy 2\, drugi 32% taniej (było 11\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 2 | jedn 19.98/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a9eefca58cf5e04a1047d3de04f53ca439e8f2f0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Tuszka z indyka Kraina Mięs – 14\,99 zł/kg (było 24\,99)
+DESCRIPTION:od 2026-12-20 | cena 14.99 | szt 1 | jedn 14.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1abe1a8d63f965e9f52cc931eaa4039ae73d1291@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Udziec wołowy – 59\,90 zł/kg (5\,99 zł/100 g)\, supercena
+DESCRIPTION:od 2026-12-20 | cena 59.90 | szt 1 | jedn 59.90/kg wołowego
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:71ea302dd35975db8f634aecf520e1bf4c56180d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Mięso cielęce na pieczeń – 69\,90 zł/kg (6\,99 zł/100 g)\
+ , supercena
+DESCRIPTION:od 2026-12-20 | cena 69.90 | szt 1 | jedn 69.90/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:16a78902317e30fec069a8754c91ad834c5315f7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Wszystkie mięsa mielone Kraina Mięs – 1+1 gratis\, tańszy p
+ rodukt gratis\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:33e4c10833a3e77c6d00b8d285446e02c9286095@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Filet z indyka pakowany próżniowo Kraina Mięs – 19\,99 zł/
+ kg (było 34\,49)
+DESCRIPTION:od 2026-12-20 | cena 19.99 | szt 1 | jedn 19.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:88034f957e849241028bf5c01362032b63e1777f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Karkówka wieprzowa bez kości pakowana próżniowo Kraina Mięs
+  – 11\,99 zł/kg (było 18\,49)
+DESCRIPTION:od 2026-12-20 | cena 11.99 | szt 1 | jedn 11.99/kg mięsa
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:875a2a884e612245731081fd639fb267ea6e1270@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb w stylu włoskim 500 g – 4\,19 zł/szt. przy 2\, drugi 2
+ 0% taniej (było 4\,69)
+DESCRIPTION:od 2026-12-20 | cena 4.19 | szt 2 | jedn 8.38/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:df3121749ca4450022db22d09f6e60263c319b58@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb nowodworski z makiem 410 g – 3\,59 zł/szt. przy 2\, dru
+ gi 20% taniej (było 3\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.59 | szt 2 | jedn 8.76/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9d38bdbc0e9ddf93106fccd2e506e1d620c8d77c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb słonecznikowy 480 g – 3\,45 zł/szt. przy 2\, drugi 20%
+  taniej (było 3\,85)
+DESCRIPTION:od 2026-12-20 | cena 3.45 | szt 2 | jedn 7.19/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:73448242129f91df3292d767b07267d0fc9ab5c8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Bułka paryska 240 g – 2\,69 zł/szt. przy 2\, drugi 20% tanie
+ j (było 2\,99)
+DESCRIPTION:od 2026-12-20 | cena 2.69 | szt 2 | jedn 11.21/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c65bf23f6603cc7f82cb5e6dd9ca81293441ea53@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb całe ziarno 300 g – 4\,49 zł/szt. przy 2\, drugi 20% t
+ aniej (było 4\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.49 | szt 2 | jedn 14.97/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9303b7bffd0a951cfc6666e5f0021036455b21bd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb żytni z kapustą kiszoną 400 g – 3\,99 zł/szt. (było
+  4\,69)
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 1 | jedn 9.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1a66de3a51cb31f6199af61d6db57d2578db0290@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb z dynią 400 g – 5\,49 zł/szt.\, supercena\, nowość
+DESCRIPTION:od 2026-12-20 | cena 5.49 | szt 1 | jedn 13.73/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8fd225e611d23e2a6e7739f112b07723820515d8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb Rodzinny z pieca 410 g – 3\,59 zł/szt. przy 2\, drugi 2
+ 0% taniej (było 3\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.59 | szt 2 | jedn 8.76/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:62752c85a0f86f412fe720f717469586aa6d5d0d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb słowiański 380 g – 3\,85 zł/szt. przy 2\, drugi 20% t
+ aniej (było 4\,29)
+DESCRIPTION:od 2026-12-20 | cena 3.85 | szt 2 | jedn 10.13/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:da23349984e2797711f1d61bbcb3d44b0d1fd45c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb orkiszowy z ziarnami 410 g – 4\,75 zł/szt. przy 2\, dru
+ gi 20% taniej (było 5\,29)
+DESCRIPTION:od 2026-12-20 | cena 4.75 | szt 2 | jedn 11.59/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b8ca0e235701d13471ea8c52dfa2583723242627@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb fitness 410 g – 3\,75 zł/szt. przy 2\, drugi 20% taniej
+  (było 4\,19)
+DESCRIPTION:od 2026-12-20 | cena 3.75 | szt 2 | jedn 9.15/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:732ccb9ff8dc15bfabd561827b7f7e096900b20f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chleb żytni 100% bez dodatku drożdży 450 g\, niski IG 52 – 
+ 3\,45 zł/szt. przy 2\, drugi 20% taniej (było 3\,85)
+DESCRIPTION:od 2026-12-20 | cena 3.45 | szt 2 | jedn 7.67/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ea57bd979eebfde68fcdd1a68e17624667257b0c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chałka ręcznie zawijana z kruszonką 320 g – 4\,75 zł/szt. 
+ przy 2\, drugi 20% taniej (było 5\,29)
+DESCRIPTION:od 2026-12-20 | cena 4.75 | szt 2 | jedn 14.84/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cd36f53d20966c6fe45f939264761a2c396beb1b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pierniczki do dekoracji 13-18 g – 0\,69 zł/szt. (było 0\,99)
+DESCRIPTION:od 2026-12-20 | cena 0.69 | szt 1 | jedn 0.69/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb61959b8d6ed231d66c8c3229abf64ddee0af2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pasztecik z kapustą i pieczarkami 40 g – 0\,95 zł/szt. przy 
+ 8 (było 1\,09)
+DESCRIPTION:od 2026-12-20 | cena 0.95 | szt 8 | jedn 23.75/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0dec2a121f46322734a0cf58176864f8855fa2e7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Zestaw napój gazowany Coca-Cola lub Coca-Cola Zero Cukru 200 ml
+  i zapiekanka z pieczarkami\, serem\, ketchupem i szynką 150 g – 7\,
+ 08 zł/zestaw (napój 3\,29 zł\, zapiekanka w zestawie 3\,79 zł)\, z 
+ kartą lub aplikacją\, limit dzienny 1 zestaw na kartę
+DESCRIPTION:od 2026-12-20 | cena 7.08 | szt 1 | jedn 7.08/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fa8a57128d4f6bebd445b211c5a1351d485c6334@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Bułka z ziarnem długa fermentacja 70 g – 0\,20 zł/szt. przy
+  zakupie jednego dowolnego dodatku do zestawu śniadaniowego\, z kartą
+  lub aplikacją\, codziennie do godziny 10:00\, limit dzienny 5 bułek 
+ i 1 zestaw na kartę
+DESCRIPTION:od 2026-12-20 | cena 0.20 | szt 1 | jedn 2.86/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:be51bd3774d59e19c1e6ed76bac2033294467848@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Bułka wyśmienita długa fermentacja 70 g – 0\,20 zł/szt. pr
+ zy zakupie jednego dowolnego dodatku do zestawu śniadaniowego\, z kart
+ ą lub aplikacją\, codziennie do godziny 10:00\, limit dzienny 5 bułe
+ k i 1 zestaw na kartę
+DESCRIPTION:od 2026-12-20 | cena 0.20 | szt 1 | jedn 2.86/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:abb67c1677bfede87af82693923b0c25149888e9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Bułka grahamka ze słonecznikiem długa fermentacja 75 g – 0\
+ ,20 zł/szt. przy zakupie jednego dowolnego dodatku do zestawu śniadan
+ iowego\, z kartą lub aplikacją\, codziennie do godziny 10:00\, limit 
+ dzienny 5 bułek i 1 zestaw na kartę
+DESCRIPTION:od 2026-12-20 | cena 0.20 | szt 1 | jedn 2.67/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c026a7af42f0d2435b272bb755b27e4bb5dd9f72@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Łosoś marynowany z sosem Marinero 100 g + 20 g sos\, różne r
+ odzaje – 15\,99 zł/szt.\, dodatek do zestawu śniadaniowego z bułk
+ ą za 0\,20 zł\, z kartą lub aplikacją\, codziennie do godziny 10:00
+DESCRIPTION:od 2026-12-20 | cena 15.99 | szt 1 | jedn 133.25/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:89ea002a868d51d8ca97d22282ee0df873fe26a8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Filet pieczony z kurczaka Duda 200 g – 9\,79 zł/szt.\, dodate
+ k do zestawu śniadaniowego z bułką za 0\,20 zł\, z kartą lub aplik
+ acją\, codziennie do godziny 10:00
+DESCRIPTION:od 2026-12-20 | cena 9.79 | szt 1 | jedn 48.95/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:54a79ed897c2815841eb1892f281684d404c8554@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Serek puszysty klasyczny Delikate 150 g – 3\,99 zł/szt.\, dod
+ atek do zestawu śniadaniowego z bułką za 0\,20 zł\, z kartą lub ap
+ likacją\, codziennie do godziny 10:00
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 1 | jedn 26.60/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6b392c3f7da2157e1f3e5894049e4748d9d000c6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Rwaniec cynamonowy 360 g – 7\,49 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 7.49 | szt 1 | jedn 20.81/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a99840124a787c2d88d8c16782c52e7e2741512f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Rwaniec drożdżowy z twarogiem 450 g – 7\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 17.76/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9d089f63fbe88192b5d3f0a49d3926bf0a6dca47@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261222
+SUMMARY:Rwaniec makowy z płatkami migdałowymi 360 g – 9\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 1 | jedn 27.75/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3fc57988fe3f77ee1ed0ef0d83f0444e460f0362@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pastylki mleczne Droste 80-90 g\, różne rodzaje – 7\,99 zł/
+ szt.
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 99.88/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:36fa5c4674a28c089cdb139ef84e91db9b919c95@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deser z zabawką Minecraft 160 g\, waniliowy i truskawkowy – 1
+ 6\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 16.99 | szt 1 | jedn 106.19/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d87b638766788867b6d6e692ae604aef70bb9315@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Twaróg Krajanka półtłusty Delikate 500 g – 5\,99 zł/szt. 
+ przy 2\, drugi 50% taniej (było 7\,99)\, z kartą lub aplikacją\, lim
+ it dzienny 4
+DESCRIPTION:od 2026-12-20 | cena 5.99 | szt 2 | jedn 11.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a816e76767e7dd4602edda29aa9f5ea4af18cabf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Śmietana 18% Piątnica 200 g – 2\,19 zł/szt. przy 2\, drugi 
+ 42% taniej (było 2\,79)
+DESCRIPTION:od 2026-12-20 | cena 2.19 | szt 2 | jedn 10.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bc387afe8159d84449610006ae5acf79620d3cdb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Śmietanka UHT 30% Łaciata 500 ml – 7\,99 zł/szt. przy 2\, d
+ rugi 40% taniej (było 9\,99)
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 2 | jedn 15.98/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ca8817a609b87520c8ef09baefba64a0f4be2da7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Śmietany Mleczna Dolina 400 g – drugi 40% taniej\, mieszaj do
+ wolnie\, z kartą lub aplikacją\, limit dzienny 4 z rabatem
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ca86fb14968179e2fb32240d4c6a7a092259ae37@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Twaróg półtłusty krajanka Łowicz – 1\,99 zł/100 g
+DESCRIPTION:od 2026-12-20 | cena 1.99 | szt 1 | jedn 19.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2d017746fe682c4795c6e6362703d45226777cc4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ser żółty w plastrach Rycki Edam 135 g – 3\,99 zł/szt. prz
+ y 3\, 35% taniej (było 6\,19)
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 3 | jedn 29.56/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c3796cd59b6eee2f9e68aa959dc2f73b0a1e3871@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Serki mini Babybel 60 g – 5\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 5.99 | szt 1 | jedn 99.83/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b30c33078f168b1e15937ad88c3b9c658ece32ba@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ser Kaszubski Klinek z truflą Stara Mleczarnia – 6\,99 zł/10
+ 0 g
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 1 | jedn 69.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:92b3686347b8de81c0dda942bd21400f26f1f8ec@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deska serów niderlandzkich 210 g – 14\,99 zł/szt.\, tylko w 
+ wybranych sklepach
+DESCRIPTION:od 2026-12-20 | cena 14.99 | szt 1 | jedn 71.38/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4f18d0869e8e957a6b84f12b47ef16968f67d22c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Parmigiano Reggiano Biedronka 200 g – 24\,99 zł/szt.\, tylko 
+ w wybranych sklepach
+DESCRIPTION:od 2026-12-20 | cena 24.99 | szt 1 | jedn 124.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2d7db5bb1f1eb31827018ecf11536ab0137e00a8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ser pleśniowy Camembert President 120 g\, naturalny i aromatycz
+ ny – 5\,49 zł/szt. przy 2\, drugi 42% taniej (było 6\,99)
+DESCRIPTION:od 2026-12-20 | cena 5.49 | szt 2 | jedn 45.75/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:334dca0836142de1e8ac6d892cd7bb85a0ad1c39@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Puszysty serek twarogowy Almette 150 g\, różne rodzaje – 3\,
+ 99 zł/szt. przy 3\, 38% taniej\, mieszaj dowolnie (było 6\,49)
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 3 | jedn 26.60/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:368df61c64131c3163ed2ec4d65a9afbd986f472@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ser Mascarpone Galbani 500 g – 12\,99 zł/szt.\, 35% taniej (b
+ yło 19\,99)
+DESCRIPTION:od 2026-12-20 | cena 12.99 | szt 1 | jedn 25.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5189b9e22c08d2867ebc7ffb01d5ccfe556b05da@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Jogurt pitny skyr wysokobiałkowy Fruvita 360 g\, różne rodzaj
+ e – 3\,99 zł/szt. przy 3\, 20% taniej (było 4\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 3 | jedn 11.08/kg pitnego
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5873da10b8df822293a973087e9582be177dc2f3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Serek Tartare Apérifrais 100 g – 9\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 1 | jedn 99.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c99d4869eb53c0111dfc5951d5499bdcf645082a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Serek homogenizowany Piątnica 150 g\, różne rodzaje – 2\,49
+  zł/szt. przy 3\, 20% taniej\, mieszaj dowolnie (było 3\,15)
+DESCRIPTION:od 2026-12-20 | cena 2.49 | szt 3 | jedn 16.60/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0d5be194ff30ec66790437d71b4001b8e0229b08@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Tłuszcz do smarowania Flora Original 400 g – 7\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 19.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f9d6ef0c0cacc455ea40949c60cf04bf96e9225c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Serek Tutti 150 g\, różne rodzaje – 1\,59 zł/szt. przy 3\, 
+ 20% taniej\, mieszaj dowolnie (było 1\,99)
+DESCRIPTION:od 2026-12-20 | cena 1.59 | szt 3 | jedn 10.60/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d7bcc54a328127dbdb326ef3f8068120414f257a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deser mleczno-czekoladowy Monte Zott 150 g – 2\,99 zł/szt. pr
+ zy 2\, drugi 56% taniej (było 4\,19)
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 2 | jedn 19.93/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2653e1f50522ab251168ef538df69f1dfa103f1b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deser z ricottą Gusto Bello 95 g\, z sosem czekoladowym lub z o
+ woców leśnych – 7\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 84.11/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:68174b0720ee58fce84f3b267b07fefe5fdd6d37@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deser Gusto Bello 90 g\, karmelowy i cappuccino – 7\,99 zł/sz
+ t.
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 1 | jedn 88.78/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8fc2d42e14d96380caa6bf59c854de093f560e3b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ser Burrata Gusto Bello 125 g – 5\,99 zł/szt. przy 2\, drugi 
+ 40% taniej (było 7\,49)\, z kartą lub aplikacją\, limit dzienny 4
+DESCRIPTION:od 2026-12-20 | cena 5.99 | szt 2 | jedn 47.92/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ab6167fa468100a74566e538be11dc19d80bfda2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Lody Marletto Good Lood 463 ml\, Latte Macchiato i Wanilia bourb
+ on z palonym masłem – 19\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 19.99 | szt 1 | jedn 43.17/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ef8c4cb0a2a608d354d97afb4bef2c3ac8fe7081@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Krewetki białe blanszowane Marinero 225 g – 1+1 gratis (było
+  19\,99)\, z kartą lub aplikacją\, limit dzienny 3 gratis
+DESCRIPTION:od 2026-12-20 | cena 10.00 | szt 2 | jedn 44.42/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6f803c3f831592602e3d3faf63afaa47e28ed0cf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Uszka z kapustą i grzybami Nasze Smaki 750 g – 4\,99 zł/szt.
+ \, 50% taniej (było 9\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.99 | szt 1 | jedn 6.65/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5ffb846009fb6d04336d3410af9595c42ea7c95f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Podgrzybki lub borowiki Mroźna Kraina 250 g – 8\,99 zł/szt. 
+ przy 2\, drugi 36% taniej (było 10\,99)
+DESCRIPTION:od 2026-12-20 | cena 8.99 | szt 2 | jedn 35.96/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7bf628e8eea055088729adafd5eb613985849e84@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Zupa grzybowa Mroźna Kraina 450 g – 6\,99 zł/szt. przy 2\, d
+ rugi 44% taniej (było 8\,99)
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 2 | jedn 15.53/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ab299d5a4e7fc1d17f8008206133cd96d13c6712@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pierogi z kapustą i grzybami Nasze Smaki 1 kg – 6\,49 zł/szt
+ . przy 2\, drugi 54% taniej (było 8\,99)
+DESCRIPTION:od 2026-12-20 | cena 6.49 | szt 2 | jedn 6.49/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bd85e2679bb6c2ed80a0e7fb476021354ec8a1e4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Krewetki białe surowe w pancerzu bez głowy oczyszczone Mariner
+ o 450 g – 29\,99 zł/szt. przy 2\, drugi 50% taniej (było 39\,99)
+DESCRIPTION:od 2026-12-20 | cena 29.99 | szt 2 | jedn 66.64/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:51a83034de53bf3bda3585c8a049ef631657ff8a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Krewetki w maśle Family Fish 250 g\, różne rodzaje – 24\,99
+  zł/szt.\, tylko w wybranych sklepach
+DESCRIPTION:od 2026-12-20 | cena 24.99 | szt 1 | jedn 99.96/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:05a4cfbcd02738e233ea68e69ffe835089594c7b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pielmieni wieprzowo-wołowe Mooroz 450 g – 7\,99 zł/szt. przy
+  2\, drugi 40% taniej (było 9\,99)
+DESCRIPTION:od 2026-12-20 | cena 7.99 | szt 2 | jedn 17.76/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fed04a92d1a9b48ef95c4540be96e4bf94de162d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Maliny mrożone Mroźna Kraina 500 g – 13\,99 zł/szt. przy 2\
+ , drugi 52% taniej (było 18\,99)
+DESCRIPTION:od 2026-12-20 | cena 13.99 | szt 2 | jedn 27.98/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:372346aa1392c22cb39f4811697438f232be6f1a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mrożona truskawka Mroźna Kraina 750 g – 9\,99 zł/szt. przy 
+ 2\, drugi 32% taniej (było 11\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 2 | jedn 13.32/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:756c2e93d0a218144e158a28b45a589733bc5f60@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wiśnie bez pestek Mroźna Kraina 500 g – 8\,49 zł/szt. przy 
+ 2\, drugi 68% taniej (było 12\,99)
+DESCRIPTION:od 2026-12-20 | cena 8.49 | szt 2 | jedn 16.98/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:791c1b9ca56f02277b54a6610ac378b588b2afc3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie mrożone pizze Guseppe\, różne rodzaje – drugi 70%
+  taniej\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1996a841b9f5399e8969c880a6cc7a4547314203@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Lody familijne Carte d'Or – drugi 70% taniej\, mieszaj dowolni
+ e
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:23136493beaf9e2f073a692e6cbe176561990d30@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Frytki długie cienkie Mr. Potato 1 kg – 7\,49 zł/szt. przy 2
+ \, drugi 38% taniej (było 9\,29)
+DESCRIPTION:od 2026-12-20 | cena 7.49 | szt 2 | jedn 7.49/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d20afc647958681147e597c14482aeee307cd7fa@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Frytki karbowane Mr. Potato 2\,5 kg – 14\,99 zł/szt. przy 2\,
+  drugi 46% taniej (było 19\,49)
+DESCRIPTION:od 2026-12-20 | cena 14.99 | szt 2 | jedn 6.00/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1890bc79e0c8bab29fd3873d14816c0ff9b8e8ed@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Lody Nutella 470 ml – 18\,69 zł/szt. przy 2\, drugi 50% tanie
+ j (było 24\,99)
+DESCRIPTION:od 2026-12-20 | cena 18.69 | szt 2 | jedn 39.77/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:407ad9a2fa1bac9934743bda7943855ea26ec13d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Włoszczyzna mrożona Mroźna Kraina 450 g – 2\,49 zł/szt. pr
+ zy 2\, drugi 48% taniej (było 3\,29)
+DESCRIPTION:od 2026-12-20 | cena 2.49 | szt 2 | jedn 5.53/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5c14955d28fbe0b736868057105411d1dd5c895d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szpinak rozdrobniony Mroźna Kraina 450 g – 2\,99 zł/szt. prz
+ y 2\, drugi 26% taniej (było 3\,45)
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 2 | jedn 6.64/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:447817ce035e51acf8cf23aececb7f24696c27ae@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Brokuł różyczki Mroźna Kraina 450 g – 3\,99 zł/szt. przy 
+ 2\, drugi 40% taniej (było 4\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 2 | jedn 8.87/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:61cf6fc0af6c83163d8b1e42ab047b13bec1ce21@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pstrąg wędzony na gorąco Marinero\, łagodny i z pieprzem –
+  8\,49 zł/100 g\, 15% taniej (było 9\,99 za 100 g)
+DESCRIPTION:od 2026-12-20 | cena 8.49 | szt 1 | jedn 84.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4ff6e03ca279ac6a6b3d8242fd3e6b720bd9cdd1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Paluszki Surimi 250 g – 4\,79 zł/szt. przy 2\, drugi 40% tani
+ ej (było 5\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.79 | szt 2 | jedn 19.16/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:556fae1cc14aeb2153015f501a6e8c14a361beb6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Łosoś norweski wędzony na zimno w plastrach Marinero 100 g 
+ – 9\,99 zł/szt. przy 2\, drugi 56% taniej (było 13\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 2 | jedn 99.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:894a7cdda467df30ae4a7119c734223af23dd7ec@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie surówki Vital Fresh i Grześkowiak – 3\,99 zł/szt.
+  przy 2\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 2 | jedn 3.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:06ed74b67630b3f654c22282bba9bad93791a41e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ziemniaczki już gotowe Pri 400 g\, w mundurkach i obrane – 4\
+ ,99 zł/szt. przy 2\, drugi 32% taniej (było 5\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.99 | szt 2 | jedn 12.48/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9ccb2098095bab3b116243e82c1760aa48748359@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kopytka Nasze Smaki 500 g – 4\,99 zł/szt. przy 2\, drugi 26% 
+ taniej (było 5\,75)
+DESCRIPTION:od 2026-12-20 | cena 4.99 | szt 2 | jedn 9.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8e24697bba5650733b02a25ef108f2a4bd0887e9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Placki ziemniaczane Nasze Smaki 400 g – 5\,99 zł/szt. przy 2\
+ , drugi 50% taniej (było 7\,99)
+DESCRIPTION:od 2026-12-20 | cena 5.99 | szt 2 | jedn 14.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:90d2bf137acb10fd05dff48238202370647bf627@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Flaki wołowe w rosole Nasze Smaki 900 g – 8\,49 zł/szt. przy
+  2\, drugi 58% taniej (było 11\,99)
+DESCRIPTION:od 2026-12-20 | cena 8.49 | szt 2 | jedn 9.43/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cf3e9de1d1cb92fb98e67773039d51322cfff850@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Sałatka Lisner 500 g\, warzywno-jajeczna z kurkami i gyros z ku
+ rczakiem – 7\,49 zł/szt. przy 2\, drugi 40% taniej (było 9\,39)
+DESCRIPTION:od 2026-12-20 | cena 7.49 | szt 2 | jedn 14.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:19d2e33f16eaa673e482b7c564c748eb23d9c439@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Sałatka warzywna z jajkiem Lisner 1 kg – 8\,99 zł/szt. przy 
+ 2\, drugi 36% taniej (było 10\,99)
+DESCRIPTION:od 2026-12-20 | cena 8.99 | szt 2 | jedn 8.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:87546ed8843bd8acef8c903e37d56621a4471254@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Barszcz czerwony lub żurek Nasze Smaki 480 ml – 2\,39 zł/szt
+ . przy 2\, drugi 28% taniej (było 2\,79)
+DESCRIPTION:od 2026-12-20 | cena 2.39 | szt 2 | jedn 4.98/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3af63614e512493347d5dd68e7858252f1f0022f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Antipasti Donatello 180 g/150 g\, różne rodzaje – 6\,99 zł/
+ szt. przy 2\, drugi 34% taniej (było 8\,49)
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 2 | jedn 46.60/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:227ae6967def0d2852323514a76852b80b857cfe@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Bagietka do opiekania z masłem i czosnkiem Yeemy 175 g – 2\,9
+ 9 zł/szt. przy 2\, drugi 42% taniej (było 3\,79)
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 2 | jedn 17.09/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d4e1ca7d50f89adf32d6852070c10eafe9d780cb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ciasto francuskie Bakello 300 g – 3\,49 zł/szt. przy 2\, drug
+ i 32% taniej (było 4\,19)
+DESCRIPTION:od 2026-12-20 | cena 3.49 | szt 2 | jedn 11.63/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d275008dc308ae9bbbf053da5492d4385c174ee4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie makarony Pastani – drugi 50% taniej\, mieszaj dowoln
+ ie\, z kartą lub aplikacją\, limit dzienny 3 z rabatem
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:03d5896a4ddc115b82fad7e47899a7da899becbc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kasze jęczmienne Plony Natury – drugi 50% taniej\, 
+ mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:efefe9363336289abadcade8b80748c393a35822@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Oliwa z oliwek z pierwszego tłoczenia Gallo Classico 750 ml –
+  drugi za 5 zł (było 39\,99)\, z kartą lub aplikacją\, limit dzienn
+ y 1 za 5 zł
+DESCRIPTION:od 2026-12-20 | cena 22.50 | szt 2 | jedn 29.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9cfbf4bc1a240e85a270bd11688f53de6f0933f7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Olej rzepakowy Kujawski 1 l – 6\,79 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 6.79 | szt 1 | jedn 6.79/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c7fc7878d02b75980e820edae4a06ae9b4f6f3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Groch łuskany połówki Plony Natury 500 g – 1\,99 zł/szt. p
+ rzy 2\, drugi 40% taniej (było 2\,49)
+DESCRIPTION:od 2026-12-20 | cena 1.99 | szt 2 | jedn 3.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2ab514b2626cfe5418b24f9af939fce931f5b68d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Fasola Piękny Jaś Plony Natury 500 g – drugi za 5 zł (było
+  7\,99)
+DESCRIPTION:od 2026-12-20 | cena 6.50 | szt 2 | jedn 12.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:927e7e51d71611e36364ceaf233c12b3e1d045dc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Cukier puder Diamant i Królewski 500 g – drugi za 2 zł (był
+ o 2\,49)
+DESCRIPTION:od 2026-12-20 | cena 2.25 | szt 2 | jedn 4.49/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d08a109719cb7bd9908e838d0fb781a788796575@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Tortellini Gusto Bello 250 g\, al funghi i al prosciutto – 4\,
+ 99 zł/szt. przy 2 (było 6\,29)
+DESCRIPTION:od 2026-12-20 | cena 4.99 | szt 2 | jedn 19.96/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a4c8422124a468d16785618cd59137051d5a7246@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ryż parboiled Plony Natury 4x100 g – 2\,99 zł/opak. przy 2 (
+ było 3\,49)
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 2 | jedn 7.48/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:39fd48eff0ab1361fcb30f1f8aabbd120fce4dd0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pasztet Kraina Wędlin Select 180 g\, z żurawiną\, z grzybami\
+ , z jagnięciną\, z królikiem i z kaczką – drugi za 2 zł\, miesza
+ j dowolnie (było 6\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.50 | szt 2 | jedn 24.97/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fbe777e2fec00f7e66cceeab0ceb0c9724e513b4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Majonez Babuni Hellmann's 405 ml – 2+1 gratis (było 13\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.33 | szt 3 | jedn 23.03/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e410fac580b043b960dec3d716f9e89e3c50b157@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Fasola konserwowa Nasza Spiżarnia 400 g/240 g\, biała i czerwo
+ na – 2+1 gratis\, mieszaj dowolnie (było 2\,99 biała i 2\,69 czerwo
+ na)
+DESCRIPTION:od 2026-12-20 | cena 1.99 | szt 3 | jedn 8.31/kg konserwowej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6e9a1330c34c90d370bccc017c75ad1dd444cc32@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pieczarki marynowane Nasza Spiżarnia 695 g/410-420 g – 6\,99 
+ zł/szt. przy 2\, drugi 50% taniej (było 9\,39)
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 2 | jedn 16.64/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ffd5e27f3b6747bd001319cb41f953ab9e998c0f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pesto Gusto Bello 190 g\, rosso i alla genovese – 2+1 gratis (
+ było 5\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 3 | jedn 21.02/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9b0f83ef64d5abca9464fa1abd46f8d7c8e95798@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ogórki kiszone Nasza Spiżarnia 880 g/500 g – 6\,49 zł/szt. 
+ przy 2\, drugi 50% taniej (było 8\,69)
+DESCRIPTION:od 2026-12-20 | cena 6.49 | szt 2 | jedn 12.98/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:dc0d5302deef028bfd53777592ecade24d033ef0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Koreczki z ogórków Nasza Spiżarnia 250 g/500 g\, różne rodz
+ aje – 1+1 gratis (było 5\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.00 | szt 2 | jedn 11.98/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d2010b156da6696bf9854f4c3aba8fd878d1b8cf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Oliwki zielone drylowane El Toro Rojo 160 g/70 g – 1+1 gratis 
+ (było 2\,19)
+DESCRIPTION:od 2026-12-20 | cena 1.10 | szt 2 | jedn 15.65/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6d9db5346e2845c4dc67619751a66caa045330f9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Oliwki Ektos 340 g/180 g\, zielone z migdałami i zielone z czos
+ nkiem – 2+1 gratis (było 9\,39)
+DESCRIPTION:od 2026-12-20 | cena 6.26 | szt 3 | jedn 34.78/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:052ee0c0da7e2704180f8cac834451559ae9e19c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Masa krówkowa kajmakowa Bakello 400 g – drugi za 1 zł (było
+  7\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.50 | szt 2 | jedn 11.24/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:12795ad68d43687aafe49eef5d186531e622c700@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Krem ciasteczkowy Biscoff Lotus 380-400 g\, różne rodzaje – 
+ 13\,99 zł/szt. przy 2\, drugi 34% taniej (było 16\,99)
+DESCRIPTION:od 2026-12-20 | cena 13.99 | szt 2 | jedn 36.82/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5ca7e3719ade4bfc51142dc8273d7580c82a2c9b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Jabłka prażone Rapsodia 860 g – 2+1 gratis (było 7\,89)
+DESCRIPTION:od 2026-12-20 | cena 5.26 | szt 3 | jedn 6.12/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:216abba5a6a43deb622d2ea0360a3a4740fafb07@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Bonduelle – 2+1 gratis\, najtańszy gratis\
+ , mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d85ee5f154fd43ad2b0ea260ead6685b53c94575@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie dżemy Łowicz – 2+1 gratis\, najtańszy gratis\, mi
+ eszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5e0f58aae73bcfb563ce3965eb59af23df02a8ef@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie koncentraty pomidorowe Pudliszki – 2+1 gratis\, najt
+ ańszy gratis\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6a83d39cb0192cc831895ee858750ffc1a7e90aa@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kostki bulionowe Culineo 120 g – 2+1 gratis\, najtańszy grati
+ s\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e10b3b8e13a0f78dbc87b34628e2a3cbe034362a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie majonezy Madero – drugi 60% taniej\, mieszaj dowolni
+ e\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5b1108c986186d5dae5217d9fe6c6af40bd16544@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Buraczki Nasza Spiżarnia\, tarte i zasmażane – drugi 50% tan
+ iej\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:84f06a3e6316adb5c169fc72f236681c8afdfc49@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Powidła węgierkowe Rapsodia 280 g – drugi za 2 zł (było 4\
+ ,29)
+DESCRIPTION:od 2026-12-20 | cena 3.15 | szt 2 | jedn 11.23/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f4c316a431f66b101d476c332e0f0aab3fa30c62@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pieprz czarny mielony Culineo 80 g – 2\,97 zł/szt. przy 2\, d
+ rugi 50% taniej (było 3\,99)
+DESCRIPTION:od 2026-12-20 | cena 2.97 | szt 2 | jedn 37.13/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d0aa825d97bd2e25407c9b8dfcde253941336db1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Przyprawa do mięs Knorr 75 g – 2\,99 zł/szt. przy 2\, drugi 
+ 74% taniej (było 4\,79)
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 2 | jedn 39.87/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:959917bf2c529ec230f7edca57bcaab99ef09a49@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kukurydza słodka Nasza Spiżarnia 340 g/285 g – 3\,99 zł/szt
+ .
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 1 | jedn 14.00/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:42d155ea999aeb8c30c8cdd5a1b35d839b794e25@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Brzoskwinia połówki w syropie Nasza Spiżarnia 820 g/480 g –
+  7\,75 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 7.75 | szt 1 | jedn 16.15/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7710c77580f0f6200c2398522d8381fc7a5850@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Papryka konserwowa Nasza Spiżarnia 650 g/300 g – 6\,99 zł/sz
+ t.
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 1 | jedn 23.30/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:789b7d8391b0987415dc79cd4c3e73f1f6123f97@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ćwikła z chrzanem Nasza Spiżarnia 300 g – 2\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 1 | jedn 9.97/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6a864987a4faff060f970afe355e2de95959070c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Korniszony Nasza Spiżarnia 680 g/370 g\, delikatesowe i z chili
+  – 6\,79 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 6.79 | szt 1 | jedn 18.35/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7e8d835d12e3251e2c09ae278fa63eca4ce658d6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mieszanka warzywna z kukurydzą Nasza Spiżarnia 860 g/570 g –
+  7\,19 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 7.19 | szt 1 | jedn 12.61/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4f3c474e290c7749b729dd754c8a0b5d591f7fc3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ogórki konserwowe Nasza Spiżarnia 870 g/450 g – 6\,99 zł/sz
+ t.
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 1 | jedn 15.53/kg konserwowe
+ j
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:06b1ad235742dc03c3287ab07c18671ea3b23750@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Sushi Shiro Premium Sushi 4You 430 g – 24\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 24.99 | szt 1 | jedn 58.12/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7af98be4d81b70baddba7e5d9d7b1988a4b68281@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Double Wrap Sakura pieczony łosoś (łosoś pieczony i awokado\
+ , łosoś pieczony i mango) 210 g – 19\,99 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 19.99 | szt 1 | jedn 95.19/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e18702597d443aaca14467fe11b34d34bb3896a1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kawa ziarnista Gusto Bello Roma\, Firenze 500 g – 24\,99 zł/s
+ zt. przy 2 (było 39\,99)
+DESCRIPTION:od 2026-12-20 | cena 24.99 | szt 2 | jedn 49.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:29c241ca369b8ce981063e1619196d0f9612a8b5@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kawa ziarnista Cafe d'Or Bilanciato 1 kg – 35\,99 zł/szt. prz
+ y 2 (było 59\,99)\, z kartą lub aplikacją\, limit dzienny 6 szt. na 
+ kartę MB
+DESCRIPTION:od 2026-12-20 | cena 35.99 | szt 2 | jedn 35.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8c12d82bab651d255c26068d1ae4cce87d265798@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kawa ziarnista Cafe d'Or Crema 1 kg – 49\,99 zł/szt. (było 6
+ 9\,99)\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20 | cena 49.99 | szt 1 | jedn 49.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1479e89baead71a90b3e312b0473810872b945eb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kakao DecoMorreno 150 g – 9\,89 zł/szt. (było 12\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.89 | szt 1 | jedn 65.93/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0ca0296bf948027a00223948be390e907a5f62fc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kawa mielona Parana Cafe d'Or 500 g – 17\,99 zł/szt. przy 2\,
+  drugi 66% taniej (było 26\,99)
+DESCRIPTION:od 2026-12-20 | cena 17.99 | szt 2 | jedn 35.98/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:988d71677ec585f6c7f8dfb65ed0061e848365cb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kawa mielona Cafe d'Or Oro 250 g – 13\,99 zł/szt. przy 2 (by
+ ło 19\,99)
+DESCRIPTION:od 2026-12-20 | cena 13.99 | szt 2 | jedn 55.96/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:afbf5dea4fd1dfba860ff7ebe163124f7c923aa9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój herbaciany rozpuszczalny Granella o smaku malinowym\, cyt
+ rynowym\, owoców leśnych 400 g – drugi za 1 zł (było 5\,45)
+DESCRIPTION:od 2026-12-20 | cena 3.23 | szt 2 | jedn 8.06/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fe9d8efacc64c8e1adaf248a78f2a499dce88ea8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Herbatka Rozgrzej się Remsey 20 piramidek\, malina z imbirem i 
+ rokitnikiem\, cytryna\, imbir i miód – 3\,29 zł/opak. przy 2 (było
+  4\,49)
+DESCRIPTION:od 2026-12-20 | cena 3.29 | szt 2 | jedn 0.16/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:94d70e91f1c4a2ca3cf69d67165d84c9cc1769b1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chipsy Crunchips i Wiejskie Ziemniaczki Lorenz – drugi 50% tan
+ iej\, mieszaj dowolnie\, brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:862d8f031edabc9c428cf05c784ae04fd573a6dd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płatki śniadaniowe Nestlé Kit Kat\, Lion Triple Crunchy\, Lio
+ n Wild 350 g – 11\,43 zł/szt. przy 2 (było 13\,59)
+DESCRIPTION:od 2026-12-20 | cena 11.43 | szt 2 | jedn 32.66/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:068fb95d5fcf4892384ca957b7886b988c8bf88b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie ciasta niechłodzone – drugi 50% taniej\, mieszaj do
+ wolnie\, brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6e6deb9a9aec2e40200cc08f44d33252830f1791@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Bake Rolls Pizza 7Days 150 g – 4\,47 zł/szt. przy 2 (było 6\
+ ,49)
+DESCRIPTION:od 2026-12-20 | cena 4.47 | szt 2 | jedn 29.80/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ec680e74635009449245e5a8bf2d0e889c710ffd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chrupki ketchupowe Maczugi Star 130 g – 4\,49 zł/szt. przy 2\
+ , drugi 50% taniej (było 5\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.49 | szt 2 | jedn 34.54/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:139748aed9bcd19e25ba7433b77445bea1bddf14@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pinsa wielozbożowa o smaku oregano 33 Fine Foods 230 g – 10\,
+ 89 zł/szt. przy 2 (było 13\,59)
+DESCRIPTION:od 2026-12-20 | cena 10.89 | szt 2 | jedn 47.35/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8fdacd5b5211b20fcde3c9644566160ff4d67f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płatki śniadaniowe granola Fitness Nestlé różne rodzaje 300
+  g – 8\,94 zł/szt. przy 2 (było 9\,99)
+DESCRIPTION:od 2026-12-20 | cena 8.94 | szt 2 | jedn 29.80/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:71574528b345b62378bab2c75cf7d60eaf9d4494@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płatki kukurydziane Corn Flakes Nestlé 500 g – 9\,73 zł/szt
+ . przy 2 (było 11\,39)
+DESCRIPTION:od 2026-12-20 | cena 9.73 | szt 2 | jedn 19.46/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1e97879f12ce0e4d0171d4321a0731c5d0ba013b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płatki Nestlé 375 g – 9\,73 zł/szt. przy 2 (było 11\,29)\,
+  mieszaj dowolnie
+DESCRIPTION:od 2026-12-20 | cena 9.73 | szt 2 | jedn 25.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c2d7a6abfd66c50fa084becdbba365c9b54b108c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie bakalie BakaD'Or – 2+1 gratis\, mieszaj dowolnie\, z
+  kartą lub aplikacją\, limit dzienny 2 gratis na kartę MB\, brak cen
+ y w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:466374f9ee41db1ecabef2ebfaa4ab438384db15@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Rogale 7Days kakao\, Oreo 60 g – 2+2 gratis\, mieszaj dowolnie
+ \, z kartą lub aplikacją\, limit dzienny 4 szt. gratis na kartę MB\,
+  brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ae230b715b3c489d999e27f197dabb0d632458f1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ciastka mini cookies winter edition Milka 250 g – 9\,99 zł/sz
+ t. (było 11\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 1 | jedn 39.96/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1f3b179dbb848177af1e08c62715622cc23f70d2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Batony E.Wedel Pawełek\, Crush – 2+2 gratis\, mieszaj dowolni
+ e\, z kartą lub aplikacją\, limit dzienny 4 szt. gratis na kartę MB\
+ , brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:57a134fbf413c13cffff0a93d9cc87d1d3eca9c0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Baton orzechowy Knoppers 40 g – 2\,29 zł/szt. przy 3 (było 2
+ \,95)
+DESCRIPTION:od 2026-12-20 | cena 2.29 | szt 3 | jedn 57.25/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:79d24db2e1f9e28dbc38b59771ee212cde26fbad@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie wafle marki Prince Polo\, Grześki i Knoppers – 3+1 
+ gratis\, mieszaj dowolnie\, brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a4c41c36eb0eea990eb417628699c5c08dba1769@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Baton Grześki w czekoladzie mlecznej\, w czekoladzie 50 g – 2
+ +1 gratis (było 3\,99)\, z kartą lub aplikacją\, limit dzienny 3 szt
+ . gratis na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 2.66 | szt 3 | jedn 53.20/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5c3bc600b8a96e67b0d085b2fd4a2cfa343c2ebe@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie żelki Zozole – 2+1 gratis\, mieszaj dowolnie\, z ka
+ rtą lub aplikacją\, limit dzienny 2 szt. gratis na kartę MB\, brak c
+ eny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b1c84350856217aa530edf40e96a261e01e2b116@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie cukierki Wawel na wagę – 20% taniej\, z kartą lub 
+ aplikacją\, limit dzienny 2 kg na kartę MB\, brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fe2178437335a709e424619e1aa520abcb24a294@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie Ptasie Mleczka E.Wedel różne rodzaje 340 g – drugi
+  60% taniej\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienn
+ y 4 szt. z rabatem na kartę MB\, brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9f4a60ce54ae97b04638c4a87f982ef7a4f091d3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Czekolada Ritter Sport różne rodzaje 100 g – 1+1 gratis (by
+ ło 8\,99)\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzienny
+  4 szt. gratis na kartę MB
+DESCRIPTION:od 2026-12-20 | cena 4.50 | szt 2 | jedn 44.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4fcfb4640382f3f205a746873ed972cba8ce9f86@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie czekolady Allegro – 2+1 gratis\, mieszaj dowolnie\, 
+ brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9621b5eb90d46f7f68ade41bc638053c5044a6ab@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Paluszki chlebowe cienkie Pano różne rodzaje 250 g – 6\,99 z
+ ł/szt. przy 2\, drugi 30% taniej (było 8\,29)
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 2 | jedn 27.96/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cb4118db9e8bff5d24f7471498fed09d5b7c1ba8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wafle tortowe Pano 160 g – 2+1 gratis (było 3\,95)
+DESCRIPTION:od 2026-12-20 | cena 2.63 | szt 3 | jedn 16.46/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c6821ac0b76f005054ee917838db7686313ef8a6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Grzanki chlebowe Crostini Pano różne rodzaje 80 g – 3\,29 z
+ ł/szt. przy 2\, drugi 42% taniej (było 4\,19)
+DESCRIPTION:od 2026-12-20 | cena 3.29 | szt 2 | jedn 41.13/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:af5e5a77f9455d6d8b6cdf9220ddbe3e2e6d54ae@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie chipsy Top – drugi 50% taniej\, mieszaj dowolnie\, z
+  kartą lub aplikacją\, brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e36198dae4230816afa6292d0f8fab23e98ad9cc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Woda źródlana Żywiec Zdrój mocno gazowana\, niegazowana 6x1\
+ ,75 l – 7+5 gratis\, mieszaj dowolnie\, plus kaucja\, brak ceny w gaz
+ etce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4460ce3e817594855486a6413440624cf4a668fe@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Woda mineralna Cisowianka lekko gazowana\, niegazowana 1\,5 l 
+ – 8+4 gratis\, mieszaj dowolnie\, plus kaucja\, brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe34daf694e6ed3043f291d6487f47d374e5b4e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Woda mineralna Polaris niegazowana\, lekko gazowana\, gazowana 5
+ 00 ml – 7+2 gratis\, mieszaj dowolnie\, plus kaucja\, brak ceny w gaz
+ etce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:aa0869fa7eda51be418c36b710e9a0a75376570a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Woda mineralna Cisowianka Perlage 700 ml – 1\,99 zł/szt. przy
+  6 (było 2\,49)
+DESCRIPTION:od 2026-12-20 | cena 1.99 | szt 6 | jedn 2.84/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:80f278b846dcbe45fd33dd5efa4dca044508d3df@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Sok 100% Multiwitamina Tymbark 1 l – 4\,85 zł/szt. przy 3 (by
+ ło 5\,95)
+DESCRIPTION:od 2026-12-20 | cena 4.85 | szt 3 | jedn 4.85/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5c7ef87c9e2240e1f1e5b7044b5ed7a2ca57a986@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Sok pomarańcza 100% Tymbark 1 l – 4\,39 zł/szt. przy 4 (był
+ o 7\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.39 | szt 4 | jedn 4.39/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c2b0328d3710aed6e7c972bee5807890e43f7d09@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Nektar 100% Hortex Multiwitamina\, Grejpfrut Rubin 1 l – 3\,99
+  zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 1 | jedn 3.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a2bef61dc0a217a7d5ffceb1638ac9999047e485@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Sok 100% czarna porzeczka Hortex 1 l – 4\,49 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 4.49 | szt 1 | jedn 4.49/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2d215a83eba98bb2b935d02977179c60ea53066a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój multiwitamina odporność Dr Witt 1 l – 3\,99 zł/szt. 
+ przy 3 (było 4\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 3 | jedn 3.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:20e811521629c86c15f9f9b3c3a8a8766e60a9d3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Woda mineralna Polaris gazowana\, niegazowana\, lekko gazowana 1
+ \,5 l – 9+3 gratis\, mieszaj dowolnie\, plus kaucja\, brak ceny w gaz
+ etce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:612b7dc54c0d68c07d9bf96f15644d92cba37b1f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mus Wojanek jabłkowy\, jabłko-brzoskwinia\, jabłko-banan 100 
+ g – 3\,49 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 3.49 | szt 1 | jedn 34.90/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5e1293ed5742792c3330572bf7092ef37067fdb3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mus Owolovo 100% owoców truskawka\, gruszka\, malina\, wiśnia 
+ 200 g – 2\,75 zł/szt. przy 4 (było 3\,45)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20 | cena 2.75 | szt 4 | jedn 13.75/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e4e3bffb012b9c9bb3f31517095ec36c0bd5be06@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój gazowany Pepsi\, Pepsi Twist\, Pepsi Zero\, Mirinda\, 7up
+  1\,75 l – 5\,99 zł/szt. przy 3 (było 8\,89)\, mieszaj dowolnie\, p
+ lus kaucja
+DESCRIPTION:od 2026-12-20 | cena 5.99 | szt 3 | jedn 3.42/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:457be089cd74f3400d7c108098aa6b909a1c8ecf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój gazowany Mountain Dew\, Mirinda Orange 1 l – 3\,99 zł/
+ szt.\, plus kaucja
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 1 | jedn 3.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:eba2639cf0788fbc8d5b2d1e1b02f29903939fae@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój gazowany Pepsi lub Pepsi zero cukru 330 ml – 2\,69 zł/
+ szt. przy 6 (było 3\,99)\, plus kaucja
+DESCRIPTION:od 2026-12-20 | cena 2.69 | szt 6 | jedn 8.15/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5e83da96debb5f2b9a2cf0a2ddd5f37a96fc4205@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój gazowany Coca-Cola i Coca-Cola Zero 330 ml – 2\,99 zł/
+ szt. przy 6 (było 3\,99)
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 6 | jedn 9.06/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e6355cf67b12f40d90b462141e61dd6075ef5786@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój gazowany Sprite Supercan 500 ml – 4\,49 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 4.49 | szt 1 | jedn 8.98/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:90c07f56ecd56780024a4debf7a6bbde33deb7c4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój niegazowany Tymbark jabłko-wiśnia\, jabłko-mięta\, ja
+ błko-brzoskwinia 1\,75 l – 2+1 gratis (było 4\,09)\, mieszaj dowoln
+ ie\, plus kaucja
+DESCRIPTION:od 2026-12-20 | cena 2.73 | szt 3 | jedn 1.56/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5d01cbec7225be7c0a18bd590a139ffbe5f8c0f5@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój izotoniczny 4Move różne rodzaje 750 ml – 2\,45 zł/sz
+ t. przy 4 (było 2\,99)\, plus kaucja
+DESCRIPTION:od 2026-12-20 | cena 2.45 | szt 4 | jedn 3.27/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:af76afb852dcd55c7a993977232098111d831df7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój niegazowany Tymbark Po Prostu 1\,25 l – 3\,49 zł/szt.
+DESCRIPTION:od 2026-12-20 | cena 3.49 | szt 1 | jedn 2.79/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c743f2e5a99e061308ce20ab8130be83189a0adb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój niegazowany Oshee Vitamin Water blackcurrant & lemon\, ra
+ spberry & lemon 555 ml – 2\,69 zł/szt. przy 3 (było 3\,99)\, plus k
+ aucja
+DESCRIPTION:od 2026-12-20 | cena 2.69 | szt 3 | jedn 4.85/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e9fefed616a808d66fc6e551d64aeed932960b88@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój energetyczny w puszce zero cukru Dzik klasyczny\, tropika
+ lny\, brzoskwiniowy\, winogrono\, mojito 500 ml – 4\,49 zł/szt. przy
+  4 (było 5\,49)\, plus kaucja
+DESCRIPTION:od 2026-12-20 | cena 4.49 | szt 4 | jedn 8.98/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ab50ddb1d5b7daacc6892b5fcc50676ecb548c42@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój energetyczny Black classic\, zero\, mojito\, dragon 250 m
+ l – 1\,99 zł/szt. przy 4 (było 2\,99)\, mieszaj dowolnie\, plus kau
+ cja
+DESCRIPTION:od 2026-12-20 | cena 1.99 | szt 4 | jedn 7.96/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:01215f81e3c3217b2a355f9480545c418e2db53f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój energetyczny Monster Energy 500 ml – 3+1 gratis\, miesz
+ aj dowolnie\, plus kaucja\, brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cf0beb82453414e7d3d682a106820de019e49aff@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój gazowany Coca-Cola\, Coca-Cola Zero\, Fanta\, Sprite 1\,7
+ 5 l – 5\,98 zł/szt. przy 4 (było 9\,59)\, mieszaj dowolnie\, plus k
+ aucja
+DESCRIPTION:od 2026-12-20 | cena 5.98 | szt 4 | jedn 3.42/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:abd138257e019cc693ca991da0cf9d49b353e4ae@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój niegazowany Oshee Vitamin Water różne rodzaje 555 ml 
+ – 2\,69 zł/szt. przy 3 (było 3\,99)
+DESCRIPTION:od 2026-12-20 | cena 2.69 | szt 3 | jedn 4.85/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9deeafe030b553809f720d1cd5ba6f800a809d54@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Napój Oshee Vitamin Boost różne rodzaje 250 ml – 2\,99 zł/
+ szt.
+DESCRIPTION:od 2026-12-20 | cena 2.99 | szt 1 | jedn 11.96/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5b46d7f497a36d33d9c334791b4f7ae46fc69d1d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Piwo bezalkoholowe Żywiec 0\,0% 500 ml – 4+4 gratis\, mieszaj
+  dowolnie\, z kartą lub aplikacją\, limit dzienny 12 szt. gratis na k
+ artę MB\, plus kaucja\, brak ceny w gazetce
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:31671750e6af7ef78bcbbed4a9c9d79d15b70e59@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Piwo bezalkoholowe 3xZero Okocim 500 ml różne rodzaje – 3\,9
+ 9 zł/szt. przy 4\, drugi/każda z 4 24% taniej (było 5\,29)
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 4 | jedn 7.98/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:dd44e6df16f6d6146ce34c8c8f736f48231a27e3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kosmetyki do włosów Better Than Expected – drugi 60% taniej\
+ , mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b201a620d642ab08b3cdf0624462f2c018999545@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kosmetyki do włosów Gliss i Schauma – drugi 50% taniej\, mie
+ szaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e06d21eb6b91fed638fb9e758e0e5cbe07e5a3fe@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kosmetyki do włosów Garnier – drugi 50% taniej\, mieszaj dow
+ olnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5d2b495f18f4e4a244f59cf837a98b5b2a84bcf3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kosmetyki do włosów Pantene – drugi 40% taniej\, m
+ ieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:38526b5a0277702aeff73818f8964d99b099c0d8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kosmetyki do włosów Niuqi – drugi 60% taniej\, mieszaj dowol
+ nie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c91ec09e5d1e52f903868c330aa7b92311824d5c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szampon do włosów Head&Shoulders 800 ml różne rodzaje – 36
+ \,99 zł/szt. (było 49\,99)
+DESCRIPTION:od 2026-12-20 | cena 36.99 | szt 1 | jedn 46.24/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d9e0e82a7c913a92ae4617c67b2911a9223aa117@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Odżywka do włosów Syoss 250 ml różne rodzaje – 16\,49 zł
+ /szt. (było 23\,99)
+DESCRIPTION:od 2026-12-20 | cena 16.49 | szt 1 | jedn 65.96/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bb55ebd44e77ff0c279a06ab5d06d2b2e950d452@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szampon do włosów Syoss 440 ml damski\, męski – 15\,99 zł/
+ szt. (było 21\,99)
+DESCRIPTION:od 2026-12-20 | cena 15.99 | szt 1 | jedn 36.34/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:79c7e6edfa95f4606f5897036b55909a2fb76718@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kosmetyki Lucca Cipriano – drugi 60% taniej\, miesza
+ j dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f6d68748237fbad50014f789ac8ad0395c7c2d5e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Olejek do włosów Bioelixire 15/20 ml różne rodzaje – drugi
+  za 1 zł (było 5\,79)\, z kartą\, limit dzienny 2 szt. za 1 zł
+DESCRIPTION:od 2026-12-20 | cena 3.40 | szt 2 | jedn 3.40/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8fbade1e99c967b5cf957b1f27d56bcd2793fb4f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Żel pod prysznic Nivea 500 ml różne rodzaje – drugi 70% tan
+ iej\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b99c2aab4c52008e698bd9190655c650e046ffcd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Żel pod prysznic Old Spice 400 ml różne rodzaje – drugi 60%
+  taniej
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5297adc5b48d987b310a163c38e0f78ce10d4dd2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Żel pod prysznic LaQ 500 ml różne rodzaje – 1+1 gratis (by
+ ło 21\,99)\, z kartą\, limit dzienny 2 szt. gratis
+DESCRIPTION:od 2026-12-20 | cena 11.00 | szt 2 | jedn 21.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bec9c22b74369fca8038d437cda69f93e3957838@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płyn do kąpieli Linda 1\,5 l różne rodzaje – drugi 40% tan
+ iej\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ece7b6f4faecd50e08f811e6af53f3b0855d574c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Żel damski pod prysznic Dove 720 ml różne rodzaje – 19\,99 
+ zł/szt. przy 2\, drugi 66% taniej (było 29\,99)
+DESCRIPTION:od 2026-12-20 | cena 19.99 | szt 2 | jedn 27.76/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:aa53c1cf6a730f076942c51095f437822af4c6f8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Żel pod prysznic Oceania 500 ml różne rodzaje – 3\,49 zł/s
+ zt. przy 2\, drugi 60% taniej (było 4\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.49 | szt 2 | jedn 6.98/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:85e7dc823694f221110edc4ea09241a5920bd0a2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie dezodoranty w sprayu Nivea – drugi 70% taniej\, mies
+ zaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:aaf0a41d8be66f629c472400fe21ebbaf90094c1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Dezodoranty w sprayu Adidas 200 ml – drugi 70% taniej\, miesza
+ j dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4d3a7b29f330aeb022551e11790cd91c14420ced@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie dezodoranty Old Spice – drugi 60% taniej\, mieszaj d
+ owolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ede8d20f2f69b0f61cae5f40c69fe5b67f029116@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Zapachowy dezodorant do ciała Adidas 75 ml różne rodzaje – 
+ 13\,99 zł/szt. przy 2\, drugi 68% taniej (było 21\,45)
+DESCRIPTION:od 2026-12-20 | cena 13.99 | szt 2 | jedn 186.53/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f75ebdfb99edf82cdc3f0ccfbab432614005cb66@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie kosmetyki Luksja – drugi 60% taniej\, mieszaj dowoln
+ ie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5fa1598afe29169dcec76903584f690de17fe014@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Antyperspirant w kulce Garnier Mineral 50 ml różne rodzaje –
+  8\,49 zł/szt. przy 2 (było 12\,99)
+DESCRIPTION:od 2026-12-20 | cena 8.49 | szt 2 | jedn 169.80/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0558b472cc7314cb97deeb7cb0555fcd9eb55b65@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Sensodyne – drugi 50% taniej\, mieszaj dowo
+ lnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a684a7da24526fe4332aa8985280af02ec3bde9a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pasta do zębów Advanced White Colgate 125 ml – 9\,49 zł/szt
+ . przy 2 (było 15\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.49 | szt 2 | jedn 75.92/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0e7c32deca248e9b85acbe7a6b687bd93c81721e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Szczoteczki do zębów Dentix Professional 2 szt. – 3\,99 zł/
+ opak. przy 2 opak.\, drugi 40% taniej (było 4\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.99 | szt 2 | jedn 2.00/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:34591c37f213c90384fd9a9cb5ebf2a3e4dccb81@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pasta do zębów dla dzieci Colgate 50 ml różne rodzaje – 8\
+ ,99 zł/szt. przy 2\, drugi 50% taniej (było 11\,99)
+DESCRIPTION:od 2026-12-20 | cena 8.99 | szt 2 | jedn 179.80/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7d57a6895778705cb3506ff9f1a8e5dadc5a9798@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pasta do zębów 3D White blend-a-med 100 ml – 6\,99 zł/szt. 
+ przy 2\, drugi 72% taniej (było 10\,99)
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 2 | jedn 69.90/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:106dd18648eeb603bdb677636513da2582be58f6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Maseczki do pielęgnacji twarzy – 2+1 gratis\, najtańszy grat
+ is\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6fee0b78ebafc1c9508e6f6e243f28bbc7101fca@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Odżywcze mleczko do ciała z pompką Nivea 625 ml – 29\,99 z
+ ł/szt. przy 2\, drugi 62% taniej (było 43\,99)
+DESCRIPTION:od 2026-12-20 | cena 29.99 | szt 2 | jedn 47.98/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9945fcc113dbbbf51d3be3c5be15fc6ca3f0f6ea@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Bogaty krem-maska lub Aktywne serum Eveline Glass Skin 50 ml/18 
+ ml różne rodzaje – 13\,99 zł/szt. przy 2\, drugi 72% taniej (było
+  21\,99)
+DESCRIPTION:od 2026-12-20 | cena 13.99 | szt 2 | jedn 13.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cf59beb25f3e734960feea63f83c57cd0d69ba80@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płyn micelarny do twarzy Eveline 500 ml różne rodzaje – 9\,
+ 99 zł/szt. przy 2\, drugi 82% taniej (było 16\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 2 | jedn 19.98/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7f661362625f8ae11a59174e1d2addb5c83174ea@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pianka lub żel do golenia Skino 200 ml/300 ml – drugi 50% tan
+ iej\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e309d22d857ec5320885cccd2671a83846bcb96d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pianka do golenia Nivea Men 200 ml różne rodzaje – 13\,99 z
+ ł/szt. przy 2 (było 17\,45)
+DESCRIPTION:od 2026-12-20 | cena 13.99 | szt 2 | jedn 69.95/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6e18c0d15ba0e88b2b973930957f6fcdaf3bb8ba@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie wkładki i podpaski Always – drugi 40% taniej\, mies
+ zaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:591d01d3cfd5881634d8e6a2f2baa4173e4277f0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie podpaski Femina – drugi za 3 zł\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:99d218d7ce37d33d70669f9617be5f835e983b9c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie wkładki higieniczne Femina – drugi 40% taniej\, mie
+ szaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:da18fe1af923c724452e252e1a6b0fa834c837c4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Tampony o.b. ExtraProtect 16 szt. różne rodzaje – drugi za 1
+ 0 zł (było 20\,99)
+DESCRIPTION:od 2026-12-20 | cena 15.50 | szt 2 | jedn 0.97/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8bb8f8d2561426615c25f9b8fbd14b010ea928d3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie chusteczki w kartonikach Queen – drugi 40% taniej\, 
+ mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:39bf7d61c33c2fed30284c1f373fa53f3e481220@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ręczniki papierowe Queen Strong 2=4 rolki – 2+1 gratis (było
+  8\,49)
+DESCRIPTION:od 2026-12-20 | cena 5.66 | szt 3 | jedn 2.83/rolka
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:20279c3f9ad815fd9c8d4ff15379796cf786b8d6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ręcznik papierowy Velvet Turbo 3 warstwy 340 listków – 9\,99
+  zł/szt. przy 3 (było 12\,99)
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 3 | jedn 9.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:aefdebb209a24e0b560a0577e436ae908110b449@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Papier toaletowy Rumiankowy soft Queen 8 rolek – 5\,95 zł/opa
+ k. przy 3 (było 8\,49)
+DESCRIPTION:od 2026-12-20 | cena 5.95 | szt 3 | jedn 0.74/rolka
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7a689cf4afcb52f7a6c6a6bced668feee51e7079@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Papier toaletowy Queen Premium super soft 10 rolek – 12\,89 z
+ ł/opak. przy 2 (było 17\,99)
+DESCRIPTION:od 2026-12-20 | cena 12.89 | szt 2 | jedn 1.29/rolka
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:eb620fbb332c668ad3abfcf778a2dc20aa5cb8ab@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Papier toaletowy rumiankowy Regina Mega Paczka 16 rolek – 17\,
+ 25 zł/opak. przy 2 (było 25\,99)
+DESCRIPTION:od 2026-12-20 | cena 17.25 | szt 2 | jedn 1.08/rolka
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2e32dcdb251827fbc3572b56b732322a8cc163b2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mleko następne/modyfikowane NAN Optipro Nestlé 650 g 2\, 3\, 4
+ \, 5 – 2+2 gratis\, mieszaj dowolnie\, z kartą\, limit dzienny 2 szt
+ . gratis
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb8ebfc8afd19fb8f67568c74ecc220f7d6b282@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mleko Bebiko 550/600 g 2\, 2R\, 3\, 3R\, 4\, 4R\, 5 – drugi 50
+ % taniej\, mieszaj dowolnie\, z kartą
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a3faa1c14b6ce114e58307c3e66335b1e6899b9a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mleko Bebilon Profutura 800 g 2\, 3\, 4\, 5 – drugi 50% taniej
+ \, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:dbb6edb77f4b999056880aa90dba331718c6578f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mleko Bebilon 1000 g 2\, 3\, 4\, 5 – drugi 60% taniej\, miesza
+ j dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9cd5ff5737e77da7a5d9f46dc8c6a6b53d597bc1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie musy Gerber – 6+6 gratis\, mieszaj dowolnie\, z kart
+ ą
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:38e7cca25185b010fcf8087b0a7f0b28a6c7fd46@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Batonik HiPP Bio 20-23 g różne rodzaje – drugi za 2 zł\, mi
+ eszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7cf8c94fc451d56ff0121aa3c190b76651aedc82@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mus owocowy Dada Baby Food Bio 5x120 g – drugi za 2 zł (było
+  14\,99)
+DESCRIPTION:od 2026-12-20 | cena 8.50 | szt 2 | jedn 14.16/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d899ddab8c65c928244104a2746afc79e61cc2f9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty BoboVita – 3+1 gratis\, najtańszy gratis\,
+  mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2391654e08aa63f406b436f6991b8e4d2adfbe2a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie pieluszki Pampers Premium Care – drugi 50% taniej\, 
+ mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6f8f41f3445e207a99ecc854aac09e82778bb252@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pieluszki Dada Extra Soft – drugi 40% taniej\, mieszaj dowolni
+ e
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b5306cfdcf1b3e5cc0893b86b3956223d575f4e9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chusteczki nawilżane Dada Aqua 50 szt. – 2+2 gratis (było 6\
+ ,99)\, z kartą\, limit dzienny 2 szt. gratis
+DESCRIPTION:od 2026-12-20 | cena 3.50 | szt 4 | jedn 0.07/chusteczka
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b616db2bfdd1d0773905f79836c21f425f0bbed0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Chusteczki Dada Everyday 3x72 szt. – drugi za 5 zł (było 10\
+ ,49)
+DESCRIPTION:od 2026-12-20 | cena 7.75 | szt 2 | jedn 0.04/chusteczka
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1abced237d1a2749b6b4bb72c61b5097888749fb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Maść ochronna Bepanthen Baby 30 g – drugi za 10 zł (było 2
+ 9\,99)
+DESCRIPTION:od 2026-12-20 | cena 20.00 | szt 2 | jedn 666.50/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:57c18fc654fa870fec1e574f5f428c4a41dcdab1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Gerber w słoiczkach – 2+1 gratis\, najtań
+ szy gratis\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1313a26578d20e7cea129ef6f98ebace1146f523@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Odplamiacz w proszku Vanish Oxi Action 470 g do kolorów\, do bi
+ ałego – 15\,99 zł/szt. przy 2 (było 21\,99)
+DESCRIPTION:od 2026-12-20 | cena 15.99 | szt 2 | jedn 34.02/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:886818e2d6dfd58b4cd861471dbaee72c54e1c5d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Vanish Powergel 200 ml lub Spray 500 ml – 16\,99 zł/szt. przy
+  2\, drugi 52% taniej (było 22\,99)
+DESCRIPTION:od 2026-12-20 | cena 16.99 | szt 2 | jedn 16.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:683f4d25122163fd78b35cb4c4ac27cc91eb2b47@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Odplamiacz do tkanin Vanish 1 l różne rodzaje – 15\,99 zł/s
+ zt. przy 2 (było 21\,99)
+DESCRIPTION:od 2026-12-20 | cena 15.99 | szt 2 | jedn 15.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9ba45887db65adbb1d7b8af9eff41f94612e6f2a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Dodatki do zmywarki Finish 250 ml/400 ml/1 szt. – 2+2 gratis (
+ było 13\,99)
+DESCRIPTION:od 2026-12-20 | cena 7.00 | szt 4 | jedn 7.00/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f4b1bc3b4a4b5479a8fc32f90df2fabba8044ce6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płyn do mycia naczyń Kraft 850 ml różne rodzaje – drugi za
+  2 zł (było 5\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.00 | szt 2 | jedn 4.70/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b69ce75bcf3e6ec3042d137b8ea2d55c88cf555f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kapsułki do zmywarki Kraft Ultimate 27 szt. – drugi za 5 zł 
+ (było 19\,99)
+DESCRIPTION:od 2026-12-20 | cena 12.50 | szt 2 | jedn 0.46/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:11497a27d7b56f410e77bf661918b76aa5cad747@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mleczko do czyszczenia Mr Magic 750 ml różne rodzaje – drugi
+  za 2 zł (było 4\,59)
+DESCRIPTION:od 2026-12-20 | cena 3.30 | szt 2 | jedn 4.39/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a1fe230f79a75c6aded7ab248007b3c1ca2e35bb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płyn do szyb Mr Magic 1 l różne rodzaje – 4\,99 zł/szt. pr
+ zy 2\, drugi 32% taniej (było 5\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.99 | szt 2 | jedn 4.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c71a3e7b688fec520174a57d0221aca51e8ac752@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Spray Cillit Bang 750 ml Zero Kamienia\, Czystości Higiena – 
+ 11\,99 zł/szt. przy 2\, mieszaj dowolnie (było 19\,89)
+DESCRIPTION:od 2026-12-20 | cena 11.99 | szt 2 | jedn 15.99/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:178f1dbf428958783f55e3e83b80e1e7cae2b3e7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płyn do spryskiwaczy zimowy -20° Aura 4 l – 15\,99 zł/szt. 
+ przy 2\, drugi 40% taniej (było 19\,99)
+DESCRIPTION:od 2026-12-20 | cena 15.99 | szt 2 | jedn 4.00/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cf4638ea99f6717247d099aedeac0386e58c0324@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Płyn uniwersalny Mr Magic 1\,5 l konwalia\, hibiskus\, mydło m
+ arsylskie – drugi za 2 zł (było 6\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.50 | szt 2 | jedn 3.00/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:73d30af38ba9360f464c8074809c0ea0e49d82e8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Spray do czyszczenia Mr Magic 750 ml do kuchni\, do łazienki\, 
+ do kabin prysznicowych – drugi za 2 zł (było 6\,75)
+DESCRIPTION:od 2026-12-20 | cena 4.38 | szt 2 | jedn 5.83/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ee97bda5bd133807fcb781f5e4602e30d6eabd54@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie płyny do prania Kłębuszek – drugi za 5 zł\, mies
+ zaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c5447681728dd1a902e1c9c7bdfa3363a4cc3e91@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Woolite – drugi 70% taniej\, mieszaj dowoln
+ ie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c9ff9bfd7725a136e98948f01faf218483de2e4b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie świece zapachowe Aril – 2+1 gratis\, najtańszy gra
+ tis\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7329424783fe91f01e2a04319eb2f54399427da8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie odświeżacze powietrza Aril – drugi 70% taniej\, mi
+ eszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:03ec7426a6506fc61e40d500e19d2f088bd294b3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Folia aluminiowa Zosia 30 m – drugi za 2 zł (było 11\,49)
+DESCRIPTION:od 2026-12-20 | cena 6.75 | szt 2 | jedn 6.75/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:aabc1c9494f6369865870ce97c9484eb430a4a39@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Foremki aluminiowe do pieczenia Zosia 5 szt. – drugi za 1 zł 
+ (było 5\,99)
+DESCRIPTION:od 2026-12-20 | cena 3.50 | szt 2 | jedn 0.70/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:af1c18a79dcc183f5b617f87002d91e7c211fc93@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Papier do pieczenia Zosia 20 m – drugi za 1 zł (było 7\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.50 | szt 2 | jedn 4.50/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1648d462ef872ed83dbc34fad989713227354a83@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kostka żelowa do WC Agent Max 75 ml Hygienic\, owocowa nuta\, c
+ ytrusowa świeżość\, mango – drugi za 2 zł (było 9\,99)
+DESCRIPTION:od 2026-12-20 | cena 6.00 | szt 2 | jedn 79.93/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:db4fd85ce57caae615450b92f62b06d07e6d202a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Odświeżacz samochodowy Wunder-Baum 3 szt. – 11\,49 zł/opak.
+  przy 2 opak. (było 17\,99)
+DESCRIPTION:od 2026-12-20 | cena 11.49 | szt 2 | jedn 3.83/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:68f83df9a3faa1d9299cbc835404306217d737ac@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Nawilżane ściereczki uniwersalne Mr Magic 80 szt. cytrynowy\, 
+ jaśminowy – drugi za 2 zł (było 6\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.50 | szt 2 | jedn 0.06/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8f9a4162aeafa43dbbb3f2f4680f6da537f373f1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie znicze Choinka – 2+2 gratis\, mieszaj dowolnie\, z k
+ artą\, limit dzienny 4 szt. gratis
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:05c2549246c3706201ed9ec44b5fafae58e87daf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie rajstopy Gatta – 2+1 gratis\, najtańszy gratis\, mi
+ eszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c985d187c82984f445c051481b571305bf5fa9ba@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wkład olejowy do zniczy Lumia 240 g – 3+2 gratis (było 5\,49
+ )
+DESCRIPTION:od 2026-12-20 | cena 3.29 | szt 5 | jedn 13.73/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c2d76f57bd731febe1f232c96244b4c8fc9ca512@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wkład olejowy do zniczy Lumia 340 g – trzeci za 1 zł (było 
+ 6\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.99 | szt 3 | jedn 14.69/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:88a2d35305c1d8ad86c02216bb5b7ddc849458eb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wkład zalewany do zniczy Lumia 470 g – 6\,99 zł/szt. przy 3\
+ , 30% taniej (było 9\,99)
+DESCRIPTION:od 2026-12-20 | cena 6.99 | szt 3 | jedn 14.87/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d90b7245a0960dba6f5c480190fa8ae3ff2ba76f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wkład olejowy do zniczy Lumia 2x150 g – 2+1 gratis (było 6\,
+ 99)
+DESCRIPTION:od 2026-12-20 | cena 4.66 | szt 3 | jedn 15.53/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a0e903ca5a6ec7f009755c2ad9ad6445a99c5a47@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wkład LED Subito 1 szt. różne rodzaje – 2+1 gratis (było 4
+ \,99)
+DESCRIPTION:od 2026-12-20 | cena 3.33 | szt 3 | jedn 3.33/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:da5741ef54103ee7e57a106d399941b61a21c0cd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wkłady zalewane do zniczy Lumia 4x200 g/3x260 g – drugi 50% t
+ aniej\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1eff81978bac3783fe71f3df17da1e6f759e8621@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Koncentrat białek biała czekolada Allnutrition Whey Protein Pr
+ emium 700 g – 77\,99 zł/szt. przy 2 (było 99\,99)
+DESCRIPTION:od 2026-12-20 | cena 77.99 | szt 2 | jedn 111.41/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b93b85632892d2ef533dd18b607d5a69784967cf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Odżywka białkowa WPC Go Active 30 g różne rodzaje – 3+1 gr
+ atis (było 5\,99)
+DESCRIPTION:od 2026-12-20 | cena 4.49 | szt 4 | jedn 149.75/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:659b67d7e492d793b89b0f54c37d6dcb8123f1bc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kreatyna monohydrat Activlab 300 g różne rodzaje – 34\,99 z
+ ł/szt. przy 2 (było 49\,99)
+DESCRIPTION:od 2026-12-20 | cena 34.99 | szt 2 | jedn 116.63/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d47fe87c170654b9894ff4ab13b49f2d90276ce7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karma dla kota w saszetkach Gourmet Perle 4x85 g\, różne rodza
+ je – drugi za 2 zł (było 13\,49)\, z kartą lub aplikacją\, limit 
+ dzienny 6 opak. za 2 zł
+DESCRIPTION:od 2026-12-20 | cena 7.75 | szt 2 | jedn 22.78/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:eb08beffd42621f02bfaa3f56f2c1e52b5c87939@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karma dla kota Whiskas 8x85 g\, różne rodzaje – 9\,99 zł/op
+ ak. przy 4\, 45% taniej (było 18\,49)\, z kartą lub aplikacją\, limi
+ t dzienny 8 opak.
+DESCRIPTION:od 2026-12-20 | cena 9.99 | szt 4 | jedn 14.69/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1634f205b4b202f0f64690746b15140c757159@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karma dla kota Kitty 415 g\, różne rodzaje – 3+1 gratis (by
+ ło 2\,79)
+DESCRIPTION:od 2026-12-20 | cena 2.09 | szt 4 | jedn 5.04/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3975fecb7839043355cbe2a4171fe222c172e31b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie karmy Perfect Fit – drugi za 1 zł\, drugi tańszy p
+ rodukt za 1 zł\, mieszaj dowolnie\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6244e24fa8a09c3c4420eefe975aca7275c4ecbd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Sucha karma dla kota Kitty 2 kg\, różne rodzaje – 10\,79 zł
+ /szt. przy 2 (było 13\,49)
+DESCRIPTION:od 2026-12-20 | cena 10.79 | szt 2 | jedn 5.40/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:eb48dc1196deefe86b443fb3e56b53669fab9108@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Żwirek bentonitowy Kitty o zapachu lawendowym 5 l – drugi za 
+ 5 zł (było 17\,99)
+DESCRIPTION:od 2026-12-20 | cena 11.50 | szt 2 | jedn 2.30/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8f3e1859ca98e0e128046d8825056513d6513194@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie przysmaki Pedigree Dentastix – 2+2 gratis\, 2 najta
+ ńsze produkty gratis\, mieszaj dowolnie\, z kartą lub aplikacją\, li
+ mit dzienny 4 szt. gratis
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:edae1348dad50babe6814e55e0afe843f0145acb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karma dla psa Activ Pet 500 g: kaczka\, jagnięcina\, dziczyzna\
+ , wołowina – drugi za 2 zł (było 5\,99)\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20 | cena 4.00 | szt 2 | jedn 7.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:b3caddfb4cba59b5ae91fb5e37190a95e5eb42dd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karma dla psa Dolina Noteci 800 g – drugi za 5 zł\, drugi ta
+ ńszy produkt za 5 zł\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:e28a578f3a3c4bd4393bf50656218a1a8e467cd8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karma dla psa Puffi 1250 g – 3+1 gratis\, najtańszy produkt g
+ ratis\, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ac3b77f9ece0c212a5cf4b5dde5e5b42fa2cbef7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karma dla psa Activ Pet 2 kg – 11\,89 zł/szt. przy 2\, drugi 
+ 66% taniej (było 17\,99)
+DESCRIPTION:od 2026-12-20 | cena 11.89 | szt 2 | jedn 5.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:807ff71b6cf3b10cc140772afe1add46ab7f4da4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karma dla psa Brit Premium by Nature L Adult 3 kg – 1+1 gratis
+  (było 39\,99)\, z kartą lub aplikacją\, limit dzienny 3 szt. gratis
+DESCRIPTION:od 2026-12-20 | cena 20.00 | szt 2 | jedn 6.67/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:1a06a8efdbc8888d32386b3310ea9b18d1a7641e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie przekąski dla psa Activ Pet – drugi za 2 zł\, drug
+ i tańszy produkt za 2 zł\, mieszaj dowolnie\, z kartą lub aplikacją
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:967c7b3dbd3dce9a9424a465d31c945d95751557@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Jogurt naturalny wzbogacany Fruvita 200 g – 0\,99 zł/szt.\, 4
+ 4% taniej (było 1\,79)\, tylko w wybranych sklepach
+DESCRIPTION:od 2026-12-20 | cena 0.99 | szt 1 | jedn 4.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bc6f3a0b4871986a864d02d454eabac19552069c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie pieluchomajtki Dada Extra Care Pants\, m.in. rozmiar 3
+  Midi 6–11 kg – drugi 75% taniej\, drugi tańszy produkt 75% taniej
+ \, mieszaj dowolnie
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c8129261733e477495c27876e7033ac86ebf94f0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270103
+SUMMARY:Akcesoria sylwestrowe: maska\, opaska\, zestaw 2 spinek do włos
+ ów\, okulary\, kapelusz\, krawat\, szelki lub opaski na nadgarstki\, r
+ óżne rodzaje\, wzory i kolory – 9\,99 zł/szt.\, para lub opak.
+DESCRIPTION:od 2026-12-21 | cena 9.99 | szt 1 | jedn 9.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c48ac47028f3cdf6b8e26450d51b76bbb8e550fd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270103
+SUMMARY:Akcesoria papierowe na przyjęcia\, zestawy do wyboru: 5 topper
+ ów\, 6 pudełek na przekąski\, 10 serwetek\, 10 talerzyków lub 10 ku
+ beczków\, 12 papilotek na babeczki\, różne wzory i kolory – 4\,99 
+ zł/opak.
+DESCRIPTION:od 2026-12-21 | cena 4.99 | szt 1 | jedn 4.99/opak.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:578524dddc7e46fe279b2cae514e32f60c368bd6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270103
+SUMMARY:Naczynie żaroodporne z pokrywką Smukee 37 x 22 cm – 39\,99 z
+ ł/szt.
+DESCRIPTION:od 2026-12-21 | cena 39.99 | szt 1 | jedn 39.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a8b12f7527baa5c53bbb3f04435bbeba0073e77c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270103
+SUMMARY:Kubek Pusheen 350 ml z łyżeczką lub silikonową pokrywką\, r
+ óżne wzory i kolory – 24\,99 zł/zest.
+DESCRIPTION:od 2026-12-21 | cena 24.99 | szt 1 | jedn 24.99/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d0d08d0917769ba2e73022785564be58282d0e43@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270103
+SUMMARY:Akcesoria sylwestrowe lub dekoracje i akcesoria na przyjęcie 
+ – 29\,99 zł/opak.
+DESCRIPTION:od 2026-12-21 | cena 29.99 | szt 1 | jedn 29.99/opak.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4885c99b2dabe2939df82f84bb68541ce24035@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie produkty Oral-B – drugi za 1 zł\, drugi tańszy pro
+ dukt za 1 zł\, mieszaj dowolnie\, z kartą lub aplikacją\, limit dzie
+ nny 2 opak. za 1 zł
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:4e87d6cec0b2bf457336a40d08531d9e6bbfa7cb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Papier toaletowy Queen Komfort 10 rolek – 11\,95 zł/opak. prz
+ y 3 (było 17\,99)
+DESCRIPTION:od 2026-12-20 | cena 11.95 | szt 3 | jedn 1.20/rolka
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2eb490d41f865364e58fc95631e2bd679c3fc02c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ręcznik kuchenny Queen Total absorption 3-warstwowy 70 m – 8\
+ ,95 zł/szt. przy 3 (było 11\,49)
+DESCRIPTION:od 2026-12-20 | cena 8.95 | szt 3 | jedn 8.95/szt.
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fb3cd7705520597ab72d2a48a7a0fbaedda27839@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karma dla kota w saszetkach Sheba 4x85 g\, różne rodzaje – 2
+ +2 gratis\, 2 najtańsze produkty gratis\, mieszaj dowolnie\, z kartą 
+ lub aplikacją\, limit dzienny 8 opak. gratis
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d464fda8819eab44186dea672490dce37a36378b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:Karma dla kota Felix 4x85 g\, różne rodzaje – drugi za 5 zł
+ \, drugi tańszy produkt za 5 zł\, mieszaj dowolnie\, z kartą lub apl
+ ikacją
+DESCRIPTION:od 2026-12-20
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
 UID:sprawdzono@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261219
