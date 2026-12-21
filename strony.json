@@ -5052,5 +5052,61 @@
   "ofert_widocznych": 0,
   "ofert_zapisanych": 0,
   "uwagi": "Strona informacyjna: system kaucyjny, zwrot butelek i puszek."
+ },
+ {
+  "gazetka": "3159095d-0409-4459-9b8d-52bd1eef16ca",
+  "strona": 1,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Okładka/reklama aplikacji Biek i Glovo; dostawa także 24, 26 i 27 grudnia, na grafice telefonu zapowiedź darmowej dostawy w święta przy zamówieniach za min. 70 zł (szczegóły i oferta na str. 4, tam zapisana); brak daty końcowej gazetki na okładce."
+ },
+ {
+  "gazetka": "3159095d-0409-4459-9b8d-52bd1eef16ca",
+  "strona": 2,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Mapa miast z dostawą Biek/Glovo; strona informacyjna, bez ofert."
+ },
+ {
+  "gazetka": "3159095d-0409-4459-9b8d-52bd1eef16ca",
+  "strona": 3,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Reklama aplikacji Biek; ceny na ekranie telefonu (Coca-Cola zero 1,75 l 9,59 zł, ogórki szklarniowe luz 7,99 zł/kg, mleko bez laktozy 1,5% 3,49 zł) to przykłady z aplikacji, pominięte, nie oferty."
+ },
+ {
+  "gazetka": "3159095d-0409-4459-9b8d-52bd1eef16ca",
+  "strona": 4,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Darmowa dostawa w aplikacji Biek przy zamówieniu za min. 70 zł, tylko zamówienia złożone 24, 26 i 27 grudnia 2026 r. w wybranych strefach dostaw; zapisano od=2026-12-24, do=2026-12-27 z dniami wymienionymi w nazwie (dni nieciągłe). Brak ogólnej daty końcowej gazetki na stronach 1-4."
+ },
+ {
+  "gazetka": "3159095d-0409-4459-9b8d-52bd1eef16ca",
+  "strona": 5,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "2 vouchery na start w aplikacji Biek (30 zł rabatu na pierwsze zamówienie za min. 90 zł albo darmowa dostawa za min. 50 zł, dla nowych użytkowników, 1. i 2. zamówienie). Brak daty końcowej w gazetce (promocja obowiązuje do odwołania), przyjęto do=2026-12-30 (+9 dni jak przy poprzednim BIEK)."
+ },
+ {
+  "gazetka": "3159095d-0409-4459-9b8d-52bd1eef16ca",
+  "strona": 6,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Kod BIEK30 w Glovo (30 zł na pierwsze zamówienie za min. 90 zł, Biedronka Express) z wydrukowaną datą końcową 31.12.2026. Darmowa dostawa w święta w Glovo tylko na zamówienia złożone 24, 26 i 27.12.2026 (min. 70 zł) - zapisano od=2026-12-21, do=2026-12-27, dokładne dni w nazwie."
+ },
+ {
+  "gazetka": "3159095d-0409-4459-9b8d-52bd1eef16ca",
+  "strona": 7,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Kod BIEDRONKA20 w Glovo (20 zł na pierwsze zakupy za min. 70 zł) z wydrukowaną datą końcową 31.12.2026, strona oznaczona jako poza zasięgiem Biek. Darmowa dostawa w święta w Glovo (24, 26 i 27.12.2026, min. 70 zł) powtórzona ze strony 6 dla wariantu poza zasięgiem Biek - zapisano osobno z dopiskiem w nazwie."
+ },
+ {
+  "gazetka": "3159095d-0409-4459-9b8d-52bd1eef16ca",
+  "strona": 8,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Kod BIEDRONKA26 w Uber Eats (20 zł na każde z 3 pierwszych zamówień za min. 70 zł, dla nowych użytkowników Uber Eats) z wydrukowaną datą końcową 31.12.2026, strona oznaczona jako poza zasięgiem Biek."
  }
 ]

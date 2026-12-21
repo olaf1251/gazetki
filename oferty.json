@@ -6713,6 +6713,62 @@
    "od": "2026-12-21",
    "do": "2026-12-24",
    "opis": "od 2026-12-21 | cena 9.99 | szt 1 | jedn 5.00/szt."
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Darmowa dostawa – przy zamówieniu za min. 70 zł (wartość koszyka bez opłat dodatkowych), w aplikacji Biek, w wybranych strefach dostaw, tylko zamówienia złożone 24, 26 i 27 grudnia 2026",
+   "od": "2026-12-24",
+   "do": "2026-12-27",
+   "opis": "od 2026-12-24"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Voucher na start w aplikacji Biek – 30 zł rabatu na pierwsze zamówienie za min. 90 zł, dla nowych użytkowników aplikacji Biek (1. i 2. zamówienie), tylko w wybranych miastach objętych strefą dostaw, kody promocyjne i vouchery nie łączą się ze sobą",
+   "od": "2026-12-21",
+   "do": "2026-12-30",
+   "opis": "od 2026-12-21"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Voucher na start w aplikacji Biek – darmowa dostawa na zamówienie za min. 50 zł, dla nowych użytkowników aplikacji Biek (1. i 2. zamówienie), tylko w wybranych miastach objętych strefą dostaw, kody promocyjne i vouchery nie łączą się ze sobą",
+   "od": "2026-12-21",
+   "do": "2026-12-30",
+   "opis": "od 2026-12-21"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Kod BIEK30 w aplikacji Glovo – 30 zł rabatu na pierwsze zamówienie za min. 90 zł w sklepach Biedronka Express, tylko w wybranych miastach objętych strefą dostaw",
+   "od": "2026-12-21",
+   "do": "2026-12-31",
+   "opis": "od 2026-12-21"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Darmowa dostawa w święta w aplikacji Glovo (Biedronka Express) – na zamówienia za min. 70 zł złożone 24, 26 i 27 grudnia 2026, tylko w wybranych strefach dostaw",
+   "od": "2026-12-21",
+   "do": "2026-12-27",
+   "opis": "od 2026-12-21"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Kod BIEDRONKA20 w aplikacji Glovo – 20 zł rabatu na pierwsze zakupy za min. 70 zł w sklepach Biedronka, tylko w wybranych miastach objętych strefą dostaw",
+   "od": "2026-12-21",
+   "do": "2026-12-31",
+   "opis": "od 2026-12-21"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Darmowa dostawa w święta w aplikacji Glovo (poza zasięgiem Biek) – na zamówienia za min. 70 zł złożone 24, 26 i 27 grudnia 2026, tylko w wybranych strefach dostaw",
+   "od": "2026-12-21",
+   "do": "2026-12-27",
+   "opis": "od 2026-12-21"
+  },
+  {
+   "sklep": "B",
+   "nazwa": "Kod BIEDRONKA26 w aplikacji Uber Eats – 20 zł rabatu na każde z 3 pierwszych zamówień za min. 70 zł w sklepach Biedronka, dla nowych użytkowników Uber Eats, tylko w wybranych miastach objętych strefą dostaw",
+   "od": "2026-12-21",
+   "do": "2026-12-31",
+   "opis": "od 2026-12-21"
   }
  ]
 }
