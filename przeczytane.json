@@ -117,5 +117,23 @@
   "do": "2026-12-31",
   "stron": 8,
   "ofert": 8
+ },
+ {
+  "sklep": "B",
+  "id": "50156f57-eff2-4d43-a2ce-2bba51632bee",
+  "nazwa": "Codziennie niskie ceny P - oferta od 22.12",
+  "od": "2026-12-22",
+  "do": "2026-12-30",
+  "stron": 86,
+  "ofert": 370
+ },
+ {
+  "sklep": "B",
+  "id": "b24c2144-2eb4-4516-b42c-a0cda484c2b4",
+  "nazwa": "Festiwal wędlin - oferta od 22.12",
+  "od": "2026-12-22",
+  "do": "2026-12-23",
+  "stron": 2,
+  "ofert": 6
  }
 ]
