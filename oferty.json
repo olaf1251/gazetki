@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-22",
+ "sprawdzono": "2026-12-23",
  "oferty": [
   {
    "sklep": "B",
@@ -4091,13 +4091,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Kawy (wszystkie) – drugi, tańszy produkt -60%, z kuponem Lidl Plus, tylko we wtorek 22.12",
-   "od": "2026-12-22",
-   "do": "2026-12-22",
-   "opis": "od 2026-12-22"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Karp polski świeży, płat ze skórą 100 g – 1,79 zł/100 g (było 6,49, bez kuponu 2,49/100 g), z kuponem Lidl Plus, limit 3 kg na kupon",
    "od": "2026-12-21",
    "do": "2026-12-23",
@@ -4172,13 +4165,6 @@
    "od": "2026-12-21",
    "do": "2026-12-23",
    "opis": "od 2026-12-21"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Kawy (wszystkie) – drugi, tańszy produkt -60%, mieszaj dowolnie, z kuponem Lidl Plus, limit 4 opak. na kupon, tylko we wtorek 22.12",
-   "od": "2026-12-22",
-   "do": "2026-12-22",
-   "opis": "od 2026-12-22"
   },
   {
    "sklep": "L",
@@ -4843,13 +4829,6 @@
    "nazwa": "Bagietka z masłem czosnkowym 175 g – 2,69 zł/szt. przy 2 (było 2,99)",
    "od": "2026-12-21",
    "opis": "od 2026-12-21 | cena 2.69 | szt 2 | jedn 15.37/kg",
-   "sklep": "L"
-  },
-  {
-   "do": "2026-12-22",
-   "nazwa": "Minicalzone margherita z mozzarellą i pomidorami 110 g – 5,49 zł/szt. przy 2 (było 5,99)",
-   "od": "2026-12-21",
-   "opis": "od 2026-12-21 | cena 5.49 | szt 2 | jedn 49.91/kg",
    "sklep": "L"
   },
   {

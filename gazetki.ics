@@ -5666,16 +5666,6 @@ DESCRIPTION:od 2026-12-21 | cena 1.79 | szt 1 | jedn 17.90/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:56a38743745c8fbb75ec9ce29d093fed336077c4@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Kawy (wszystkie) – drugi\, tańszy produkt -60%\, z kuponem Li
- dl Plus\, tylko we wtorek 22.12
-DESCRIPTION:od 2026-12-22
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:8115f834d67ec8c523dcece2abf22efa0b21c0f7@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -5786,17 +5776,6 @@ SUMMARY:Pierogi i uszka chłodzone Chef Select (wszystkie) – drugi\, t
  ańszy produkt -50%\, mieszaj dowolnie\, z aplikacją Lidl Plus\, limit
   4 opak. na ofertę
 DESCRIPTION:od 2026-12-21
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:4f8019f3744c758e525525888f6f23206c56ec62@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Kawy (wszystkie) – drugi\, tańszy produkt -60%\, mieszaj dowo
- lnie\, z kuponem Lidl Plus\, limit 4 opak. na kupon\, tylko we wtorek 2
- 2.12
-DESCRIPTION:od 2026-12-22
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -6717,16 +6696,6 @@ DTEND;VALUE=DATE:20261224
 SUMMARY:Bagietka z masłem czosnkowym 175 g – 2\,69 zł/szt. przy 2 (b
  yło 2\,99)
 DESCRIPTION:od 2026-12-21 | cena 2.69 | szt 2 | jedn 15.37/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:fd4a29715422e48a577afd1f640d136453ea72bb@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261223
-SUMMARY:Minicalzone margherita z mozzarellą i pomidorami 110 g – 5\,4
- 9 zł/szt. przy 2 (było 5\,99)
-DESCRIPTION:od 2026-12-21 | cena 5.49 | szt 2 | jedn 49.91/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -12168,8 +12137,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sprawdzono@gazetki
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
 SUMMARY:Sprawdzono gazetki
 LOCATION:sprawdzono
 END:VEVENT
