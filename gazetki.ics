@@ -12135,6 +12135,78 @@ DESCRIPTION:od 2026-12-20
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
+UID:4dbdc7f092d82029535566bd88a2da5c0c476ead@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wybrane świeże warzywa i owoce – 50% taniej\, happy hours od
+  17:00
+DESCRIPTION:od 2026-12-23
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:424ab4090eaaa7c98df437b1e07ecfff18a7a908@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Wszystkie nieprzetworzone ryby chłodzone – 50% taniej\, happy
+  hours od 17:00
+DESCRIPTION:od 2026-12-23
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:98afe197853d0bc164faa6a33a202e3598e29d1c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ciasta świeże chłodzone wszystkie – 1+1 gratis\, tańszy pr
+ odukt gratis\, mieszaj dowolnie\, tylko w wybranych sklepach\, happy ho
+ urs od 17:00
+DESCRIPTION:od 2026-12-23
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ef1c36efd054da126d7a4db395c0e73a596fd604@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Słodycze ze świątecznej linii Meltié – 1+1 gratis (tańszy
+  produkt gratis)\, mieszaj dowolnie\, happy hours od 17:00
+DESCRIPTION:od 2026-12-23
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:30f8baa2f08f416e10d8fdab83dbdb81c674db41@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kwiaty cięte – 1+1 gratis (tańszy produkt gratis)\, mieszaj 
+ dowolnie\, cena nie obejmuje ozdobnych doniczek\, wazonów i osłonek\,
+  happy hours od 17:00
+DESCRIPTION:od 2026-12-23
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:211b87e43f75f0ac5be8e123de78eb442d3a96cc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Jodły i świerki – 70% taniej\, happy hours od 17:00
+DESCRIPTION:od 2026-12-23
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:2b95d96136ee793f06ccbae68ae50f104953a883@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Zabawki – 1+1 gratis (tańszy produkt gratis)\, z kartą lub a
+ pką\, mieszaj dowolnie\, limit dzienny 2 szt. gratis na kartę MB\, z 
+ promocji wyłączone produkty marki LEGO\, happy hours od 17:00
+DESCRIPTION:od 2026-12-23
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
 UID:sprawdzono@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261223
