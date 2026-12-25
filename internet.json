@@ -1,7 +1,17 @@
 {
   "oferty": [
     {
-      "cena": 54.56,
+      "cena": 69.99,
+      "dostawa": 0,
+      "ilosc": 120,
+      "jednostka": "szt",
+      "link": "https://www.mediaexpert.pl/supermarket/srodki-czystosci/tabletki-do-zmywarek/kapsulki-do-zmywarki-finish-powerball-ultimate-all-in-1-lemon-120-szt",
+      "nazwa": "Finish Powerball Ultimate All in 1 Lemon 120 szt.",
+      "produkt": "tabletki do zmywarki",
+      "sklep": "Media Expert"
+    },
+    {
+      "cena": 61.73,
       "dostawa": 0,
       "ilosc": 100,
       "jednostka": "szt",
@@ -11,7 +21,7 @@
       "sklep": "Allegro"
     },
     {
-      "cena": 109.29,
+      "cena": 134.9,
       "dostawa": 0,
       "ilosc": 200,
       "jednostka": "szt",
@@ -21,7 +31,7 @@
       "sklep": "Allegro"
     },
     {
-      "cena": 44.45,
+      "cena": 59.9,
       "dostawa": 0,
       "ilosc": 80,
       "jednostka": "szt",
@@ -29,16 +39,6 @@
       "nazwa": "Finish Powerball Ultimate All in 1 Fresh 80 szt.",
       "produkt": "tabletki do zmywarki",
       "sklep": "Allegro"
-    },
-    {
-      "cena": 69.99,
-      "dostawa": 0,
-      "ilosc": 120,
-      "jednostka": "szt",
-      "link": "https://www.mediaexpert.pl/supermarket/srodki-czystosci/tabletki-do-zmywarek/kapsulki-do-zmywarki-finish-powerball-ultimate-all-in-1-lemon-120-szt",
-      "nazwa": "Finish Powerball Ultimate All in 1 Lemon 120 szt.",
-      "produkt": "tabletki do zmywarki",
-      "sklep": "Media Expert"
     },
     {
       "cena": 35.88,
@@ -91,5 +91,5 @@
       "sklep": "wentsklep.pl"
     }
   ],
-  "sprawdzono": "2026-12-23"
+  "sprawdzono": "2026-12-25"
 }
