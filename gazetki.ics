@@ -1603,16 +1603,6 @@ DESCRIPTION:od 2026-12-21 | cena 29.99 | szt 1 | jedn 29.99/opak.
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:5f3a5be7d541f0c9f16e757b374ad796d3f9beec@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Napój Coca-Cola lub Coca-Cola Zero czterosztuk 4 x 2 l – 5\,9
- 9 zł/szt. przy 4\, czterosztuk 23\,96 zł\, + kaucja 2\,00 zł
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 4 | jedn 3.00/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:8f8e6dcea97c55da8bfa0ac600b36c04796cf5bb@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -1621,942 +1611,6 @@ SUMMARY:Kupon 20 zł rabatu na zakupy za min. 150 zł – do wykorzystan
  ia tylko w poniedziałek 28.12\, kupon do odebrania w aplikacji Lidl Pl
  us w czwartek 24.12\, z kuponem Lidl Plus
 DESCRIPTION:od 2026-12-28
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:fd02fd79102fae84147702ea7ce4525a3283f129@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Napój Coca-Cola czterosztuk 4 x 1 l – 4\,99 zł/szt. przy 4\,
-  czterosztuk 19\,96 zł\, + kaucja 2\,00 zł
-DESCRIPTION:od 2026-12-21 | cena 4.99 | szt 4 | jedn 4.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:ae68f7d047e5c82ca11c3ca7327966bc24e96d05@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Woda źródlana niegazowana Żywiec Zdrój sześciosztuk 6 x 1\,
- 5 l – 10\,74 zł/szt. (1\,79 zł za butelkę)\, + kaucja 3\,00 zł
-DESCRIPTION:od 2026-12-21 | cena 10.74 | szt 1 | jedn 1.19/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:45caed3f049cceec803718351d6d6d09a2dbb880@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Żel do prania kolorów Vizir XXXL 3\,6 l – 49\,99 zł/szt.\, 
- tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 49.99 | szt 1 | jedn 13.89/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:cdd3e532ece8c20b863b643ca8654e60f78b0da6@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pizza z pieca kamiennego Chef Select 4 sery\, capricciosa lub z 
- kurczakiem 400 g – 9\,99 zł/szt.\, cena regularna
-DESCRIPTION:od 2026-12-21 | cena 9.99 | szt 1 | jedn 24.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:48c31feff2a9420b9a5a3f0a9fa91fbe3d76d10b@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Herbata mrożona Ice Tea Lipton cytryna\, brzoskwinia lub zielon
- a 1\,5 l – 5\,49 zł/szt.\, cena regularna\, + kaucja 0\,50 zł
-DESCRIPTION:od 2026-12-21 | cena 5.49 | szt 1 | jedn 3.66/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:f4c3cf36a6a189fa129d680f3474618f16fa77e0@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Biszkopty Delicje Szampańskie o smaku pomarańczowym 147 g – 
- 4\,99 zł/szt. (było 5\,99)\, nowa cena regularna
-DESCRIPTION:od 2026-12-21 | cena 4.99 | szt 1 | jedn 33.95/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:08fa9d3d1ea22210e43e3fc376412925f6ed8346@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ciastka Pieguski z czekoladą Milka 135 g – 5\,99 zł/szt. (by
- ło 6\,99)\, nowa cena regularna
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 1 | jedn 44.37/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:acf63e75af245c77a22da507e65088959d7c4d94@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ciastka kruche Marmoladki Sondey z nadzieniem wiśniowym 300 g 
- – 4\,69 zł/szt. (było 5\,19)\, nowa cena regularna
-DESCRIPTION:od 2026-12-21 | cena 4.69 | szt 1 | jedn 15.63/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:7131027ad344620d8ac0e3dffc5a960667bbd7c9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ciastka kruche Sondey z kawałkami czekolady 225 g – 5\,79 zł
- /szt. (było 6\,89)\, nowa cena regularna
-DESCRIPTION:od 2026-12-21 | cena 5.79 | szt 1 | jedn 25.73/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:226422e13d5b8eca527d98b9fd7dc8416b26f786@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Herbatniki Maltanki Krakuski w polewie kakaowej 80 g – 2\,79 z
- ł/szt. (było 3\,29)\, nowa cena regularna
-DESCRIPTION:od 2026-12-21 | cena 2.79 | szt 1 | jedn 34.88/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:d7b5381090a5b9370e864b19e3785151807cdbdd@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Markizy Hit o smaku czekoladowym 220 g – 4\,99 zł/szt. (było
-  5\,59)\, nowa cena regularna
-DESCRIPTION:od 2026-12-21 | cena 4.99 | szt 1 | jedn 22.68/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:77165d10a6bd494ca2f613e3fbf4f81f3756f2ce@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Herbatniki Sondey z czekoladą mleczną 125 g – 5\,99 zł/szt.
-  (było 7\,95)\, nowa cena regularna
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 1 | jedn 47.92/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a6affcd24f02e4fe4659771aca5513e958b2f1d2@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Herbatniki Maltanki Krakuski w polewie kakaowej 80 g – 2\,79 z
- ł/szt. (było 3\,29)\, cena regularna
-DESCRIPTION:od 2026-12-21 | cena 2.79 | szt 1 | jedn 34.88/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:6133d9914b0cc9c248bf4aa6f60848db5b211a35@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Biszkopty Delicje Szampańskie o smaku pomarańczowym 147 g – 
- 4\,99 zł/szt. (było 5\,99)\, cena regularna
-DESCRIPTION:od 2026-12-21 | cena 4.99 | szt 1 | jedn 33.95/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:d0777ffc331e723301dc287eff3ded08477c85f9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ciastka kruche z nadzieniem wiśniowym Marmoladki Sondey 300 g 
- – 4\,69 zł/szt.\, cena regularna
-DESCRIPTION:od 2026-12-21 | cena 4.69 | szt 1 | jedn 15.63/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:265809b978631f2e063af3a91255e23ccdc344da@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Sok 100% pomarańcza Solevita 1 l – 3\,99 zł/szt.\, cena regu
- larna\, + kaucja 0\,50 zł
-DESCRIPTION:od 2026-12-21 | cena 3.99 | szt 1 | jedn 3.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:f0cdb726a5d6581a5377c5ad5ba756cc5eb99358@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Margaryna Kasia 250 g – 3\,49 zł/szt.\, cena regularna
-DESCRIPTION:od 2026-12-21 | cena 3.49 | szt 1 | jedn 13.96/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:902d4748cee203f5f6a191ae3b272ba673d19007@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Zestaw garnków ze stali nierdzewnej z pokrywkami Gerlach FIRST 
- (rondel Ø 16 cm 1 l i 4 garnki: Ø 18 cm 1\,5 l\, Ø 20 cm 2\,5 l\, Ø
-  24 cm 4 l\, Ø 22 cm 5 l) – 299\,00 zł/zestaw (było 399\,00)
-DESCRIPTION:od 2026-12-21 | cena 299.00 | szt 1 | jedn 299.00/opak.
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:80314d368f75d9d0b640c555972be025c8a50065@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pościel dwustronna Livarno z zamkiem błyskawicznym\, 3 kolory 
- (poszewka na poduszkę 70 × 80 cm\, poszwa na kołdrę 140 × 200 cm) 
- – 39\,99 zł/zestaw (było 59\,99)
-DESCRIPTION:od 2026-12-21 | cena 39.99 | szt 1 | jedn 39.99/opak.
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:619679acf197c2dd686ee6ef166f1850c608db53@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pościel dwustronna Livarno z zamkiem błyskawicznym\, 3 kolory 
- (2 poszewki na poduszkę 70 × 80 cm\, poszwa na kołdrę 160 × 200 cm
- ) – 49\,99 zł/zestaw (było 69\,99)
-DESCRIPTION:od 2026-12-21 | cena 49.99 | szt 1 | jedn 49.99/opak.
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:fbc851362783d30bdbc6601543972f7692d64bd0@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pościel dwustronna Livarno z zamkiem błyskawicznym\, 3 kolory 
- (2 poszewki na poduszkę 70 × 80 cm\, poszwa na kołdrę 220 × 200 cm
- ) – 64\,99 zł/zestaw (było 84\,99)
-DESCRIPTION:od 2026-12-21 | cena 64.99 | szt 1 | jedn 64.99/opak.
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:088ce038a202a5d1fa141342e21876b1265585c8@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Wiertarkowkrętarka udarowa akumulatorowa Parkside Performance 2
- 0 V\, zestaw startowy (2 akumulatory po 2 Ah\, ładowarka 2\,4 A\, wali
- zka z 98-elementowym zestawem akcesoriów) – 399\,00 zł/zestaw (był
- o 599\,00)
-DESCRIPTION:od 2026-12-21 | cena 399.00 | szt 1 | jedn 399.00/opak.
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:d95c083e614c0e161498407b70534f7fab3a11f9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Bluza dresowa męska ocieplana Esmara Men\, rozmiary M–XXL\, 2
-  kolory – 47\,99 zł/szt. (było 59\,99)
-DESCRIPTION:od 2026-12-21 | cena 47.99 | szt 1 | jedn 47.99/szt.
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:ab7f43f20dcb99973266c0599e335fca9a3ea7f4@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Jeansy męskie slim fit z bawełną Esmara Men\, rozmiary 48–5
- 6\, 2 kolory – 39\,99 zł/para (było 49\,99)
-DESCRIPTION:od 2026-12-21 | cena 39.99 | szt 1 | jedn 39.99/szt.
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:2c881aafcc6a59e21a9839c5bd61b029399b5542@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Makowiec Deluxe 600 g – 19\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 19.99 | szt 1 | jedn 33.32/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:5040e4804158bccdace147f5931f2ebb32cd84f6@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Babka z belgijską czekoladą białą lub ciemną Deluxe 500 g 
- – 14\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 14.99 | szt 1 | jedn 29.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:7389d8e42cce0791b0c345fd4b1ae0e693c17e2c@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Babka pistacjowa Deluxe 500 g – 19\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 19.99 | szt 1 | jedn 39.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:0f87c616adb4cbbcd79855b93fb3c1e2097e063d@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Babka piernikowa Szabelski 600 g – 19\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 19.99 | szt 1 | jedn 33.32/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:3e0a99c6a358da07e971aa3606bbcf3d4d9298f6@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Piernikowy ludek 43 g – 1\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 1.99 | szt 1 | jedn 46.28/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:4ec5c56e75a8c56053a663221310133d3ba96aac@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Chleb z jabłkami i rodzynkami 290 g – 4\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 4.99 | szt 1 | jedn 17.21/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:40c9e68d18c65034c1142d378bdcddc3ef8f9a71@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Mały kapuśniak z pieczarkami 40 g – 0\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 0.99 | szt 1 | jedn 24.75/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:28ddb953df47663e9c76721b9338ae21eb422c3e@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Minipizza z mozzarellą i sosem z suszonych pomidorów 160 g –
-  5\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 1 | jedn 37.44/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:b096e71a28e231301dea81add6ec5ef0bbe0d875@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pizzerka z szynką i papryką 165 g – 5\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 1 | jedn 36.30/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:5fba7a29b283bda2a685fce7d78f9f016dc278ba@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Polski świeży karp\, filet nacinany ze skórą 100 g – 6\,99
-  zł/100 g
-DESCRIPTION:od 2026-12-21 | cena 6.99 | szt 1 | jedn 69.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:9689d0e120c69bfa149b790c39899294c6b65bf5@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Świeży karp BIO\, płat ze skórą Gospodarstwo Rybackie Zawó
- lcze 100 g – 6\,99 zł/100 g
-DESCRIPTION:od 2026-12-21 | cena 6.99 | szt 1 | jedn 69.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a1d66ea3e6e9d6aa4a774b99ce5bb9c9a836ba17@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Dorsz pacyficzny\, filet bez skóry 100 g – 7\,49 zł/100 g
-DESCRIPTION:od 2026-12-21 | cena 7.49 | szt 1 | jedn 74.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:dcd63588a86f0c839a537be61ef449a238ed4401@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Łosoś atlantycki\, filet bez skóry Deluxe 100 g – 8\,99 zł
- /100 g
-DESCRIPTION:od 2026-12-21 | cena 8.99 | szt 1 | jedn 89.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:b7de276ea383f152011ebf279032482c96303b06@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Sandacz amerykański\, filet XXL 100 g – 6\,99 zł/100 g
-DESCRIPTION:od 2026-12-21 | cena 6.99 | szt 1 | jedn 69.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:71669889beca9b6ca17203e2085bbfa9cace5609@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Łosoś wędzony na gorąco z białym i czarnym sezamem 2 x 125 
- g – 26\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 26.99 | szt 1 | jedn 107.96/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:b13d8025d9d4b68745b64084699ad05e32e1dbdc@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Krewetki argentyńskie mrożone 450 g – 39\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 39.99 | szt 1 | jedn 88.87/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:c63d673ecdbbe18fe4d523bc707df24b9fb4a5a9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ser camembert do smarowania z truflami Milbona 150 g – 9\,99 z
- ł/szt.
-DESCRIPTION:od 2026-12-21 | cena 9.99 | szt 1 | jedn 66.60/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:cc45994d2b2bbd0e8db5458db40cd70c5ba4a44d@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ser pleśniowy orzechowy lub truflowy Milbona 180 g – 12\,99 z
- ł/szt.
-DESCRIPTION:od 2026-12-21 | cena 12.99 | szt 1 | jedn 72.17/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:88319c8d8ac5134484e4d53aa76becd091e28649@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ser pleśniowy orzechowy lub truflowy Milbona 195 g – 12\,99 z
- ł/szt.
-DESCRIPTION:od 2026-12-21 | cena 12.99 | szt 1 | jedn 66.62/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:b8615a6c699c6300c424f9d476cd841d269ab581@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ser camembert z mleka koziego Pilos 180 g – 11\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 11.99 | szt 1 | jedn 66.61/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:7fec6455fee9211e4416282fe643b26e3e5dfd75@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Salami spianata Dulano Selection 120 g\, klasyczne lub pikantne 
- – 13\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 13.99 | szt 1 | jedn 116.58/kg wędliny
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:281496830c0605e0c222a68b1cd14ec3023aea51@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Majonez dekoracyjny Winiary 700 ml – 11\,49 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 11.49 | szt 1 | jedn 16.41/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:5d1fabb948173cacdcd2d599b5482344f9b20f92@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Majonez Kielecki 700 ml – 11\,49 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 11.49 | szt 1 | jedn 16.41/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:297ebec50976e4dd150c199622a277dedb1c6c64@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ser pleśniowy fourme d'Ambert\, ser miękki Rougette lub ser mi
- molette Deluxe 100 g – 8\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 8.99 | szt 1 | jedn 89.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a18fd26526d09f356c8ecf928f34d9fb939fb7d3@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Salami z truflami lub z pistacjami Deluxe 80 g – 8\,99 zł/szt
- .
-DESCRIPTION:od 2026-12-21 | cena 8.99 | szt 1 | jedn 112.38/kg wędliny
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:f633c3300065b685b4d2d026a2c6c0a5209825c2@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Minisalami Deluxe 60 g\, serowe\, klasyczne lub chili – 5\,99 
- zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 1 | jedn 99.83/kg wędliny
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a45ab70f9fabcc2cd1624cbdbe0a006a929007f0@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pasztet z pomarańczą lub klasyczny Deluxe 110 g – 5\,99 zł/
- szt.
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 1 | jedn 54.45/kg wędliny
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:e0f1d3d72d99d621efb7963d79ff5c947664ebf3@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Schab pieczony faszerowany śliwkami Deluxe 100 g – 4\,99 zł/
- szt.
-DESCRIPTION:od 2026-12-21 | cena 4.99 | szt 1 | jedn 49.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:aa897b5f76cf9e51cf6d5be59fc6bd6ca712a9eb@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pasztet pieczony z gęsi Deluxe 230 g – 9\,49 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 9.49 | szt 1 | jedn 41.26/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:c794c76e514f3e2bb7cfd1407024e6f97a1a4ebd@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Szparagi białe Deluxe 212 ml (110 g po odsączeniu) – 7\,99 z
- ł/szt.
-DESCRIPTION:od 2026-12-21 | cena 7.99 | szt 1 | jedn 72.64/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a9bdac51ff0c61afd75f011166c25b3c63be047f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Oliwki bez pestek Deluxe 400 g\, z pesto lub z czosnkiem – 15\
- ,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 15.99 | szt 1 | jedn 39.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:ede8405f05659b080c2d06ecf56377cf1366359e@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Łosoś wędzony z pistacjami\, w plastrach Deluxe 100 g – 18\
- ,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 18.99 | szt 1 | jedn 189.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:140bd30f75291022346ff29a0c45217690a9e52a@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Praliny Ferrero Collection\, mix 24 pralin 269 g – 39\,99 zł/
- szt.
-DESCRIPTION:od 2026-12-21 | cena 39.99 | szt 1 | jedn 148.66/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:5cd99c9652b10ffc3daf215cddb3e13485b779f0@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Praliny Ferrero Rocher\, 8 pralin 100 g – 15\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 15.99 | szt 1 | jedn 159.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:40d51b16ddc4393216ec8ada036e2e7655b9d6f1@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Praliny Ferrero Rocher\, 24 praliny 300 g – 40\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 40.99 | szt 1 | jedn 136.63/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a8b6878abbe47a01625ed85a2d7a2ded23f061b4@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Praliny Raffaello XXL 230 g – 25\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 25.99 | szt 1 | jedn 113.00/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:4a1f23aa43bfabc96ff6389b1c9b7c291c3809bb@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Figurka Mikołaja\, mała KitKat 17 g – 2\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 2.99 | szt 1 | jedn 175.88/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:673c8564314fde3542282a138a2c2c29538031ec@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Figurki czekoladowe KitKat 65 g – 9\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 9.99 | szt 1 | jedn 153.69/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:90a4a93e8ffe38dc479ed89883a08e498446b875@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Święty Mikołaj czekoladowy Milka 45 g – 6\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 6.99 | szt 1 | jedn 155.33/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:f158f90bf5e70ca47a0116be1bb4626333f0917f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Święty Mikołaj czekoladowy Milka 90 g – 12\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 12.99 | szt 1 | jedn 144.33/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:813369a113f0f6de2e2efcb3b03cc0a673487435@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Serduszko z niespodzianką Kinder 53 g – 14\,69 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 14.69 | szt 1 | jedn 277.17/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:fe6cac2b1884dcf0b2f19e3f66d12521dd6b8b74@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Czekoladowa figurka Świętego Mikołaja\, mała Kinder 55 g –
-  7\,69 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 7.69 | szt 1 | jedn 139.82/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:3547bcc876ab7ffbc6fca1d051aac401e09a4da9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Czekoladowa figurka Świętego Mikołaja\, duża Kinder 110 g 
- – 12\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 12.99 | szt 1 | jedn 118.09/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:55af0489c9eccc64b3fa6e3d0f61852b882bb7ea@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Krówki mleczne z zestawem klocków Favorina 80 g\, różne rodz
- aje – 12\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 12.99 | szt 1 | jedn 162.38/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:732c8f8601de54c711b6145a1092b853e1c63994@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Maskotka z cukierkami Favorina 90 g\, różne rodzaje – 19\,99
-  zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 19.99 | szt 1 | jedn 222.11/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:6475b3edd5d682856873808ba0f1a23a67e37559@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Marcepan z nadzieniem Favorina 300 g\, śliwkowym\, wiśniowym l
- ub pomarańczowym – 22\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 22.99 | szt 1 | jedn 76.63/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a763a2cc0ca2906afb3ee138c451d84bbbfedbdb@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Babka panettone z kremem czekoladowym Favorina 800 g – 29\,99 
- zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 29.99 | szt 1 | jedn 37.49/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:13417fdf49a097361dac99e3a1525f9642bc41b8@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Strucla drożdżowa z nadzieniem marcepanowym Favorina 750 g –
-  17\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 17.99 | szt 1 | jedn 23.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:d621dfd298ea70a725e7f19fd42b5ac2894c2311@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Praliny Suprême Łuczniczka na wagę – 59\,90 zł/kg (5\,99 z
- ł/100 g)
-DESCRIPTION:od 2026-12-21 | cena 59.90 | szt 1 | jedn 59.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:ec19274574d037cc242c6cb1f1ba2ca40c56c86c@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Kule Zozole na wagę – 36\,90 zł/kg (3\,69 zł/100 g)
-DESCRIPTION:od 2026-12-21 | cena 36.90 | szt 1 | jedn 36.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:1e02e93306a92bab9f80b175495942540e34ffb0@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Śliwki w czekoladzie Mister Choc na wagę\, różne rodzaje –
-  39\,90 zł/kg (3\,99 zł/100 g)
-DESCRIPTION:od 2026-12-21 | cena 39.90 | szt 1 | jedn 39.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:c7b7d53848ed2309dd884128707ad77a9c241fef@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Praliny Amoretta o smaku pomarańczowym Mieszko na wagę – 34\
- ,90 zł/kg (3\,49 zł/100 g)
-DESCRIPTION:od 2026-12-21 | cena 34.90 | szt 1 | jedn 34.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:8ed0530b647a5e71e8ef294f51f3eef0fcb7662c@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Praliny Amoretta malinowa chmurka w białej polewie Mieszko na w
- agę – 34\,90 zł/kg (3\,49 zł/100 g)
-DESCRIPTION:od 2026-12-21 | cena 34.90 | szt 1 | jedn 34.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:b4aa5032e7b83f72284e487343fd6805a6cea76d@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Cukierki kokosowe Mister Choc na wagę – 28\,90 zł/kg (2\,89 
- zł/100 g)
-DESCRIPTION:od 2026-12-21 | cena 28.90 | szt 1 | jedn 28.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a5ce9b48397c7c51f0016534dd1d31d4b0c7e455@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Słomka z cynamonem Brześć 200 g – 6\,39 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 6.39 | szt 1 | jedn 31.95/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:6055739fd44e032630c5bc335dc4db50911ab3d1@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ciastka z kremem pistacjowym Mulino Bianco 240 g\, różne rodza
- je – 13\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 13.99 | szt 1 | jedn 58.29/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:08d3a0261fcadecc9e6084f544bd94b2edc24b4d@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Ciastka z kremem pistacjowym Mulino Bianco 260 g\, różne rodza
- je – 13\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 13.99 | szt 1 | jedn 53.81/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:0f0f87c92e434254979df6c4b615b2c49fefd386@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Batoniki Tronky Kinder 90 g – 11\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 11.99 | szt 1 | jedn 133.22/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:353422856ce4548d01d1cb897d67a96abd8a165d@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Przekąska owocowa XXL Bob Snail 100 g\, różne rodzaje – 10\
- ,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 10.99 | szt 1 | jedn 109.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:cdf589f3544ee86e3400a1d279ab4c2b65046c62@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Beziki Brześć 100 g – 5\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 1 | jedn 59.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:195dbf204e53f6be3d4403bcc30bac55dcf44600@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Kawa rozpuszczalna Classic Nescafé 300 g – 37\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 37.99 | szt 1 | jedn 126.63/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:bacd7af3fb4c16ce11a4db7cbd1b40d9077e6c55@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Kawa ziarnista Crema Mokate 1 kg – 57\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 57.99 | szt 1 | jedn 57.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:88f843168d258de62e596007751f2e4c679df816@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Napój Coca-Cola lub Coca-Cola Zero czterosztuk 4 x 2 l – 23\,
- 96 zł/opak. (5\,99 zł/butelka)\, + kaucja 2\,00 zł
-DESCRIPTION:od 2026-12-21 | cena 23.96 | szt 1 | jedn 3.00/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:d558b02cbc404995a9160f7cc0cf7c2cc8d1d38c@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Napój Coca-Cola czterosztuk 4 x 1 l – 19\,96 zł/opak. (4\,99
-  zł/butelka)\, + kaucja 2\,00 zł
-DESCRIPTION:od 2026-12-21 | cena 19.96 | szt 1 | jedn 4.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:e59079551f93bb99596086b9663796271c3bf6f2@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Napój Coca-Cola w szklanej butelce czterosztuk 4 x 330 ml – 1
- 5\,96 zł/opak. (3\,99 zł/butelka)\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 15.96 | szt 1 | jedn 12.09/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:cb99fc35028ba37a851b22ac83ddba300c7892b8@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Napój gazowany Kinley 1 l\, różne rodzaje – 4\,99 zł/szt.\
- , + kaucja 0\,50 zł
-DESCRIPTION:od 2026-12-21 | cena 4.99 | szt 1 | jedn 4.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a5716cb24e517918e89cf05e3d5c5454e88ac38d@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Napój musujący Sonic lub Shrek 750 ml – 9\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 9.99 | szt 1 | jedn 13.32/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:16215732d4b5f5f44111fde46865489c36b2c51e@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Napój musujący Piccolo 750 ml\, truskawkowy\, brzoskwiniowy\, 
- borówkowy\, arbuzowy lub wiśniowy – 8\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 8.99 | szt 1 | jedn 11.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:60dad81eac548e8a3e862c74adbb4cc76a3e03cc@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Oranżada Fantazja 330 ml\, czerwona\, biała lub kiwi – 3\,49
-  zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 3.49 | szt 1 | jedn 10.58/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:6207b2be05d2fb11ec9f1f000220dd33289a0c0e@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Zimolada o smaku śliwkowo-korzennym Bracia Sadownicy 275 ml –
-  3\,99 zł/szt.\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 3.99 | szt 1 | jedn 14.51/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:1aa02ccb4ad7d733af09bcbd64daabd770cc2d5d@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Napój Świąteczne Jabłko Bracia Sadownicy 750 ml – 5\,99 z
- ł/szt.\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 1 | jedn 7.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:ea02080bb45301f5296fa4afa6b65aa16d05ec33@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Kompot Po Prostu Tymbark 1\,25 l\, truskawka lub śliwka – 3\,
- 99 zł/szt.\, + kaucja 0\,50 zł
-DESCRIPTION:od 2026-12-21 | cena 3.99 | szt 1 | jedn 3.19/l
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -2571,308 +1625,6 @@ DESCRIPTION:od 2026-12-14 | cena 3.09 | szt 2 | jedn 1.55/l
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:5774bd71392828258b8f7c1e094426ae3227ae82@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Sok Dawtona 300 ml\, pomidorowy lub warzywny z dodatkami – 1\,
- 99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 1.99 | szt 1 | jedn 6.63/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:d758d6bacbb802694cd7a9775322086999e8c37a@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Sok 100% Hortex sześciosztuk 6 x 1 l\, pomarańcza lub jabłko 
- – 29\,94 zł/szt. (6 x 4\,99 zł za butelkę)\, + kaucja 3\,00 zł
-DESCRIPTION:od 2026-12-21 | cena 29.94 | szt 1 | jedn 4.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:5ef7c16cae12538a4a0b369a4c4a7a6ae5ca93b5@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Sok lub napój 100% tłoczony NFC Abjo 500 ml\, imbir-kurkuma-cz
- arny pieprz\, imbir-kurkuma-goździki-cynamon lub żurawina – 19\,99 
- zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 19.99 | szt 1 | jedn 39.98/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:01bf8254c1cd04035871c0da12c08a31ce52ed9f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Napój o smaku truskawkowym Kubuś Waterrr 1\,5 l – 3\,99 zł/
- szt.\, + kaucja 0\,50 zł
-DESCRIPTION:od 2026-12-21 | cena 3.99 | szt 1 | jedn 2.66/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:2ad8a1f09df82849b03061d08c8bf0f008414f0f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Woda źródlana niegazowana Żywiec Zdrój sześciosztuk 6 x 1\,
- 5 l – 10\,74 zł/szt. (6 x 1\,79 zł za butelkę)\, + kaucja 3\,00 z
- ł
-DESCRIPTION:od 2026-12-21 | cena 10.74 | szt 1 | jedn 1.19/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:24dffd646d245aa771f53e90c06b6375a10188b9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Daktyle Alesto XXL 500 g – 14\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 14.99 | szt 1 | jedn 29.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:0d0da1a1815cb811d2cc8aac4aced377674e0a98@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pistacje kalifornijskie prażone bez soli Alesto XXL 300 g – 1
- 7\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 17.99 | szt 1 | jedn 59.97/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:8b45508c4f910ba25d52f448890ff45db5673045@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Chipsy jabłkowe Alesto XXL 80 g – 6\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 6.99 | szt 1 | jedn 87.38/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:8221964af882058c9e526296460f5bb5feb7ea38@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Mieszanka orzechów Alesto XXL 500 g – 24\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 24.99 | szt 1 | jedn 49.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:ac71ceaa81b4c2c7a96fe04e7e954969ff860377@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Migdały łuskane Alesto 500 g – 29\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 29.99 | szt 1 | jedn 59.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:d880c8e209b2211cbbc925d94fd5be7ec7803dae@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Krakersy lub minipaluchy Dobry Chrup Lajkonik 100 g – 3\,99 z
- ł/szt.\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 3.99 | szt 1 | jedn 39.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a2e4845169afbc13e429c48fd81ab6e10d530a95@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Krakersy mini Lajkonik 100 g\, bruschetta lub bekon – 4\,99 z
- ł/szt.\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 4.99 | szt 1 | jedn 49.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:82d335d8f4aba6c4a95cd426e37af753696b0c98@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Przekąski Junior Lajkonik XXL 250 g\, Precelki\, W podróży\, 
- Samoloty lub Safari – 6\,79 zł/szt.\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 6.79 | szt 1 | jedn 27.16/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:b32bc1027923148ef20b5c87e9d8b767311fff61@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Chrupki Star Snack 125 g\, o smaku sera z ziemniakami\, pizzy lu
- b pomidora z serem – 5\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 1 | jedn 47.92/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:d2fe588c003fe92940669b2ec50a685812e23d01@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Chrupki Cheetos 130 g\, zielona cebulka lub papryka – 5\,99 z
- ł/szt.
-DESCRIPTION:od 2026-12-21 | cena 5.99 | szt 1 | jedn 46.08/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:232b57e1033c8ac384e1f39eedbc2a36d6cc8aba@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Krakersy Oven Baked Lay's 80 g\, o smaku pomidora z bazylią lub
-  czerwonej papryki w ziołach – 5\,19 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 5.19 | szt 1 | jedn 64.88/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:eb0ace411adf26633c9a81b538c2012b6c17d8cb@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Chrupki Bugles Lay's 75 g\, serowe lub paprykowe – 6\,99 zł/s
- zt.
-DESCRIPTION:od 2026-12-21 | cena 6.99 | szt 1 | jedn 93.20/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:bfadf1d1c6c4cd85cce6f9e4a3f41cfaa947b1cb@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Chipsy Lay's 250 g\, zielona cebulka lub fromage – 10\,49 zł/
- szt.
-DESCRIPTION:od 2026-12-21 | cena 10.49 | szt 1 | jedn 41.96/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:738e19fd0ee8dcf9a55cac91aa8246fa5f2f31e7@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pesto Mutti 180 g\, różne rodzaje – 12\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 12.99 | szt 1 | jedn 72.17/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:62f0a00273002fb0955189c4a5b53d510d6b422d@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Sos do makaronu Mutti 400 g\, różne rodzaje – 11\,99 zł/szt
- .
-DESCRIPTION:od 2026-12-21 | cena 11.99 | szt 1 | jedn 29.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:6a5f0aa6d0e3657983cc3c6690af82580bc5d6ed@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Passata rustica Mutti 690 g – 9\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 9.99 | szt 1 | jedn 14.48/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:a0d9c788efb287daf1cf87ed0491ccbb2aa6de30@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pomidory krojone Mutti 400 g\, z czosnkiem lub z bazylią – 6\
- ,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 6.99 | szt 1 | jedn 17.48/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:109497bbc03e6df916bc7d379f713a7712e6cad9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Bułki rustykalne do odpieku Dakri 300 g – 4\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 4.99 | szt 1 | jedn 16.63/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:ef1f1f670bc11680b1646e0b7efe9ba3fa59eef9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Makaron tłoczony przy użyciu matrycy z brązu Rummo 500 g\, r
- óżne rodzaje – 7\,49 zł/szt.\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 7.49 | szt 1 | jedn 14.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:7ef199f33c4591727d78d1d06e7709ad25b330de@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Frytki kręcone mrożone Harvest Basket XXL 1 kg – 12\,99 zł/
- szt.
-DESCRIPTION:od 2026-12-21 | cena 12.99 | szt 1 | jedn 12.99/kg mrożonej
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:677d4be9d1f5cb060f0b6dc1fe374be185529362@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Karma dla ptaków knedle Erdtmann's 350 g\, 4 knedle\, z owocami
- \, z orzechami\, z proteinami lub z ziołami – 6\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 6.99 | szt 1 | jedn 19.97/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:fe6ea4a9ab9cc6f54e07ca87b1143cfc52de48d8@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Karma dla ptaków knedle Erdtmann's 500 g\, 6 knedli – 7\,99 z
- ł/szt.
-DESCRIPTION:od 2026-12-21 | cena 7.99 | szt 1 | jedn 15.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:617424b713a9f4ba5dc0885bccc9201d62cd1a05@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Karma dla ptaków mieszanka Erdtmann's 1 kg – 11\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 11.99 | szt 1 | jedn 11.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:ae0d36ee5e89ebe5c8dc9d782733bde6f0672c21@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Karma dla sikorek Erdtmann's 1 kg – 13\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 13.99 | szt 1 | jedn 13.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:dad4048fdd208001a2191b23d50756cae77c2aa9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Karma dla ptaków łańcuch Erdtmann's 650 g – 11\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 11.99 | szt 1 | jedn 18.45/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:7550f6379c78d1d67c002196a47417acd71932db@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Karma dla ptaków knedle megapaka Erdtmann's 1\,6 kg\, 20 knedli
-  – 21\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 21.99 | szt 1 | jedn 13.74/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:948ab57fe09b759f42c1b39c6562d26fa3f56457@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261123
@@ -2880,96 +1632,6 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:Chusteczki nawilżane Lupilu 100% bawełny 64 szt.\, różne rod
  zaje – 5\,49 zł/szt. przy 3 (było 6\,99)
 DESCRIPTION:od 2026-11-23 | cena 5.49 | szt 3 | jedn 0.09/chusteczka
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:5aec32498cf474891ab006e9779b5f800d4d30a2@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Perełki zapachowe Lenor XL 495 g\, różne rodzaje – 34\,99 z
- ł/szt.\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 34.99 | szt 1 | jedn 70.69/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:3f911b7efed521672ae8f65cc747dce12737e71c@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Płyn do płukania Lenor XXL 1\,239 l\, różne rodzaje – 19\,
- 99 zł/szt.\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 19.99 | szt 1 | jedn 16.13/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:dbe21a04a0bbf02a9dd0ac3976dc6e1e65a4e200@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Kapsułki do prania kolorów Vizir 60 szt. – 49\,99 zł/szt.\,
-  tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 49.99 | szt 1 | jedn 0.83/szt.
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:3ea8f0ea9ec2ee6eda30edb5d51746d948ac44df@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Papier toaletowy 3-warstwowy Floralys Komfort XXL 16 rolek – 1
- 9\,49 zł/szt.\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-21 | cena 19.49 | szt 1 | jedn 1.22/rolka
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:af8b9ec517326a44c626387bf6ce343749faad40@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Szampon do włosów Elseve 1 l\, różne rodzaje – 36\,99 zł/
- szt.
-DESCRIPTION:od 2026-12-21 | cena 36.99 | szt 1 | jedn 36.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:6305893cd70c55fa8ade80106b1dfb360a1f3fd6@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Żel pod prysznic L'Oréal Men Expert Barber Club 1 l – 39\,99
-  zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 39.99 | szt 1 | jedn 39.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:0f4ef960ca2cd7d2f37a92709486d61d7924ae8f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Żel pod prysznic Herbapol XL 740 ml\, różne rodzaje – 14\,9
- 9 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 14.99 | szt 1 | jedn 20.26/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:3178fb7f879dce86a020c31ac0f396a3bf539607@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pasta do zębów Colgate Harry Potter lub Bluey 50 ml – 9\,99 
- zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 9.99 | szt 1 | jedn 199.80/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:2058fbe9483fd16adea036f36d2d733e452a0dc3@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:Szczoteczki do zębów Colgate Harry Potter lub Bluey 2 szt. –
-  9\,99 zł/szt.
-DESCRIPTION:od 2026-12-21 | cena 9.99 | szt 1 | jedn 5.00/szt.
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -3427,10 +2089,1314 @@ DESCRIPTION:od 2026-12-22 | cena 24.99 | szt 1 | jedn 21.54/l
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
+UID:bd88bf3a9c3b15724c34e57d81a7a02dc11b6d5d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ciastka Delicje Szampańskie o smaku pomarańczowym 147 g – 4\
+ ,99 zł/opak. (było 5\,99)
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 33.95/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:b5565348fdc307e855ea53c41052e64ae3c090dd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ciastka z czekoladą Pieguski Milka 135 g – 5\,99 zł/opak. (b
+ yło 6\,99)
+DESCRIPTION:od 2026-12-25 | cena 5.99 | szt 1 | jedn 44.37/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:cc6862c52b8fd5cea2a4bf2f93717632dd1c7330@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ciastka kruche Marmoladki z nadzieniem wiśniowym Sondey 300 g 
+ – 4\,69 zł/opak. (było 5\,19)
+DESCRIPTION:od 2026-12-25 | cena 4.69 | szt 1 | jedn 15.63/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:533bac9e8137bc4950c3d8011d2d6d6645945471@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ciastka kruche z kawałkami czekolady Sondey 225 g – 5\,79 zł
+ /opak. (było 6\,89)
+DESCRIPTION:od 2026-12-25 | cena 5.79 | szt 1 | jedn 25.73/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:ec0ccd1cc732534490e9e4e6fcd29d6e3856ae96@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Herbatniki Maltanki w polewie kakaowej Krakuski 80 g – 2\,79 z
+ ł/opak. (było 3\,29)
+DESCRIPTION:od 2026-12-25 | cena 2.79 | szt 1 | jedn 34.88/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:276807c532b2bc7a267d2043202e10180d4d5f54@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Markizy o smaku czekoladowym Hit 220 g – 4\,99 zł/opak. (był
+ o 5\,59)
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 22.68/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:217b83e3d55adcddb807179441eb200eca3d975d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Herbatniki z czekoladą mleczną Sondey 125 g – 5\,99 zł/opak
+ . (było 7\,95)
+DESCRIPTION:od 2026-12-25 | cena 5.99 | szt 1 | jedn 47.92/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:830dab73618365c1cc30104ee5c4c91fd3530952@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ser gouda w plastrach XXL Pilos 500 g – 11\,99 zł/opak. (był
+ o 13\,99)
+DESCRIPTION:od 2026-12-25 | cena 11.99 | szt 1 | jedn 23.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:1215c600ca1819791a48f38ed26a05b81cf38484@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ser Carski w plastrach w opakowaniu typu koperta Pilos 130 g –
+  3\,99 zł/opak. (było 4\,32)
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 30.69/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:239e6bf0c5cd036ff6f875bc132015da748935ae@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ser w plastrach edam lub gouda Pilos 150 g – 4\,49 zł/opak. (
+ było 4\,99)
+DESCRIPTION:od 2026-12-25 | cena 4.49 | szt 1 | jedn 29.93/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:151f7f4b02918150189206b80736cf5946014214@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ser gouda w plastrach Pilos 300 g – 8\,49 zł/opak. (było 9\,
+ 99)
+DESCRIPTION:od 2026-12-25 | cena 8.49 | szt 1 | jedn 28.30/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:f29c91c967e4dac258727b357bc7cebe8e8eb39b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ser Carski w plastrach Pilos 300 g – 8\,99 zł/opak. (było 10
+ \,79)
+DESCRIPTION:od 2026-12-25 | cena 8.99 | szt 1 | jedn 29.97/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:2df4430183a1523310744093643a58d1143e4fb3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ser salami w plastrach Pilos 300 g – 8\,99 zł/opak. (było 9\
+ ,99)
+DESCRIPTION:od 2026-12-25 | cena 8.99 | szt 1 | jedn 29.97/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:33d2c9f17e309d5e5372f3baa04035dbddb5a6d4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ser tylżycki w plastrach Pilos 300 g – 8\,99 zł/opak. (było
+  9\,97)
+DESCRIPTION:od 2026-12-25 | cena 8.99 | szt 1 | jedn 29.97/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:9fb9b391cb3d26ffc53efbb8eff12c1c0c02355c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ser Carski w plastrach XXL Pilos 500 g – 11\,99 zł/opak. (by
+ ło 13\,99)
+DESCRIPTION:od 2026-12-25 | cena 11.99 | szt 1 | jedn 23.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:4abc3869dcad82184d12f3047613b9d104059d7f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ser gouda w plastrach XXL Pilos 1 kg – 22\,99 zł/opak. (było
+  29\,89)
+DESCRIPTION:od 2026-12-25 | cena 22.99 | szt 1 | jedn 22.99/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:2c451a77e401b5c7ee89cfba41a3d79a4da0c3ce@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Napój wysokobiałkowy czekoladowy lub waniliowy Pilos 350 g/330
+  ml – 3\,99 zł/opak. (było 4\,99)\, tylko w wybranych sklepach
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 12.09/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:956cdf405daa26d13191c53511a0142ba87d47c6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Napój wysokobiałkowy czekoladowy PILOS 350 g/330 ml – 3\,99 
+ zł/opak. (było 4\,99)\, tylko w wybranych sklepach
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 12.09/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:b9f585945f84293a6ae8c35fc6ed3158ad6b0456@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Napój wysokobiałkowy PILOS 350 g/330 ml\, różne rodzaje – 
+ 4\,49 zł/opak. (było 4\,99)
+DESCRIPTION:od 2026-12-25 | cena 4.49 | szt 1 | jedn 13.61/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:c5ae0c1fe892b3ab91ac897d49b1ce9b513545d3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Pełnowartościowy posiłek w butelce Tasty 500 ml\, różne rod
+ zaje – 7\,99 zł/opak. (było 9\,99)
+DESCRIPTION:od 2026-12-25 | cena 7.99 | szt 1 | jedn 15.98/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:94fb895e136ee1cc6cfd1215580822166a8878e4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deser twarogowy wysokobiałkowy PILOS 125 g\, różne rodzaje 
+ – 3\,39 zł/opak. (było 3\,49)
+DESCRIPTION:od 2026-12-25 | cena 3.39 | szt 1 | jedn 27.12/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:80ec20c4b32b0006a7d1d9b75edfcdef9aedc784@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Jogurt owocowy wysokobiałkowy PILOS 200 g\, różne rodzaje –
+  2\,99 zł/opak. (było 3\,49)
+DESCRIPTION:od 2026-12-25 | cena 2.99 | szt 1 | jedn 14.95/kg pitnego
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:97e1cb51b36d976ba80e137637eb57361f659fce@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deser mleczno-ryżowy wysokobiałkowy PILOS 200 g\, różne rodz
+ aje – 3\,19 zł/opak. (było 3\,99)
+DESCRIPTION:od 2026-12-25 | cena 3.19 | szt 1 | jedn 15.95/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:845017afbd40f55e4f24222b90ce7b870a6ee0d9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kaszka wysokobiałkowa PILOS 200 g\, różne rodzaje – 3\,39 z
+ ł/opak. (było 3\,99)
+DESCRIPTION:od 2026-12-25 | cena 3.39 | szt 1 | jedn 16.95/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:f7c7b0eebadd16cc2ad5f1ab44951cce61911abf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Pudding wysokobiałkowy PILOS 200 g\, różne rodzaje – 3\,39 
+ zł/opak. (było 4\,35)
+DESCRIPTION:od 2026-12-25 | cena 3.39 | szt 1 | jedn 16.95/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:327c36d9a47d28a3cbc0bb7b32ceeebdfee7860b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:BIO Napój owsiany VEMONDO 1 l – 3\,99 zł/opak. (było 4\,49)
+ \, tylko w wybranych sklepach
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 3.99/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:02226695cb0271fe55a712881ea8c919b7ddddf0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:BIO Napój kokosowy bez dodatku cukrów VEMONDO 1 l – 4\,99 z
+ ł/opak. (było 6\,19)
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 4.99/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:79ce725e92b37e500cd24eb79f05057207536cc6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:BIO Napój migdałowy bez dodatku cukrów VEMONDO 1 l – 4\,99 
+ zł/opak. (było 6\,19)
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 4.99/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:1a0b743f4e4560cb3641ddf3c78b6992f90cbb67@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:BIO Napój sojowy bez dodatku cukrów VEMONDO 1 l – 3\,99 zł/
+ opak. (było 4\,99)
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 3.99/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:31315cf22eab49adf1015eac2e2699c96eedd2d4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:BIO Napój owsiany kakaowy VEMONDO 1 l – 4\,99 zł/opak. (był
+ o 6\,49)
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 4.99/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:b72a93cbf080fc9a6295d654f26c2d9d4cdd2fc6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Napój roślinny Barista ALPRO 750 ml\, kokos\, owies lub migda
+ ł – 7\,99 zł/opak. (było 9\,99)
+DESCRIPTION:od 2026-12-25 | cena 7.99 | szt 1 | jedn 10.65/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:7eb8e4b18c6d772f8b2edea89c3af92ca679eddd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mix tłuszczowy do smarowania klasyczny FINUU 200 g – 7\,29 z
+ ł/opak. (było 7\,49)
+DESCRIPTION:od 2026-12-25 | cena 7.29 | szt 1 | jedn 36.45/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:94661ce4d32086a9036c752070d98eaf71d6ab64@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Croissant maślany 60 g – 1\,59 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 1.59 | szt 1 | jedn 26.50/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:cca35e0ca986cdd2f067ed18103cfefbe84e0a9d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Croissant maślany 60 g – 1\,59 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 1.59 | szt 1 | jedn 26.50/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:e576f4a235f16344509ce3aa7e49449da7d7c8cf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ciastko z czekoladą Pain au chocolate 70 g – 2\,39 zł/szt.\,
+  cena regularna
+DESCRIPTION:od 2026-12-25 | cena 2.39 | szt 1 | jedn 34.14/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:a87b493724885b8340795862ee9d0359e823ce84@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Hot dog 100 g – 2\,79 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 2.79 | szt 1 | jedn 27.90/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:6bf73dedf0b3c1b310faaefedfefb3c6703e3ddc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Pizza z pieca kamiennego Chef Select 400 g\, 4 sery/capricciosa/
+ z kurczakiem – 9\,99 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 9.99 | szt 1 | jedn 24.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:cf3fc8ff6ef53ac4c1d5bc3b948cc5c73508d904@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Pierogi Chef Select 400 g\, ruskie/z serem/z mięsem/ze szpinaki
+ em i serem/z serem i jagodami – 5\,99 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 5.99 | szt 1 | jedn 14.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:fdab852e15fafc7936fbddf878d9bad755e3353b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Zapiekanka z mozzarellą i pieczarkami Chef Select 235 g – 4\,
+ 49 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 4.49 | szt 1 | jedn 19.11/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:dada80dc7a84eef3eb2d1f80c296d26e3db3699e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Lasagne po bolońsku Chef Select 1 kg – 14\,99 zł/szt.\, cena
+  regularna
+DESCRIPTION:od 2026-12-25 | cena 14.99 | szt 1 | jedn 14.99/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:269e083c902fe73c4d4b3074a729ff3627ba14b4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kotlet mielony z purée ziemniaczanym i buraczkami lub drobiowy 
+ z purée ziemniaczanym i marchewką z groszkiem Chef Select 400 g – 8
+ \,99 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 8.99 | szt 1 | jedn 22.48/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:1b62c37718c4930da0a5c104ae6088616d1dab2c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kotlet de volaille z purée ziemniaczanym i marchewką z groszki
+ em lub schabowy z purée ziemniaczanym i kapustą zasmażaną Chef Sele
+ ct 400 g – 9\,49 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 9.49 | szt 1 | jedn 23.73/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:9dedb7865b6df9f191121de29a22497741ad2d02@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sok 100% jabłko Solevita 1 l – 2\,49 zł/szt. + kaucja 0\,50 
+ zł\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 2.49 | szt 1 | jedn 2.49/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0b51cb29e11beaf716081b76698e15c4c1782e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sok 100% pomarańcza Solevita 1 l – 3\,99 zł/szt. + kaucja 0\
+ ,50 zł\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 3.99/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:95862b0585e6ccca56bb6a824e46c5a70030b466@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sok multiwitamina Solevita 1 l – 3\,79 zł/szt. + kaucja 0\,50
+  zł\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 3.79 | szt 1 | jedn 3.79/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:152561afce0307578d7d242ea6cc4e2fdc912849@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Nektar z czerwonych grejpfrutów Solevita 1 l – 3\,29 zł/szt.
+  + kaucja 0\,50 zł\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 3.29 | szt 1 | jedn 3.29/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:86df2d664a4a1deffb723f3c30d38693e0defa53@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Nektar owocowo-warzywny Solevita 1 l\, różne rodzaje – 2\,49
+  zł/szt. + kaucja 0\,50 zł\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 2.49 | szt 1 | jedn 2.49/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:1b5e2985d5799487e8ceef364005c899d7a5ab86@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Herbata mrożona Ice Tea Freeway 1\,5 l\, różne rodzaje – 2\
+ ,99 zł/szt. + kaucja 0\,50 zł\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 2.99 | szt 1 | jedn 1.99/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:c0d3a59b97c40de012898f40ed1bfb879eeb7b7f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Nektar jabłkowy Solevita 1\,5 l – 2\,49 zł/szt. + kaucja 0\,
+ 50 zł\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 2.49 | szt 1 | jedn 1.66/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:d92ad772873481ce1f068efd36e02cc95cb6fe0a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sok 100% tłoczony z jabłek Solevita 3 l – 9\,99 zł/szt.\, c
+ ena regularna
+DESCRIPTION:od 2026-12-25 | cena 9.99 | szt 1 | jedn 3.33/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:9874c84a277835607dd7824fea4e29743aaa9835@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Herbata mrożona Ice Tea Lipton 1\,5 l\, cytryna/brzoskwinia/zie
+ lona – 5\,49 zł/szt. + kaucja 0\,50 zł\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 5.49 | szt 1 | jedn 3.66/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:d904f170546cba7fde77f527ce7ff5444e0f5472@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Napój owocowy Tymbark 2 l\, różne rodzaje – 3\,49 zł/szt. 
+ + kaucja 0\,50 zł
+DESCRIPTION:od 2026-12-25 | cena 3.49 | szt 1 | jedn 1.75/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:5f54e7f103f886165f7faa8f490335bf838842ab@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ice Tea Lipton 1\,5 l\, różne rodzaje – 5\,49 zł/szt. + kau
+ cja 0\,50 zł
+DESCRIPTION:od 2026-12-25 | cena 5.49 | szt 1 | jedn 3.66/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:0f1637a472e353ef793c05de21409e50db29908f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Napój Dr Witt 1 l\, różne rodzaje – 4\,49 zł/szt. + kaucja
+  0\,50 zł
+DESCRIPTION:od 2026-12-25 | cena 4.49 | szt 1 | jedn 4.49/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:4e70b58c00c657c59b21260b0b4f3d4d70871734@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sok 100% jabłko Tymbark 1 l – 4\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 4.99/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:f9c9b48fda3c7bd7672a20dcce182b83afcb287e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sok 100% pomarańcza Tymbark 1 l – 7\,49 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 7.49 | szt 1 | jedn 7.49/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:9d678723a22ced989973c70cb2e4432707ddadd7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Napój Tropical Duo Hortex 1 l\, różne rodzaje – 2\,99 zł/s
+ zt.
+DESCRIPTION:od 2026-12-25 | cena 2.99 | szt 1 | jedn 2.99/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:8085278a37d578bbe73466bcee113e0c57c26206@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sok 100% Kubuś 300 ml\, różne rodzaje – 2\,49 zł/szt. + ka
+ ucja 0\,50 zł
+DESCRIPTION:od 2026-12-25 | cena 2.49 | szt 1 | jedn 8.30/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:9c6838d239667cf59003898f8166929116bfdca4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Napój owocowy Kubuś Play 400 ml – 2\,39 zł/szt. + kaucja 0\
+ ,50 zł
+DESCRIPTION:od 2026-12-25 | cena 2.39 | szt 1 | jedn 5.98/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:26f479fb4f63324607e7374fd9fffde5e97ab5c1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Woda witaminowa Oshee 555 ml\, różne rodzaje – 3\,79 zł/szt
+ . + kaucja 0\,50 zł
+DESCRIPTION:od 2026-12-25 | cena 3.79 | szt 1 | jedn 6.83/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:7c7d222f4ae3455248db99522c4f087f7f969520@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ketchup Pudliszki 480 g\, łagodny lub pikantny – 5\,99 zł/sz
+ t.
+DESCRIPTION:od 2026-12-25 | cena 5.99 | szt 1 | jedn 12.48/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:c2d7fb027addf0bb9fbfd855f04930c1b29fbf8e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ketchup XXL Pudliszki 990 g\, łagodny lub pikantny – 8\,99 z
+ ł/szt.
+DESCRIPTION:od 2026-12-25 | cena 8.99 | szt 1 | jedn 9.08/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:4f9aef699e6e41f41b9cf640984c5f1b472c86c4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ketchup Kotlin 450 g\, łagodny lub pikantny – 4\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 11.09/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:7d5700798c6164ee64d58a8c9b27b65512e195cc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ketchup bez dodatku cukru Kotlin 420 g\, łagodny lub pikantny 
+ – 4\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 11.88/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:a907fc8518d4b0b1649fc1671fe2f8d9c2aea5b6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ketchup Kania 560 g\, łagodny lub pikantny – 3\,49 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 3.49 | szt 1 | jedn 6.23/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:19bc341842e2f8c2baa497996c582bdac31984c7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Majonez dekoracyjny Winiary 400 ml – 7\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 7.99 | szt 1 | jedn 19.98/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:871853744b03ba4563e64f9462700de5fbfd4fd8@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Majonez klasyczny z żółtkami jaj od kur z wolnego wybiegu Kan
+ ia 400 ml – 4\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 12.48/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:2986adf9cee29eda3c370442afd851b864b697eb@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kapsułki do prania kolorowych tkanin XL Vizir 38 szt. – 39\,9
+ 9 zł/opak.
+DESCRIPTION:od 2026-12-25 | cena 39.99 | szt 1 | jedn 1.05/szt.
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:5e93cce85c58585819eb57b88df7bf508cff58b2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Płyn do płukania Lenor 987 ml\, różne rodzaje – 16\,49 zł
+ /szt.
+DESCRIPTION:od 2026-12-25 | cena 16.49 | szt 1 | jedn 16.71/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:9c0d93ca0d789ab834b7518210e56e7bb417a75c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Płyn do płukania Lenor 1\,239 l\, różne rodzaje – 16\,49 z
+ ł/szt.
+DESCRIPTION:od 2026-12-25 | cena 16.49 | szt 1 | jedn 13.31/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:c3f849f64f043590075d395d5a6dcb0cd9449ad2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Płyn do prania Perwoll 2 l\, różne rodzaje – 32\,99 zł/szt
+ .
+DESCRIPTION:od 2026-12-25 | cena 32.99 | szt 1 | jedn 16.50/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:2904e0428518ee105fab5287e09a8948ba2ae32b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kapsułki do prania XXL Mill 50 szt.\, różne rodzaje – 39\,9
+ 9 zł/opak.
+DESCRIPTION:od 2026-12-25 | cena 39.99 | szt 1 | jedn 0.80/szt.
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:e981d82270d2650fee37d419dff48f4abadbe2a7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kapsułki do prania kolorowych tkanin Ariel 38 szt. – 49\,99 z
+ ł/opak.
+DESCRIPTION:od 2026-12-25 | cena 49.99 | szt 1 | jedn 1.32/szt.
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:094fafd18d57e1c8e0e74df8ac3a40f93186a31d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Żel do prania XL Persil 2\,475 l\, różne rodzaje – 49\,99 z
+ ł/szt.
+DESCRIPTION:od 2026-12-25 | cena 49.99 | szt 1 | jedn 20.20/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:568b95e3ee54696cb9fa292d4c035588a58fac23@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Proszek do prania XL Persil 2\,475 kg\, różne rodzaje – 49\,
+ 99 zł/opak.
+DESCRIPTION:od 2026-12-25 | cena 49.99 | szt 1 | jedn 20.20/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:d7e605c57f8805a1d283a9aff83b413e44cc14df@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Proszek do prania XL Persil 2\,75 kg\, różne rodzaje – 49\,9
+ 9 zł/opak.
+DESCRIPTION:od 2026-12-25 | cena 49.99 | szt 1 | jedn 18.18/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:5fddc30b3c8410294f1ccc7a7a306c96e4b0f9ac@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Proszek do prania XL Vizir 2\,75 kg\, różne rodzaje – 42\,99
+  zł/opak.
+DESCRIPTION:od 2026-12-25 | cena 42.99 | szt 1 | jedn 15.63/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b3bd2a5fa5b789438c7b78846de55798ba9503@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Oliwa z oliwek Chania Kritis CHOG Deluxe 500 ml – 24\,99 zł/s
+ zt.
+DESCRIPTION:od 2026-12-25 | cena 24.99 | szt 1 | jedn 49.98/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:eaa2e8459d6d97a87e7ee97d565d2b14ad752cbf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Włoska oliwa z oliwek Deluxe 500 ml – 25\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 25.99 | szt 1 | jedn 51.98/l
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:63ea499e8dbd343046d59bebe2798b78f9863d11@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Margaryna Kasia 250 g – 3\,49 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 3.49 | szt 1 | jedn 13.96/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:1f8f05d3474ce0b1d9e5d37e6490af51aede7c8c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Margaryna Joasia Vita D'Or 250 g – 1\,99 zł/szt.\, cena regul
+ arna
+DESCRIPTION:od 2026-12-25 | cena 1.99 | szt 1 | jedn 7.96/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:6f2b832bfc0a13614cdb7a495d990e083382eab6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Margaryna Classic Rama 400 g – 7\,49 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 7.49 | szt 1 | jedn 18.73/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:fd0048e048a39e7d057b010794f845e744d6a293@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Margaryna Original Flora 400 g – 8\,49 zł/szt.\, cena regular
+ na
+DESCRIPTION:od 2026-12-25 | cena 8.49 | szt 1 | jedn 21.23/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:3813dd5708edc7e757c9e56d4f62f21b63f8691d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Margaryna de Luxe Smakowita 400 g – 5\,49 zł/szt.\, cena regu
+ larna
+DESCRIPTION:od 2026-12-25 | cena 5.49 | szt 1 | jedn 13.73/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:d21a3084a24d85144eef7b449d56f75aa4287044@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Margaryna Maślany Smak Smakowita 450 g – 4\,99 zł/szt.\, cen
+ a regularna
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 11.09/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:c43de0997a6d88b1a0d9cd68428084744a31d52f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Margaryna Wyśmienita Vita D'Or 500 g – 3\,49 zł/szt.\, cena 
+ regularna
+DESCRIPTION:od 2026-12-25 | cena 3.49 | szt 1 | jedn 6.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:9904e644fd76f9fc13ad2a43ecba372c61911d47@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Margaryna Delma 500 g – 4\,79 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 4.79 | szt 1 | jedn 9.58/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:bc44d8697b51ad533eb3adf723389911483ba82f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Margaryna Słynne MR 500 g – 5\,79 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 5.79 | szt 1 | jedn 11.58/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:bbb2094c8e373c529cd81dffca4ac39076587714@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mąka pszenna tortowa typ 450 Belbake 1 kg – 1\,69 zł/szt.\, 
+ cena regularna
+DESCRIPTION:od 2026-12-25 | cena 1.69 | szt 1 | jedn 1.69/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:4fd705aaf048576486b8b014038ba97767e12d65@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mąka orkiszowa typ 630 lub pełnoziarnista Belbake 1 kg – 4\,
+ 99 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 4.99/kg orkiszowej
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:273b3a50635566c392710601c2368a1c7e8286cd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mąka Szymanowska typ 480 Polskie Młyny 1\,2 kg – 3\,59 zł/s
+ zt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 3.59 | szt 1 | jedn 2.99/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:6edd429e83680bb6d2be15dc8d1538622b3ed65f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Skrobia ziemniaczana Belbake 1 kg – 5\,49 zł/szt.\, cena regu
+ larna
+DESCRIPTION:od 2026-12-25 | cena 5.49 | szt 1 | jedn 5.49/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:64d4481719198f20806b2fcbca7c0a2eecbb6277@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mąka pszenna luksusowa typ 550 Belbake 1 kg – 1\,79 zł/szt.\
+ , cena regularna
+DESCRIPTION:od 2026-12-25 | cena 1.79 | szt 1 | jedn 1.79/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:2dbe03cbbd872e8aba2db1ad51e616250e914ae6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron spaghetti z pszenicy durum Combino 500 g – 2\,49 zł/s
+ zt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 2.49 | szt 1 | jedn 4.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:5695145bf1328f13ac972bf775f99359c39dca80@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron orzo z pszenicy durum Combino 500 g – 3\,99 zł/szt.\,
+  cena regularna
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 7.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:0b972ea6e6fe4c6646f6a6e3b6347c5a016ac941@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron pipe rigate z pszenicy durum Combino 500 g – 3\,49 zł
+ /szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 3.49 | szt 1 | jedn 6.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:cc7c635c850d9b91acb24e3ac8f4e5f020d9352a@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron mini fusilli express z pszenicy durum Combino 500 g – 
+ 3\,49 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 3.49 | szt 1 | jedn 6.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:844e2186690ec116ae28fbcde258b7e5fd319d5d@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron lasagne z pszenicy durum Combino 500 g – 4\,99 zł/szt
+ .\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 9.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:9aabd3c1f83395f4a04b7eaeae74955ce563450b@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron bez glutenu fusilli\, penne lub spaghetti Combino 500 g 
+ – 3\,99 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 7.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:2c24901ffb758cf61a596b985e31ea9b7232b193@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron fusilli z pszenicy durum Combino 500 g – 2\,99 zł/szt
+ .\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 2.99 | szt 1 | jedn 5.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:faefb7c72fb74c512793163a535a1156d47859bc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron penne rigate z pszenicy durum Combino 500 g – 2\,99 z
+ ł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 2.99 | szt 1 | jedn 5.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:f08cba6ab8e55c3300959efa8044c72d565e6785@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron gniazdka anielski włos z pszenicy durum Combino 250 g 
+ – 2\,99 zł/szt.\, cena regularna
+DESCRIPTION:od 2026-12-25 | cena 2.99 | szt 1 | jedn 11.96/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:90a9c10a33a3419252ac2e424d868f2f38191155@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ryż biały długoziarnisty Kuchnia Lidla 4 x 150 g – 2\,99 z
+ ł/szt.
+DESCRIPTION:od 2026-12-25 | cena 2.99 | szt 1 | jedn 4.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:61030aeb5b3723a9a24f52af963b4fb3a01ed45e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron bez glutenu Combino 500 g\, spaghetti\, fusilli lub penn
+ e – 3\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 7.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:ffa1181764b21c97fae01ae7c46848a016554f09@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron spaghetti Barilla 1 kg – 9\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 9.99 | szt 1 | jedn 9.99/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:a7262d867f4acda3cd8c3639850c69ae8a8ee193@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron świderki Combino 1 kg – 3\,79 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 3.79 | szt 1 | jedn 3.79/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:8923f627bc0fb0276cab7a403e02425601566e76@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron tradycyjny z Ludwina 4-jajeczny Polmak 250 g – 3\,99 z
+ ł/szt.
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 15.96/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:5691dacf27b92bc97a5603aed73250582bea9471@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron 100% warzywny Combino 250 g\, fusilli lub penne – 4\,9
+ 9 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 19.96/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:6277dd13e6b7f9436e546b7677090b78a8f5bab6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron pióra Lubella 400 g – 4\,49 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.49 | szt 1 | jedn 11.23/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:dfa085fa2b388c40641c3b06daa8ba35e870a115@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron spaghetti Lubella 400 g – 4\,49 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.49 | szt 1 | jedn 11.23/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:77f5690fcf0b515b16cf90c0016a41054cd2cf25@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Makaron krajanka 5-jajeczna Lubella 400 g – 4\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.99 | szt 1 | jedn 12.48/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:9eda673598801c6e65670f60af4944cff0b871d4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ręcznik papierowy 2-warstwowy big size Floralys 1 rolka\, 500 l
+ istków – 9\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 9.99 | szt 1 | jedn 9.99/rolka
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:2c34020860a9012d7fae18aa7007bbcb6a0abdc0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Papier toaletowy rumiankowy 3-warstwowy Floralys 8 rolek\, 150 l
+ istków – 7\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 7.99 | szt 1 | jedn 1.00/rolka
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:d155b640c97d5f7f5cfebacb571ff8a24bdf02ae@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Papier toaletowy nawilżany dla dzieci Floralys 60 szt. – 3\,9
+ 9 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 3.99 | szt 1 | jedn 0.07/chusteczka
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:847069bf3ae03c9d9013844f5bdd121c93994002@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ręcznik papierowy 3-warstwowy Big & Strong Floralys 1 rolka\, 3
+ 50 listków – 9\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 9.99 | szt 1 | jedn 9.99/rolka
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:de996969358ec4dc5cde05e174e859a5dbb4d8ff@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ręcznik papierowy 3-warstwowy Turbo Velvet 1 rolka\, 340 listk
+ ów – 12\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 12.99 | szt 1 | jedn 12.99/rolka
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:33dea6af4641ca2881330238a2b0a28b62fb181c@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mleko następne Bebilon Advance 2\, 3\, 4 lub 5 Nutricia po 6. m
+ iesiącu 1000 g – 67\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 67.99 | szt 1 | jedn 67.99/kg modyfikow
+ anego
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:2bfa3b8f6f634d85fb900f5e81e0900fbe018aad@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mleko Bebiko 2\, 2R\, 3\, 3R\, 4 lub 5 Nutricia 550 g – 32\,99
+  zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 32.99 | szt 1 | jedn 59.98/kg modyfikow
+ anego
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:15e5d67ea083e2b9c57a4fc1f96913c7eb39d117@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mleko następne Bio Combiotik 2 Hipp po 6. miesiącu 550 g – 3
+ 8\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 38.99 | szt 1 | jedn 70.89/kg modyfikow
+ anego
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:c507be44cb20bf6691057ea5c394266b2a0be7e3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mus owocowy Bobovita 100 g\, różne rodzaje – 4\,89 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.89 | szt 1 | jedn 48.90/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:e42defaea97855c2eefba219e88adac37f598155@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kaszka mleczno-ryżowa Nestlé 230 g\, różne rodzaje – 8\,69
+  zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 8.69 | szt 1 | jedn 37.78/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:280214cfd95ca7e0a086e6337053fa94431b0cfd@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Danie lub zupka dla niemowląt Bobovita 200 g\, różne rodzaje 
+ – 4\,79 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.79 | szt 1 | jedn 23.95/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:60889c9402973feb3fc1c539e859ee494a86e84e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Danie lub zupka dla juniora Gerber 250 g\, różne rodzaje – 6
+ \,49 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 6.49 | szt 1 | jedn 25.96/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:923ebb577873e27b4cca18a2710323efb1b23538@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Zupka BIO dla juniora Hipp 250 g\, różne rodzaje – 6\,99 zł
+ /szt.
+DESCRIPTION:od 2026-12-25 | cena 6.99 | szt 1 | jedn 27.96/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:e0d345d30fb0cfd12686233c9b9a1a8003fc4d81@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Batonik owocowy BIO Lupilu 25 g\, banan-jabłko-aronia – 2\,29
+  zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 2.29 | szt 1 | jedn 91.60/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:5b2b85a99b2dd10380680a38554e4cc4fe210023@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Pieluszki 1 Premium Lupilu 2–5 kg\, 26 szt. – 9\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 9.99 | szt 1 | jedn 0.38/pielucha
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:127a538391ede3d3281dfb3bce1eeda5281efbb2@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Płatki czekoladowe Psi Patrol w kształcie kostek i piesków Cr
+ ownfield 750 g – 9\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 9.99 | szt 1 | jedn 13.32/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:937ae2a21d80f7d4e737d6a6939e46efeabbb326@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Płatki kukurydziane Crownfield 500 g – 4\,49 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 4.49 | szt 1 | jedn 8.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:458b22c0279a6bc7c930ef73d0e344b5c398a7a1@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Płatki śniadaniowe Nestlé 350 g\, KitKat lub Lion Triple Crun
+ chy – 12\,49 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 12.49 | szt 1 | jedn 35.69/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:186f97e516420dcf4aafdac408431b53ef5db541@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Płatki kukurydziane XXL Nestlé 800 g – 15\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 15.99 | szt 1 | jedn 19.99/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:05d13e2fe9b2d6a180bd88de8bdf9d05d67f3938@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Płatki śniadaniowe XXL Crownfield 500 g\, Choco Kulki\, Choco 
+ Muszelki\, Choco Cookies\, Cinni Bits\, Duo Kulki\, Miodowe Ringos lub 
+ Goldini – 6\,49 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 6.49 | szt 1 | jedn 12.98/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
+UID:337602f05db220e0971a8ea07c9ce0773b90a6cf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Płatki śniadaniowe XXL Nestlé 600 g\, Nesquik\, Chocapic\, Ch
+ eerios\, Cookie Crisp\, Lion lub Cini Minis – 15\,99 zł/szt.
+DESCRIPTION:od 2026-12-25 | cena 15.99 | szt 1 | jedn 26.65/kg
+LOCATION:todo.gazetka_lidla
+END:VEVENT
+BEGIN:VEVENT
 UID:sprawdzono@gazetki
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
 SUMMARY:Sprawdzono gazetki
 LOCATION:sprawdzono
 END:VEVENT
