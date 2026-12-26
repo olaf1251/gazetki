@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-25",
+ "sprawdzono": "2026-12-26",
  "oferty": [
   {
    "sklep": "B",
@@ -2597,6 +2597,55 @@
    "od": "2026-12-25",
    "do": "2027-02-28",
    "opis": "od 2026-12-25 | cena 15.99 | szt 1 | jedn 26.65/kg"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Pełnowartościowy posiłek w butelce Tasty 500 ml – 7,99 zł/opak.",
+   "od": "2026-12-24",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-24 | cena 7.99 | szt 1 | jedn 15.98/l"
+  },
+  {
+   "sklep": "L",
+   "nazwa": "Deser kaszka wysokobiałkowa Pilos 200 g – 3,39 zł/opak.",
+   "od": "2026-12-24",
+   "do": "2027-01-31",
+   "opis": "od 2026-12-24 | cena 3.39 | szt 1 | jedn 16.95/kg"
+  },
+  {
+   "do": "2027-01-31",
+   "nazwa": "Pizza Capricciosa Chef Select 400 g – 9,99 zł/opak.",
+   "od": "2026-12-24",
+   "opis": "od 2026-12-24 | cena 9.99 | szt 1 | jedn 24.98/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2027-01-31",
+   "nazwa": "Ketchup łagodny Kotlin 450 g – 4,99 zł/opak.",
+   "od": "2026-12-24",
+   "opis": "od 2026-12-24 | cena 4.99 | szt 1 | jedn 11.09/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2027-01-31",
+   "nazwa": "Makaron spaghetti Lubella 400 g – 4,49 zł/opak.",
+   "od": "2026-12-24",
+   "opis": "od 2026-12-24 | cena 4.49 | szt 1 | jedn 11.23/kg",
+   "sklep": "L"
+  },
+  {
+   "do": "2027-01-31",
+   "nazwa": "Sok jabłkowy 100% Solevita 1 l – 2,49 zł/opak. + kaucja 0,50 zł",
+   "od": "2026-12-24",
+   "opis": "od 2026-12-24 | cena 2.49 | szt 1 | jedn 2.49/l",
+   "sklep": "L"
+  },
+  {
+   "do": "2027-01-31",
+   "nazwa": "Pieguski z czekoladą Milka 135 g – 5,99 zł/opak.",
+   "od": "2026-12-24",
+   "opis": "od 2026-12-24 | cena 5.99 | szt 1 | jedn 44.37/kg",
+   "sklep": "L"
   }
  ]
 }

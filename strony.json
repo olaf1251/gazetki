@@ -6039,5 +6039,110 @@
   "ofert_widocznych": 6,
   "ofert_zapisanych": 6,
   "uwagi": "Ceny regularne, bez uwag."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "strona": 1,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Okładka, brak ofert."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "strona": 2,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 1,
+  "uwagi": "Drugi blok cenowy to cena porównawcza Biedronki (Aktiplus 9,99 zł), nie oferta Lidla; zapisano tylko Tasty 7,99 zł. Brak wydrukowanej ceny jednostkowej."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "strona": 3,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 0,
+  "uwagi": "Tabela porównawcza 10 miast dla tego samego posiłku w butelce 500 ml co na str. 2 (Lidl 7,99 zł / Biedronka 9,99 zł we wszystkich); brak nowej oferty, duplikat niezapisany ponownie."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "strona": 4,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 1,
+  "uwagi": "Drugi blok cenowy to cena porównawcza Biedronki (Go Active 3,99 zł), nie oferta Lidla; zapisano tylko Pilos 3,39 zł. Brak wydrukowanej ceny jednostkowej."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "strona": 5,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 0,
+  "uwagi": "Tabela porównawcza 10 miast dla tego samego deseru kaszki 200 g co na str. 4 (Lidl 3,39 zł / Biedronka 3,99 zł we wszystkich); brak nowej oferty, duplikat niezapisany ponownie."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "strona": 6,
+  "uwagi": "Cena 12,79 zł to porównawcza cena Biedronki (Donatello), nie oferta Lidla — niezapisana. Brak wydrukowanej ceny jednostkowej."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "strona": 7,
+  "uwagi": "Tabela porównawcza tej samej pizzy Capricciosa 400 g co na str. 6: Lidl 9,99 zł w 10 miastach, Biedronka 12,79 zł; duplikatu nie zapisano."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "strona": 8,
+  "uwagi": "Cena 6,45 zł to porównawcza cena Biedronki, nie oferta Lidla — niezapisana. Brak wydrukowanej ceny jednostkowej."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "strona": 9,
+  "uwagi": "Tabela porównawcza tego samego ketchupu Kotlin 450 g co na str. 8: Lidl 4,99 zł w 10 miastach, Biedronka 6,45 zł; duplikatu nie zapisano."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "strona": 10,
+  "uwagi": "Cena 5,19 zł to porównawcza cena Biedronki, nie oferta Lidla — niezapisana. Brak wydrukowanej ceny jednostkowej."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 0,
+  "strona": 11,
+  "uwagi": "Tabela porównawcza cen w 10 miastach dla jednego produktu: makaron spaghetti 400 g, Lidl 4,49 zł (Biedronka 5,19 zł) we wszystkich miastach. To strona tabelaryczna do produktu ze strony poprzedzającej (poza zakresem 11-15), nie dublowano oferty."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "strona": 12,
+  "uwagi": "Porównanie: sok jabłkowy Solevita 1 l w Lidlu 2,49 zł + kaucja 0,50 zł, w Biedronce (Riviva) 2,99 zł + kaucja; zapisano tylko ofertę Lidla."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 0,
+  "strona": 13,
+  "uwagi": "Tabela porównawcza cen w 10 miastach dla soku jabłkowego 1 l ze str. 12 (Lidl 2,49 zł, Biedronka 2,99 zł we wszystkich miastach); nie dublowano oferty."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "strona": 14,
+  "uwagi": "Porównanie: Pieguski z czekoladą Milka 135 g w Lidlu 5,99 zł, w Biedronce 6,99 zł; zapisano tylko ofertę Lidla."
+ },
+ {
+  "gazetka": "taniej-dzieki-nizszym-cenom-regularnym2412",
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 0,
+  "strona": 15,
+  "uwagi": "Tabela porównawcza cen w 10 miastach dla Piegusków Milka 135 g ze str. 14 (Lidl 5,99 zł, Biedronka 6,99 zł we wszystkich miastach); nie dublowano oferty."
  }
 ]
