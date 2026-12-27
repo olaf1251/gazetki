@@ -162,5 +162,14 @@
   "do": "2027-01-31",
   "stron": 15,
   "ofert": 7
+ },
+ {
+  "sklep": "L",
+  "id": "gazetka-28-12-pon-kw53",
+  "nazwa": "Gazetka 28.12",
+  "od": "2026-12-28",
+  "do": "2026-12-28",
+  "stron": 78,
+  "ofert": 236
  }
 ]

@@ -6144,5 +6144,551 @@
   "ofert_zapisanych": 0,
   "strona": 15,
   "uwagi": "Tabela porównawcza cen w 10 miastach dla Piegusków Milka 135 g ze str. 14 (Lidl 5,99 zł, Biedronka 6,99 zł we wszystkich miastach); nie dublowano oferty."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 1,
+  "ofert_widocznych": 8,
+  "ofert_zapisanych": 8,
+  "uwagi": "Okładka; daty przy ofertach: awokado i kurczak i wędliny 28-29.12, papryka i mleko 28.12-2.01, chipsy 28-31.12, jaja i Coca-Cola tylko od 28.12 (do domyślnie 28.12). Awokado, chipsy i wędliny bez ceny bazowej na tej stronie, opis tylko z datą."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 2,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "28.12-29.12, obie z kuponem, limit 3 kg na kupon."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 3,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Łosoś 28.12-2.01 limit 3 kg; mięso mielone 28-29.12 limit 4 opak."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 4,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "28-29.12; wędliny bez ceny bazowej, opis tylko z datą, limit 2 opak. za grosz."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 5,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Jaja tylko od 28.12 (do domyślnie 28.12); mleko 28.12-2.01 z kuponem przy 6, limit 12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 6,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "28-31.12; bez cen bazowych i wag, opis tylko z datą, limit 3 opak. za grosz."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 7,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Tylko od 28.12 bez daty końcowej (do domyślnie 28.12); kaucje w nazwach."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 8,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "28.12-2.01."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 9,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "28-29.12, obie 1+1 gratis z kuponem; limity gratis na kupon w nazwach."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 10,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Ser Carski 28-29.12 przy 2 limit 4; Camembert 28-31.12 przy 2 z aplikacją limit 6, dostępność wariantów może się różnić w sklepach."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 11,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Saguaro 28-29.12 -25% przy 12 z aplikacją limit 24, bez ceny bazowej, opis tylko z datą; Muszynianka tylko od 28.12 (do domyślnie 28.12)."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 12,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "28-29.12, obie z aplikacją i bez cen bazowych, opis tylko z datą; napoje Freeway limit 12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 13,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Tylko od 28.12 bez daty końcowej (do domyślnie 28.12); kaucje w nazwach."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 14,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 1,
+  "uwagi": "Schweppes od 28.12 (brak daty końcowej, przyjęto do 2026-12-28). Pominięto alkohol: piwo Heineken 6x500 ml, 21.12-2.01."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 15,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 0,
+  "uwagi": "Pominięto alkohol: piwo Tyskie Gronie 12x500 ml 28.12-5.01 oraz piwo Argus Strong 500 ml 9+9 gratis 28.12-2.01."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 16,
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 2,
+  "uwagi": "Pominięto alkohol: piwo Żubr 500 ml 8+8 gratis 28.12-2.01. Somat 28.12-29.12 zapisano osobno dla wariantów 36 szt. (4 w 1) i 44 szt. (3 w 1), stąd 2 zapisane oferty z jednej grafiki 1+1 gratis; średnia cena 47,99/2=24,00 zł po zaokrągleniu."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 17,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "28.12-2.01; wszystkie karmy mokre Max & Mila's World, drugi tańszy -50% z kuponem Lidl Plus, limit 6 opak. na kupon; brak cen bazowych, więc opis tylko z datą."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 18,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Strona cen regularnych bez dat; przyjęto domyślnie 2026-12-28 do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 19,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Strona cen regularnych bez dat; przyjęto domyślnie 2026-12-28 do 2026-12-28. Tylko Delicje mają cenę; pozostałe produkty na zdjęciu (Sondey, Milka) bez cen na tej stronie, wycenione na str. 20."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 20,
+  "ofert_widocznych": 7,
+  "ofert_zapisanych": 7,
+  "uwagi": "Strona cen regularnych bez dat; przyjęto domyślnie 2026-12-28 do 2026-12-28. Delicje powtórzone ze str. 19."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 21,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie cen regularnych bez dat; zapisano tylko ofertę Lidla (Tasty 7,99 zł), cena Biedronki 9,99 zł nie jest ofertą Lidla; przyjęto domyślnie 2026-12-28 do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 22,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie cen regularnych bez dat; zapisano tylko ofertę Lidla (Pilos 3,39 zł), cena Biedronki 3,99 zł nie jest ofertą Lidla; przyjęto domyślnie 2026-12-28 do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 23,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie cen regularnych bez dat; zapisano tylko ofertę Lidla (Chef Select 9,99 zł), cena Biedronki 12,79 zł nie jest ofertą Lidla; przyjęto domyślnie 2026-12-28 do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 24,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie cen regularnych bez dat; zapisano tylko ofertę Lidla (Kotlin 4,99 zł), cena Biedronki 6,45 zł nie jest ofertą Lidla; przyjęto domyślnie 2026-12-28 do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 25,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie cen regularnych bez dat; zapisano tylko ofertę Lidla (Lubella 4,49 zł), cena Biedronki 5,19 zł nie jest ofertą Lidla; przyjęto domyślnie 2026-12-28 do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 26,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie cen regularnych bez dat; zapisano tylko ofertę Lidla (Solevita 2,49 zł), cena Biedronki 2,99 zł nie jest ofertą Lidla; przyjęto domyślnie 2026-12-28 do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 27,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Porównanie ceny regularnej z Biedronką, brak dat na stronie, przyjęto domyślnie 2026-12-28 do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 28,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Strona wizerunkowa o nagrodzie Blix Awards, brak ofert produktowych."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 29,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Od poniedziałku 28.12, brak daty końcowej na stronie, przyjęto do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 30,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Od poniedziałku 28.12, brak daty końcowej na stronie, przyjęto do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 31,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Od poniedziałku 28.12, brak daty końcowej na stronie, przyjęto do 2026-12-28."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 32,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Od wtorku 29.12, brak daty końcowej, przyjęto do 2026-12-29; zapisano ofertę zbiorczą wybranych frytkownic -20% oraz konkretny model NINJA; miniaturka katalogu na dole nie jest osobną ofertą."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 33,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Strona wizerunkowa sponsora reprezentacji Polski, brak ofert produktowych."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 34,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Od poniedziałku 28.12 do 29.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 35,
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 3,
+  "uwagi": "Od poniedziałku 28.12 do 29.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 36,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Od poniedziałku 28.12 do 29.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 37,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Daty przy ofertach: szalotka, papryczki i kolendra 28.12-2.01, limetki 28.12-29.12; 2.01 przyjęto jako 2027-01-02."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 38,
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 3,
+  "uwagi": "Od poniedziałku 28.12 do 2.01, przyjęto do 2027-01-02."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 39,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Daty przy ofertach: pomelo i kumkwat 28.12-29.12, pozostałe 28.12-2.01; 2.01 przyjęto jako 2027-01-02."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 40,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Daty strony: od poniedziałku 28.12 do 2.01 (2027). Brak alkoholu."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 41,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Daty przy ofertach: 28.12-2.01, bułka typu górskiego 28.12-29.12, twist tylko od 28.12 (do=28.12). Bagietka czosnkowa ma dwie wagi 165/175 g, jedn. za szt."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 42,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Daty: pasztecik i minicalzone 28.12-2.01, pozostałe tylko od 28.12 (do=28.12)."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 43,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Daty: 28.12-31.12, golonka wieprzowa 28.12-29.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 44,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Daty: mielone z łopatki 28.12-29.12, pozostałe 28.12-31.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 45,
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 3,
+  "uwagi": "Daty: cheddar i Carski 28.12-29.12, camembert 28.12-31.12 z aplikacją; przypis o różnej dostępności pary camembertów."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 46,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Daty: 28.12-29.12, kabanosy tylko od 28.12 (do=28.12)."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 47,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Wszystkie tylko od 28.12 (do=28.12). Carpaccio z ośmiornicy: cena jedn. wg masy po odsączeniu 80 g, jak wydrukowano."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 48,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Trzy oferty od 28.12 (do=28.12), selekcja serów od wt. 29.12 (do=29.12, brak daty końca)."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 49,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Wszystkie tylko od 28.12 (do=28.12)."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 50,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Łosoś i krewetki 28.12-2.01, pozostałe tylko od 28.12 (do=28.12)."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 51,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Trzy oferty 28.12-2.01, zestaw Mowi od wt. 29.12 (do=29.12). Zestaw Sushi Tokyo ma dwie wagi 325/340 g, jedn. za opak."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 52,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Napoje bezalkoholowe. Coca-Cola/Fanta/Sprite/Pepsi/Schweppes 1,7 l od 28.12 (do=28.12), Double Dutch i Schweppes 450 ml od wt. 29.12 (do=29.12). Przypis: produkt oznaczony gwiazdką tylko w niektórych sklepach."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 53,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Od poniedziałku 28.12; konkurs Pepsi/Lay's bez osobnej oferty cenowej poza 2 produktami."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 54,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "28.12-29.12; wszystkie napoje Freeway, drugi -50% bez ceny bazowej."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 55,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Dzik 28.12-29.12; Lipton od wt. 29.12; pozostałe od 28.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 56,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Od poniedziałku 28.12; Fantazja tylko w niektórych sklepach."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 57,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Oshee izotoniczny od wt. 29.12; koncentraty i wody Saguaro 28.12-29.12 bez cen bazowych; pozostałe od 28.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 58,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Od poniedziałku 28.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 59,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Mieszanka, nerkowce, chlebek i daktyle 28.12-2.01; orzeszki ziemne i chipsy jabłkowe od 28.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 60,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 0,
+  "uwagi": "Wszystkie 5 ofert to piwo alkoholowe, pominięte."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 61,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 1,
+  "uwagi": "5 ofert piwa alkoholowego pominiętych; zapisano Bavaria Fruity Rose 0,0% od wt. 29.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 62,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Od poniedziałku 28.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 63,
+  "ofert_widocznych": 7,
+  "ofert_zapisanych": 7,
+  "uwagi": "Od poniedziałku 28.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 64,
+  "ofert_widocznych": 7,
+  "ofert_zapisanych": 7,
+  "uwagi": "Sonko od wt. 29.12; pozostałe od pon. 28.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 65,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Minipinsa i bułki Dakri od wt. 29.12; pizza Papa Toni's 28.12-29.12 przy 2; pozostałe od 28.12."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 66,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Daty: krążki cebulowe 28.12.2026-2.01.2027 wg oferty; pozostałe tylko od 28.12, zapisane 28.12-28.12. Wszystkie produkty mrożone."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 67,
+  "ofert_widocznych": 5,
+  "ofert_zapisanych": 5,
+  "uwagi": "Daty: Winiary 28.12-31.12.2026; Urbanek i Pudliszki tylko od 29.12, zapisane 29.12-29.12; Go Asia i Dan Cake tylko od 28.12, zapisane 28.12-28.12. Go Asia oznaczona gwiazdką: tylko w niektórych sklepach. Cena jednostkowa pomidorów wg masy po odsączeniu 320 g, jak w gazetce; Winiary zakres wag 25-70 g, cena jednostkowa jako zakres."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 68,
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 3,
+  "uwagi": "Daty: antipasti tylko od 28.12, zapisane 28.12-28.12; sos i dip Roleski tylko od 29.12, zapisane 29.12-29.12. Zakresy wag, ceny jednostkowe jako zakresy."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 69,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Nagłówek strony: od poniedziałku 28.12.2026 do 2.01.2027 dla wszystkich 4 ofert. Panierowany filet oznaczony gwiazdką: tylko w niektórych sklepach."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 70,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Nagłówek strony: od poniedziałku 28.12 do 30.12.2026 dla obu ofert. Ostra zupa oznaczona gwiazdką: tylko w niektórych sklepach; zakres wag 130-140 g, cena jednostkowa jako zakres."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 71,
+  "ofert_widocznych": 7,
+  "ofert_zapisanych": 7,
+  "uwagi": "Daty: Prince Polo 28.12.2026-2.01.2027, bez podanej ceny i wagi, opis tylko z datą; pozostałe tylko od 28.12, zapisane 28.12-28.12. Dolny pasek o loterii opinii i portalu obsługi klienta bez ofert produktowych. Mulino Bianco zakres wag 240-260 g, cena jednostkowa jako zakres."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 72,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Nagłówek strony: od poniedziałku 28.12, bez daty końca, zapisane 28.12-28.12 dla wszystkich 6 ofert. Ceny jednostkowe za torebkę/sztukę; pierwsza oferta 20 lub 25 torebek, cena jednostkowa jako zakres."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 73,
+  "ofert_widocznych": 4,
+  "ofert_zapisanych": 4,
+  "uwagi": "Daty: Eduscho i Prima 28.12-29.12.2026, z aplikacją Lidl Plus, Eduscho limit 4 opak.; Teekanne i Verdin 28.12.2026-2.01.2027. Ceny jednostkowe herbat za torebkę."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 74,
+  "ofert_widocznych": 6,
+  "ofert_zapisanych": 6,
+  "uwagi": "Daty: Re:Heal i Cien mus tylko od 29.12, zapisane 29.12-29.12; Wellaflex i Janda 28.12.2026-2.01.2027; Lacalut i Cien Men od 23.11.2026 do 23.01.2027 wg ofert."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 75,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "Nagłówek strony: od poniedziałku 28.12, bez daty końca, zapisane 28.12-28.12 dla obu ofert."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 76,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Strona informacyjna: Benefit Plus, rabaty partnerów w aplikacji Lidl Plus, bez ofert produktowych Lidla."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 77,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Strona informacyjna: 10% rabatu z Kartą Dużej Rodziny na wybrane marki (w grudniu też Alesto, Nautica i Ocean Sea), bez cen konkretnych produktów."
+ },
+ {
+  "gazetka": "gazetka-28-12-pon-kw53",
+  "strona": 78,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Strona informacyjna: system kaucyjny, zwrot 50 gr za butelkę/puszkę z logo i 10 gr bez logo, bez ofert produktowych."
  }
 ]
