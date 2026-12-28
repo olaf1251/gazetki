@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-27",
+ "sprawdzono": "2026-12-28",
  "oferty": [
   {
    "sklep": "B",
@@ -1115,83 +1115,6 @@
    "sklep": "L"
   },
   {
-   "sklep": "B",
-   "nazwa": "Voucher na start – 30 zł rabatu na pierwsze zamówienie za min. 90 zł, tylko w aplikacji Biek, dla nowych użytkowników (1. i 2. zamówienie), do odwołania, kody promocyjne i vouchery nie łączą się ze sobą",
-   "od": "2026-12-18",
-   "do": "2026-12-27",
-   "opis": "od 2026-12-18"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Voucher na start – darmowa dostawa na zamówienie za min. 50 zł, tylko w aplikacji Biek, dla nowych użytkowników (1. i 2. zamówienie), do odwołania, kody promocyjne i vouchery nie łączą się ze sobą",
-   "od": "2026-12-18",
-   "do": "2026-12-27",
-   "opis": "od 2026-12-18"
-  },
-  {
-   "do": "2026-12-27",
-   "nazwa": "Twarożek kanapkowo-sernikowy Mój Ulubiony Wieluń 1 kg – 14,99 zł/szt., nowość, w aplikacji Biek",
-   "od": "2026-12-18",
-   "opis": "od 2026-12-18 | cena 14.99 | szt 1 | jedn 14.99/kg sernikowego",
-   "sklep": "B"
-  },
-  {
-   "do": "2026-12-27",
-   "nazwa": "Śliwki suszone BakaD'Or Selection 300 g – 10,99 zł/szt., nowość, w aplikacji Biek",
-   "od": "2026-12-18",
-   "opis": "od 2026-12-18 | cena 10.99 | szt 1 | jedn 36.63/kg",
-   "sklep": "B"
-  },
-  {
-   "do": "2026-12-27",
-   "nazwa": "Czekolada do gotowania 52% Meltie 200 g – 8,99 zł/szt., nowość, w aplikacji Biek",
-   "od": "2026-12-18",
-   "opis": "od 2026-12-18 | cena 8.99 | szt 1 | jedn 44.95/kg",
-   "sklep": "B"
-  },
-  {
-   "do": "2026-12-27",
-   "nazwa": "Uszka z grzybami Smaki Świąt U Jędrusia 300 g – 7,99 zł/szt., nowość, w aplikacji Biek",
-   "od": "2026-12-18",
-   "opis": "od 2026-12-18 | cena 7.99 | szt 1 | jedn 26.63/kg",
-   "sklep": "B"
-  },
-  {
-   "do": "2026-12-27",
-   "nazwa": "Makowiec Premium w belgijskiej białej czekoladzie z bakaliami Dakri 500 g – 16,99 zł/szt., nowość, w aplikacji Biek",
-   "od": "2026-12-18",
-   "opis": "od 2026-12-18 | cena 16.99 | szt 1 | jedn 33.98/kg",
-   "sklep": "B"
-  },
-  {
-   "do": "2026-12-27",
-   "nazwa": "Bigos z grzybami i śliwką Szubryt 480 g – 9,99 zł/szt., nowość, w aplikacji Biek",
-   "od": "2026-12-18",
-   "opis": "od 2026-12-18 | cena 9.99 | szt 1 | jedn 20.81/kg",
-   "sklep": "B"
-  },
-  {
-   "do": "2026-12-27",
-   "nazwa": "Barszcz czerwony na zakwasie Szubryt 840 g – 9,99 zł/szt., nowość, w aplikacji Biek",
-   "od": "2026-12-18",
-   "opis": "od 2026-12-18 | cena 9.99 | szt 1 | jedn 11.89/kg",
-   "sklep": "B"
-  },
-  {
-   "do": "2026-12-27",
-   "nazwa": "Dostawa – od 0 zł z GlovoPrime, w aplikacji Glovo",
-   "od": "2026-12-18",
-   "opis": "od 2026-12-18",
-   "sklep": "B"
-  },
-  {
-   "do": "2026-12-27",
-   "nazwa": "Wybrane produkty – -20% przez cały tydzień, w aplikacji Glovo (Biek)",
-   "od": "2026-12-18",
-   "opis": "od 2026-12-18",
-   "sklep": "B"
-  },
-  {
    "do": "2026-12-31",
    "nazwa": "Kod rabatowy BIEK30 – 30 zł mniej na pierwsze zamówienie za min. 90 zł, w aplikacji Glovo",
    "od": "2026-12-18",
@@ -1263,13 +1186,6 @@
   },
   {
    "sklep": "B",
-   "nazwa": "Darmowa dostawa – przy zamówieniu za min. 70 zł (wartość koszyka bez opłat dodatkowych), w aplikacji Biek, w wybranych strefach dostaw, tylko zamówienia złożone 24, 26 i 27 grudnia 2026",
-   "od": "2026-12-24",
-   "do": "2026-12-27",
-   "opis": "od 2026-12-24"
-  },
-  {
-   "sklep": "B",
    "nazwa": "Voucher na start w aplikacji Biek – 30 zł rabatu na pierwsze zamówienie za min. 90 zł, dla nowych użytkowników aplikacji Biek (1. i 2. zamówienie), tylko w wybranych miastach objętych strefą dostaw, kody promocyjne i vouchery nie łączą się ze sobą",
    "od": "2026-12-21",
    "do": "2026-12-30",
@@ -1291,23 +1207,9 @@
   },
   {
    "sklep": "B",
-   "nazwa": "Darmowa dostawa w święta w aplikacji Glovo (Biedronka Express) – na zamówienia za min. 70 zł złożone 24, 26 i 27 grudnia 2026, tylko w wybranych strefach dostaw",
-   "od": "2026-12-21",
-   "do": "2026-12-27",
-   "opis": "od 2026-12-21"
-  },
-  {
-   "sklep": "B",
    "nazwa": "Kod BIEDRONKA20 w aplikacji Glovo – 20 zł rabatu na pierwsze zakupy za min. 70 zł w sklepach Biedronka, tylko w wybranych miastach objętych strefą dostaw",
    "od": "2026-12-21",
    "do": "2026-12-31",
-   "opis": "od 2026-12-21"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Darmowa dostawa w święta w aplikacji Glovo (poza zasięgiem Biek) – na zamówienia za min. 70 zł złożone 24, 26 i 27 grudnia 2026, tylko w wybranych strefach dostaw",
-   "od": "2026-12-21",
-   "do": "2026-12-27",
    "opis": "od 2026-12-21"
   },
   {

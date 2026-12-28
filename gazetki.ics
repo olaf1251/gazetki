@@ -1426,120 +1426,6 @@ DESCRIPTION:od 2026-12-01
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:51a774cf9635fe8a8357ffc4d0c4acce8e4313c8@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Voucher na start – 30 zł rabatu na pierwsze zamówienie za mi
- n. 90 zł\, tylko w aplikacji Biek\, dla nowych użytkowników (1. i 2.
-  zamówienie)\, do odwołania\, kody promocyjne i vouchery nie łączą
-  się ze sobą
-DESCRIPTION:od 2026-12-18
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:5b5c2e40cd2e1049c0c632e623dd25424cd75b35@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Voucher na start – darmowa dostawa na zamówienie za min. 50 z
- ł\, tylko w aplikacji Biek\, dla nowych użytkowników (1. i 2. zamów
- ienie)\, do odwołania\, kody promocyjne i vouchery nie łączą się z
- e sobą
-DESCRIPTION:od 2026-12-18
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:6bb4eb599293ff203630ac820dcd880de4fc3c5b@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Twarożek kanapkowo-sernikowy Mój Ulubiony Wieluń 1 kg – 14\
- ,99 zł/szt.\, nowość\, w aplikacji Biek
-DESCRIPTION:od 2026-12-18 | cena 14.99 | szt 1 | jedn 14.99/kg sernikowe
- go
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:12ad14ea6cba79b351397cf98c2c7b6f4234a9f3@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Śliwki suszone BakaD'Or Selection 300 g – 10\,99 zł/szt.\, n
- owość\, w aplikacji Biek
-DESCRIPTION:od 2026-12-18 | cena 10.99 | szt 1 | jedn 36.63/kg
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:2cf36f1e3dd80e6172361346f3fab56f3450a762@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Czekolada do gotowania 52% Meltie 200 g – 8\,99 zł/szt.\, now
- ość\, w aplikacji Biek
-DESCRIPTION:od 2026-12-18 | cena 8.99 | szt 1 | jedn 44.95/kg
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:031b184ad869e765f6b68791fc88fba5ed192b47@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Uszka z grzybami Smaki Świąt U Jędrusia 300 g – 7\,99 zł/s
- zt.\, nowość\, w aplikacji Biek
-DESCRIPTION:od 2026-12-18 | cena 7.99 | szt 1 | jedn 26.63/kg
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:2e7e0d5e4c3d6db60fa0e9a28ce5aab5bf70c52a@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Makowiec Premium w belgijskiej białej czekoladzie z bakaliami D
- akri 500 g – 16\,99 zł/szt.\, nowość\, w aplikacji Biek
-DESCRIPTION:od 2026-12-18 | cena 16.99 | szt 1 | jedn 33.98/kg
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:e3a65e8d41a3c27ec6fb645a32583605e42e0d89@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Bigos z grzybami i śliwką Szubryt 480 g – 9\,99 zł/szt.\, n
- owość\, w aplikacji Biek
-DESCRIPTION:od 2026-12-18 | cena 9.99 | szt 1 | jedn 20.81/kg
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:3aa2cdb8c52360a692a891afe304b8efbcf4c7db@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Barszcz czerwony na zakwasie Szubryt 840 g – 9\,99 zł/szt.\, 
- nowość\, w aplikacji Biek
-DESCRIPTION:od 2026-12-18 | cena 9.99 | szt 1 | jedn 11.89/kg
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:226bf28216e8185ea0f784d71b8c7b03a4a7ba7b@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Dostawa – od 0 zł z GlovoPrime\, w aplikacji Glovo
-DESCRIPTION:od 2026-12-18
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:01150fe903dd6a04358491b433874c2d1904ee59@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261228
-SUMMARY:Wybrane produkty – -20% przez cały tydzień\, w aplikacji Glo
- vo (Biek)
-DESCRIPTION:od 2026-12-18
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
 UID:245dd47c37e8c9dd3c7eebfba60645a69f111b42@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -1635,17 +1521,6 @@ DESCRIPTION:od 2026-11-23 | cena 5.49 | szt 3 | jedn 0.09/chusteczka
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:480e193ec6ac23ad6b4df1064f3f15c85efec10f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261228
-SUMMARY:Darmowa dostawa – przy zamówieniu za min. 70 zł (wartość k
- oszyka bez opłat dodatkowych)\, w aplikacji Biek\, w wybranych strefac
- h dostaw\, tylko zamówienia złożone 24\, 26 i 27 grudnia 2026
-DESCRIPTION:od 2026-12-24
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
 UID:c17ceaac1cf5426dce7420d237026cbf35e27b32@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -1681,17 +1556,6 @@ DESCRIPTION:od 2026-12-21
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:939dc4f2a61a8dbcfed90774e14dd34c22788c01@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261228
-SUMMARY:Darmowa dostawa w święta w aplikacji Glovo (Biedronka Express)
-  – na zamówienia za min. 70 zł złożone 24\, 26 i 27 grudnia 2026\
- , tylko w wybranych strefach dostaw
-DESCRIPTION:od 2026-12-21
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
 UID:e61b7772d70f54a33c58e45c6fea330bdc11e598@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -1699,17 +1563,6 @@ DTEND;VALUE=DATE:20270101
 SUMMARY:Kod BIEDRONKA20 w aplikacji Glovo – 20 zł rabatu na pierwsze 
  zakupy za min. 70 zł w sklepach Biedronka\, tylko w wybranych miastach
   objętych strefą dostaw
-DESCRIPTION:od 2026-12-21
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:febef64e13e233237d56ecefa6718c5551f552d7@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261228
-SUMMARY:Darmowa dostawa w święta w aplikacji Glovo (poza zasięgiem Bi
- ek) – na zamówienia za min. 70 zł złożone 24\, 26 i 27 grudnia 20
- 26\, tylko w wybranych strefach dostaw
 DESCRIPTION:od 2026-12-21
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
@@ -10628,8 +10481,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sprawdzono@gazetki
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
 SUMMARY:Sprawdzono gazetki
 LOCATION:sprawdzono
 END:VEVENT
