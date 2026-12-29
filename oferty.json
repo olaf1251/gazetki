@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-28",
+ "sprawdzono": "2026-12-29",
  "oferty": [
   {
    "sklep": "B",
@@ -1155,13 +1155,6 @@
    "od": "2026-12-21",
    "do": "2027-01-02",
    "opis": "od 2026-12-21 | cena 29.99 | szt 1 | jedn 29.99/opak."
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Kupon 20 zł rabatu na zakupy za min. 150 zł – do wykorzystania tylko w poniedziałek 28.12, kupon do odebrania w aplikacji Lidl Plus w czwartek 24.12, z kuponem Lidl Plus",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28"
   },
   {
    "do": "2026-12-31",
@@ -2565,20 +2558,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Jaja ściółkowe Złota Nioska wielkość M klasa A 30 szt. – 19,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 19.99 | szt 1 | jedn 0.67/szt."
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój Coca-Cola lub Coca-Cola Zero czterosztuk 4 x 2 l – 5,99 zł/butelkę przy 4, razem 23,96 zł + kaucja 2,00 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.99 | szt 4 | jedn 3.00/l"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Wszystkie chipsy i chrupki – 2+1 za grosz",
    "od": "2026-12-28",
    "do": "2026-12-31",
@@ -2649,13 +2628,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Jaja ściółkowe Złota Nioska wielkość M klasa A 30 szt. – 19,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 19.99 | szt 1 | jedn 0.67/szt."
-  },
-  {
-   "sklep": "L",
    "nazwa": "Mleko UHT 3,2% Mlekovita Łączka 1 l – 1,99 zł/szt. przy 6 (było 3,99), z kuponem Lidl Plus, limit 12",
    "od": "2026-12-28",
    "do": "2027-01-02",
@@ -2667,20 +2639,6 @@
    "od": "2026-12-28",
    "do": "2026-12-31",
    "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój Pepsi dwusztuk 2 x 2 l – 5,79 zł/butelkę przy 2, razem 11,58 zł + kaucja 1,00 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.79 | szt 2 | jedn 2.90/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój Coca-Cola lub Coca-Cola Zero czterosztuk 4 x 2 l – 5,99 zł/butelkę przy 4, razem 23,96 zł + kaucja 2,00 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.99 | szt 4 | jedn 3.00/l"
   },
   {
    "sklep": "L",
@@ -2726,13 +2684,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Woda mineralna magnezowo-wapniowa Muszynianka sześciosztuk 6 x 1,5 l – 2,19 zł/butelkę przy 6, razem 13,14 zł + kaucja 3,00 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 2.19 | szt 6 | jedn 1.46/l"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Wszystkie koncentraty napojów do saturatora – drugi, tańszy produkt -60%, z aplikacją Lidl Plus",
    "od": "2026-12-28",
    "do": "2026-12-29",
@@ -2744,27 +2695,6 @@
    "od": "2026-12-28",
    "do": "2026-12-29",
    "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój Pepsi, Pepsi Zero, 7UP lub Mirinda dwusztuk 2 x 1 l – 3,99 zł/butelkę przy 2, razem 7,98 zł + kaucja 1,00 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 3.99 | szt 2 | jedn 3.99/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój Coca-Cola, Coca-Cola Zero, Fanta lub Sprite dwusztuk 2 x 1 l – 4,99 zł/butelkę przy 2, razem 9,98 zł + kaucja 1,00 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 4.99 | szt 2 | jedn 4.99/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój gazowany Schweppes różne rodzaje 1,7 l – 6,49 zł/szt., + kaucja 0,50 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 6.49 | szt 1 | jedn 3.82/l"
   },
   {
    "sklep": "L",
@@ -2786,146 +2716,6 @@
    "od": "2026-12-28",
    "do": "2027-01-02",
    "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Naleśniki Chef Select z jabłkami i cynamonem lub z serem 400 g – 6,69 zł/szt., cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 6.69 | szt 1 | jedn 16.73/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Sok 100% pomarańcza Solevita 1 l – 3,99 zł/szt., cena regularna, + kaucja 0,50 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 3.99 | szt 1 | jedn 3.99/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ciastka Delicje Szampańskie o smaku pomarańczowym 147 g – 4,99 zł/szt. (było 5,99), nowa cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 4.99 | szt 1 | jedn 33.95/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ciastka Delicje Szampańskie o smaku pomarańczowym 147 g – 4,99 zł/szt. (było 5,99), nowa cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 4.99 | szt 1 | jedn 33.95/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ciastka Pieguski z czekoladą Milka 135 g – 5,99 zł/szt. (było 6,99), nowa cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.99 | szt 1 | jedn 44.37/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ciastka kruche Marmoladki Sondey z nadzieniem wiśniowym 300 g – 4,69 zł/szt. (było 5,19), nowa cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 4.69 | szt 1 | jedn 15.63/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Kruche ciastka Sondey z kawałkami czekolady 225 g – 5,79 zł/szt. (było 6,89), nowa cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.79 | szt 1 | jedn 25.73/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Herbatniki Maltanki Krakuski w polewie kakaowej 80 g – 2,79 zł/szt. (było 3,29), nowa cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 2.79 | szt 1 | jedn 34.88/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Markizy Hit o smaku czekoladowym 220 g – 4,99 zł/szt. (było 5,59), nowa cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 4.99 | szt 1 | jedn 22.68/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Herbatniki Sondey z czekoladą mleczną 125 g – 5,99 zł/szt. (było 7,95), nowa cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.99 | szt 1 | jedn 47.92/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Pełnowartościowy posiłek w butelce Tasty o smaku banana 500 ml – 7,99 zł/szt., cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 7.99 | szt 1 | jedn 15.98/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Deser kaszka wysokobiałkowa Pilos High Protein Semolina Pudding 200 g – 3,39 zł/szt., cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 3.39 | szt 1 | jedn 16.95/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Pizza Capricciosa Chef Select 400 g – 9,99 zł/szt., cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 24.98/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ketchup łagodny Kotlin 450 g – 4,99 zł/szt., cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 4.99 | szt 1 | jedn 11.09/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Makaron spaghetti Lubella 400 g – 4,49 zł/szt., cena regularna",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 4.49 | szt 1 | jedn 11.23/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Sok 100% jabłko Solevita 1 l – 2,49 zł/szt., cena regularna, + kaucja 0,50 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 2.49 | szt 1 | jedn 2.49/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Pieguski z czekoladą Milka 135 g – 5,99 zł/opak., cena regularna niższa o 14% niż w Biedronce (6,99)",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.99 | szt 1 | jedn 44.37/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Bateria 120-strzałowa Euforia PYROCO, 1 zestaw, kaliber 20 mm, czas pokazu 60 s – 199,00 zł/zestaw, supercena",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 199.00 | szt 1 | jedn 199.00/szt."
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Bateria 248-strzałowa El Niño PYROCO, 1 zestaw, kaliber 14/20 mm, czas pokazu 130 s – 299,00 zł/zestaw, supercena",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 299.00 | szt 1 | jedn 299.00/szt."
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Bateria 64-strzałowa Dragon Power TRIPLEX, 1 zestaw, kaliber 20 mm, czas pokazu 46 s – 109,00 zł/zestaw, nowość",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 109.00 | szt 1 | jedn 109.00/szt."
   },
   {
    "sklep": "L",
@@ -3125,13 +2915,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Twist z serem mimolette 120 g – 3,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 3.99 | szt 1 | jedn 33.25/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Bagietka duża 460 g – 2,79 zł/szt. przy 2 (było 3,19)",
    "od": "2026-12-28",
    "do": "2027-01-02",
@@ -3146,38 +2929,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Mały kapuśniak z pieczarkami 40 g – 0,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 0.99 | szt 1 | jedn 24.75/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Minicalzone margherita z mozzarellą i pomidorami 110 g – 5,49 zł/szt. przy 2 (było 5,99)",
    "od": "2026-12-28",
    "do": "2027-01-02",
    "opis": "od 2026-12-28 | cena 5.49 | szt 2 | jedn 49.91/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Pizzerka z szynką i papryką 165 g – 5,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.99 | szt 1 | jedn 36.30/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Rolls z nadzieniem pistacjowo-malinowym 100 g – 5,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.99 | szt 1 | jedn 59.90/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Minicroissant w polewie orzechowej 30 g – 1,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 1.99 | szt 1 | jedn 66.33/kg"
   },
   {
    "sklep": "L",
@@ -3286,66 +3041,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Kabanosy XXL Pikok drobiowo-wieprzowe lub wieprzowe 500 g – 9,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 19.98/kg wędliny"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Parówki z szynki XXL Pikok 520 g – 6,99 zł/opak. (było 11,39), limit 6",
    "od": "2026-12-28",
    "do": "2026-12-29",
    "opis": "od 2026-12-28 | cena 6.99 | szt 1 | jedn 13.44/kg wędliny"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Crème brûlée Deluxe 2 x 100 g – 7,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 7.99 | szt 1 | jedn 39.95/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Mieszanka kalmarów z suszonymi pomidorami Deluxe 150 g – 14,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 14.99 | szt 1 | jedn 99.93/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Carpaccio z ośmiornicy w oleju Deluxe 150 g (80 g po odsączeniu) – 19,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 19.99 | szt 1 | jedn 249.88/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Selekcja pasztetów Deluxe 10 x 20 g – 10,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 10.99 | szt 1 | jedn 54.95/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ser miękki dojrzewający Crémeux de Normandie Deluxe 150 g – 11,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 11.99 | szt 1 | jedn 79.93/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ser toma z truflą Deluxe 150 g – 12,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 12.99 | szt 1 | jedn 86.60/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Kulki z sera śmietankowego Deluxe z czosnkiem, papryką lub pomidorami 240 g – 11,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 11.99 | szt 1 | jedn 49.96/kg"
   },
   {
    "sklep": "L",
@@ -3356,34 +3055,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Mortadella Bologna z pistacjami Deluxe 120 g – 7,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 7.99 | szt 1 | jedn 66.58/kg wędliny"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Fiocchetto Deluxe z truflami lub wędzone 80 g – 9,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 124.88/kg wędliny"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Fuet kiełbasa wieprzowa Deluxe iberyjska lub z truflą 150 g – 11,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 11.99 | szt 1 | jedn 79.93/kg wędliny"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Carpaccio wołowe z oliwą z oliwek i serem Deluxe 120 g – 16,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 16.99 | szt 1 | jedn 141.58/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Łosoś atlantycki filet ze skórą XXL 100 g – 4,99 zł/100 g (było 6,99), limit 3 kg",
    "od": "2026-12-28",
    "do": "2027-01-02",
@@ -3391,31 +3062,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Sandacz filet ze skórą Targ Rybny Lidla 100 g – 6,49 zł/100 g",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 6.49 | szt 1 | jedn 64.90/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Tuńczyk żółtopłetwy stek Seamor 100 g – 7,39 zł/100 g",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 7.39 | szt 1 | jedn 73.90/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Krewetki całe gotowane z głową Norso 500 g – 19,99 zł/opak. przy 2 (było 24,99)",
    "od": "2026-12-28",
    "do": "2027-01-02",
    "opis": "od 2026-12-28 | cena 19.99 | szt 2 | jedn 39.98/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Gotowane małże w sosie różne rodzaje 450 g – 14,99 zł/opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 14.99 | szt 1 | jedn 33.31/kg"
   },
   {
    "sklep": "L",
@@ -3447,20 +3097,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Napój gazowany Coca-Cola Zero, Fanta Orange lub Sprite dwusztuk 2 x 2 l – 11,98 zł/opak. + kaucja 1,00 zł, tylko w wybranych sklepach",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 11.98 | szt 1 | jedn 3.00/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój gazowany Coca-Cola, Coca-Cola Zero, Fanta lub Sprite dwusztuk 2 x 1 l – 9,98 zł/opak. + kaucja 1,00 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.98 | szt 1 | jedn 4.99/l"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Napój gazowany Double Dutch różne rodzaje 200 ml – 5,99 zł/szt.",
    "od": "2026-12-29",
    "do": "2026-12-29",
@@ -3472,34 +3108,6 @@
    "od": "2026-12-29",
    "do": "2026-12-29",
    "opis": "od 2026-12-29 | cena 7.99 | szt 1 | jedn 17.76/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój gazowany Pepsi, Pepsi Zero, Mirinda lub 7UP dwusztuk 2 x 1 l – 7,98 zł/opak. + kaucja 1,00 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 7.98 | szt 1 | jedn 3.99/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój gazowany Schweppes różne rodzaje 1,7 l – 6,49 zł/szt. + kaucja 0,50 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 6.49 | szt 1 | jedn 3.82/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój Pepsi dwusztuk 2 x 2 l – 11,58 zł/dwusztuk (5,79 zł/butelka), + kaucja 1,00 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 11.58 | szt 1 | jedn 2.90/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chipsy karbowane Lay's 190 g słodka musztarda, zielona cebulka lub papryka – 9,49 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.49 | szt 1 | jedn 49.95/kg"
   },
   {
    "sklep": "L",
@@ -3517,73 +3125,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Napój Coca-Cola 330 ml creamy vanilla, creamy vanilla zero lub zero zero – 3,99 zł/szt., + kaucja 0,50 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 3.99 | szt 1 | jedn 12.09/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój kokosowy z galaretką kokosową nata de coco Moiso 280 ml różne rodzaje – 5,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.99 | szt 1 | jedn 21.39/l"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Ice Tea Zero Lipton 1,5 l cytryna, zielona herbata lub mango – 4,99 zł/szt., + kaucja 0,50 zł",
    "od": "2026-12-29",
    "do": "2026-12-29",
    "opis": "od 2026-12-29 | cena 4.99 | szt 1 | jedn 3.33/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Koncentrat napoju SodaStream 440 ml różne rodzaje – 19,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 19.99 | szt 1 | jedn 45.43/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Oranżada Fantazja 330 ml czerwona, biała lub kiwi – 3,49 zł/szt,, tylko w wybranych sklepach",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 3.49 | szt 1 | jedn 10.58/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój gazowany Piccolo 750 ml arbuz, brzoskwinia, truskawka, borówka lub wiśnia – 8,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 8.99 | szt 1 | jedn 11.99/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój gazowany Trele Morele 750 ml brzoskwinia, truskawka lub malina – 5,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.99 | szt 1 | jedn 7.99/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój gazowany Sonic lub LOL 750 ml – 9,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 13.32/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Oranżada Party Hellena napój gazowany 750 ml truskawka, guma balonowa lub oryginalny smak – 7,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 7.99 | szt 1 | jedn 10.65/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój gazowany Shrek 750 ml różne rodzaje – 9,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 13.32/l"
   },
   {
    "sklep": "L",
@@ -3594,13 +3139,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Woda witaminowa XXL Oshee 1,1 l różne rodzaje – 5,29 zł/szt., + kaucja 0,50 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.29 | szt 1 | jedn 4.81/l"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Wszystkie koncentraty napojów do saturatora – drugi, tańszy produkt -60%, z aplikacją Lidl Plus",
    "od": "2026-12-28",
    "do": "2026-12-29",
@@ -3608,66 +3146,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Koncentrat napoju Herbapol 405 ml różne rodzaje – 12,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 12.99 | szt 1 | jedn 32.07/l"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Wszystkie wody Saguaro 1,5 l – -25% przy zakupie 12, z aplikacją Lidl Plus, limit 24",
    "od": "2026-12-28",
    "do": "2026-12-29",
    "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Woda mineralna magnezowo-wapniowa Muszynianka sześciosztuk 6 x 1,5 l – 13,14 zł/sześciosztuk (2,19 zł/butelka), + kaucja 3,00 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 13.14 | szt 1 | jedn 1.46/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Koncentrat napoju Tymbark 500 ml różne rodzaje – 19,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 19.99 | szt 1 | jedn 39.98/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Mus XXL Tymbark 200 g kaktus-jabłko-limonka, jabłko lub marakuja-jabłko – 3,45 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 3.45 | szt 1 | jedn 17.25/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój GAZZZ Tymbark 330 ml jabłko-arbuz, mięta-cytryna lub jabłko-marakuja – 2,79 zł/szt., + kaucja 0,50 zł",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 2.79 | szt 1 | jedn 8.45/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Napój owocowy Tymbark 300 ml jabłko-mięta, jabłko-wiśnia, mango-mięta lub jabłko-arbuz – 2,79 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 2.79 | szt 1 | jedn 9.30/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Sok Owoce Świata Tymbark 1 l limonka, kaktus lub mango – 3,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 3.99 | szt 1 | jedn 3.99/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Orzeszki ziemne XXL Alesto 1 kg smażone i solone – 15,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 15.99 | szt 1 | jedn 15.99/kg"
   },
   {
    "sklep": "L",
@@ -3682,13 +3164,6 @@
    "od": "2026-12-28",
    "do": "2027-01-02",
    "opis": "od 2026-12-28 | cena 10.99 | szt 1 | jedn 73.27/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chipsy jabłkowe z sokiem z mango XXL Alesto 80 g – 7,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 7.99 | szt 1 | jedn 99.88/kg"
   },
   {
    "sklep": "L",
@@ -3713,143 +3188,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Chipsy Oven Baked Lay's 180 g różne rodzaje – 9,49 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.49 | szt 1 | jedn 52.72/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chipsy Lay's 200 g Chicken Masala lub Sweet Chilli – 9,49 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.49 | szt 1 | jedn 47.45/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Przekąski pszenne o smaku paprykowym Let's Have a Party! 300 g – 11,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 11.99 | szt 1 | jedn 39.97/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chrupki Maczugi Star 80 g różne rodzaje – 4,49 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 4.49 | szt 1 | jedn 56.12/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Paluszki Beskidzkie 300 g – 5,49 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.49 | szt 1 | jedn 18.30/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chipsy tortilla XXL Let's Have a Party! 375 g solone lub serowe – 7,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 7.99 | szt 1 | jedn 21.31/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chrupki Nomz 100 g bekon lub zielona cebulka – 4,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 4.99 | szt 1 | jedn 49.90/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chrupki Nomz 130 g pizza lub fromage – 5,49 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.49 | szt 1 | jedn 42.23/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chrupki Cheetos 150 g zapiekanka z serem lub grzanka z pomidorami – 6,49 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 6.49 | szt 1 | jedn 43.27/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chipsy w tubie Pringles 165 g różne rodzaje – 9,49 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.49 | szt 1 | jedn 57.52/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chipsy w kotle prażone Przysnacki 125 g sól lub papryka – 6,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 6.99 | szt 1 | jedn 55.92/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chipsy Przysnacki 200 g miód na ostro lub pikantne chilli – 7,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 7.99 | szt 1 | jedn 39.95/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Prażynki Reksio Przysnacki 150 g Reksio i Rysio kwaśna śmietana lub Reksio papryka – 7,39 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 7.39 | szt 1 | jedn 49.27/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Chipsy z ciecierzycy Sonko 60 g wędzona szynka lub papryka – 4,99 zł/szt,",
    "od": "2026-12-29",
    "do": "2026-12-29",
    "opis": "od 2026-12-29 | cena 4.99 | szt 1 | jedn 83.17/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chrupki kukurydziane Tygryski Puffuleti 85 g słodka kukurydza lub z solą morską – 3,29 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 3.29 | szt 1 | jedn 38.71/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chipsy wielozbożowe XXL Snack Day 100 g fromage lub pomidor z bazylią – 2,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 2.99 | szt 1 | jedn 29.90/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Suszone mango słodzone Frunica 300 g – 12,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 12.99 | szt 1 | jedn 43.30/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Daktyle smakowe True Dates 100 g banana caramel lub sour pineapple – 8,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 8.99 | szt 1 | jedn 89.90/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Obwarzanki Bublini 375 g klasyczne lub z sezamem – 9,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 26.64/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Orzeszki w panierce Nic Nac's XXL Lorenz 220 g – 11,99 zł/szt,",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 11.99 | szt 1 | jedn 54.50/kg"
   },
   {
    "sklep": "L",
@@ -3867,20 +3209,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Guseppe Pizza Buns Dr. Oetker 480 g mrożone – 14,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 14.99 | szt 1 | jedn 31.23/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Bagietka Guseppe Dr. Oetker 2-pak 250 g mrożona – 8,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 8.99 | szt 1 | jedn 35.96/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Pizza Girone Papa Toni's 800 g 5-serów, speciale lub prosciutto – 18,39 zł/szt. przy 2 (-20%, było 22,99)",
    "od": "2026-12-28",
    "do": "2026-12-29",
@@ -3888,45 +3216,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Churros mrożone Let's Have a Party! 200 g, jabłko-cynamon lub sernik – 9,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 49.95/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Krążki cebulowe mrożone Let's Have a Party! 450 g – 9,99 zł/szt.",
    "od": "2026-12-28",
    "do": "2027-01-02",
    "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 22.20/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Zestaw przekąsek mrożonych XXL Let's Have a Party! 640 g – 24,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 24.99 | szt 1 | jedn 39.05/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Przekąski z kurczaka mrożone Let's Have a Party! 800 g, sweet garlic, BBQ lub curry – 24,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 24.99 | szt 1 | jedn 31.24/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Frytki mrożone Super Crunch Airfryer Aviko 600 g – 9,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 16.65/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Frytki karbowane mrożone XXL Harvest Basket 2,5 kg – 14,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 14.99 | szt 1 | jedn 6.00/kg"
   },
   {
    "sklep": "L",
@@ -3948,27 +3241,6 @@
    "od": "2026-12-29",
    "do": "2026-12-29",
    "opis": "od 2026-12-29 | cena 9.99 | szt 1 | jedn 10.98/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Pierożki gyoza XXL Go Asia 400 g, z wieprzowiną lub z kurczakiem – 10,99 zł/szt., tylko w wybranych sklepach",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 10.99 | szt 1 | jedn 27.48/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Bajgle Classic Dan Cake 300 g – 6,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 6.99 | szt 1 | jedn 23.30/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Antipasti z nadzieniem Let's Have a Party! 390 g, 410 g, różne rodzaje – 18,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 18.99 | szt 1 | jedn 48.69/kg"
   },
   {
    "sklep": "L",
@@ -4032,90 +3304,6 @@
    "od": "2026-12-28",
    "do": "2027-01-02",
    "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Mix żelków owocowych XXL Let's Have a Party! 1,2 kg – 23,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 23.99 | szt 1 | jedn 19.99/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ciastka grzybki Tadzia 300 g – 14,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 14.99 | szt 1 | jedn 49.97/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ciastka z polewą Fiori 200 g – 9,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 49.95/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Przekąska owocowa XXL Bob Snail 100 g, różne rodzaje – 10,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 10.99 | szt 1 | jedn 109.90/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Beziki Brześć 100 g – 5,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 5.99 | szt 1 | jedn 59.90/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ciastka z kremem pistacjowym Mulino Bianco 240-260 g, różne rodzaje – 13,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 13.99 | szt 1 | jedn 58.29/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Herbata Lipton 20 torebek, 25 torebek, różne rodzaje – 6,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 6.99 | szt 1 | jedn 0.35/szt."
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Herbata BIO ginger lime Lipton 20 torebek – 6,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 6.99 | szt 1 | jedn 0.35/szt."
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Herbata zielona Lipton 20 torebek, energy lub glow – 9,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 0.50/szt."
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Matcha lub chai Lipton 6 szt., różne rodzaje – 16,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 16.99 | szt 1 | jedn 2.83/szt."
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Herbata czarna Yellow Label Lipton 120 torebek – 19,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 19.99 | szt 1 | jedn 0.17/szt."
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Herbata Ceylon Lipton 92 torebki – 19,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 19.99 | szt 1 | jedn 0.22/szt."
   },
   {
    "sklep": "L",
@@ -4188,20 +3376,6 @@
    "opis": "od 2026-11-23 | cena 3.99 | szt 2 | jedn 9.98/l"
   },
   {
-   "sklep": "L",
-   "nazwa": "Tulipany polskie 7 szt., 1 bukiet, wys. ok. 35 cm, różne kolory – 15,99 zł/bukiet",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 15.99 | szt 1 | jedn 2.28/szt."
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Skrzydłokwiat w ozdobnej ceramice 1 szt., średnica doniczki 7 cm, wys. ok. 24 cm – 9,99 zł/szt.",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 9.99/szt."
-  },
-  {
    "sklep": "B",
    "nazwa": "Pomarańcze deserowe na wagę – 2,99 zł/kg, 57% taniej",
    "od": "2026-12-28",
@@ -4242,13 +3416,6 @@
    "od": "2026-12-28",
    "do": "2027-01-02",
    "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Masło ekstra z Polskiej Mleczarni lub Polmlek 200 g – 2,99 zł/szt. przy 3 (było 5,99), z kartą, limit dzienny 9",
-   "od": "2026-12-28",
-   "do": "2026-12-28",
-   "opis": "od 2026-12-28 | cena 2.99 | szt 3 | jedn 14.95/kg"
   },
   {
    "sklep": "B",
