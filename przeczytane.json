@@ -189,5 +189,14 @@
   "do": "2026-12-30",
   "stron": 4,
   "ofert": 12
+ },
+ {
+  "sklep": "B",
+  "id": "94a47f85-09cf-4a2e-b1f1-4a039781e40f",
+  "nazwa": "Codziennie niskie ceny P - oferta od 30.12",
+  "od": "2026-12-30",
+  "do": "2027-01-02",
+  "stron": 78,
+  "ofert": 364
  }
 ]
