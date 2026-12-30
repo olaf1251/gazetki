@@ -1,5 +1,5 @@
 {
-  "sprawdzono": "2026-12-28",
+  "sprawdzono": "2026-12-30",
   "oferty": [
     {
       "produkt": "tabletki do zmywarki",
@@ -106,7 +106,7 @@
       "sklep": "sklep.defro.pl",
       "nazwa": "Filtr F7 362x288x35 mm DRT H FKPF7TH",
       "cena": 113.16,
-      "dostawa": 30.0,
+      "dostawa": 0,
       "ilosc": 1,
       "jednostka": "szt",
       "link": "https://sklep.defro.pl/Filtr-F7-362x288x35mm-DRT-H-p1766"
@@ -115,31 +115,11 @@
       "produkt": "pieluszki Lupilu rozmiar 1",
       "sklep": "Allegro",
       "nazwa": "Pieluszki Lupilu Premium rozmiar 1 Newborn 2-5 kg 26 szt.",
-      "cena": 13.76,
+      "cena": 13.7,
       "dostawa": 0,
       "ilosc": 26,
       "jednostka": "szt",
-      "link": "https://allegro.pl/produkt/pieluszki-lupilu-premium-rozmiar-1-25-kg-26-szt-1389fa50-7a28-40e6-815d-3c67a770824b?offerId=18373570783"
-    },
-    {
-      "produkt": "pieluszki Lupilu rozmiar 1",
-      "sklep": "Allegro",
-      "nazwa": "Pieluszki Lupilu Premium rozmiar 1 Newborn 2-5 kg 104 szt. (4 x 26)",
-      "cena": 54.99,
-      "dostawa": 0,
-      "ilosc": 104,
-      "jednostka": "szt",
-      "link": "https://allegro.pl/produkt/pieluszki-lupilu-premium-rozmiar-1-25-kg-26-szt-1389fa50-7a28-40e6-815d-3c67a770824b?offerId=17422709585"
-    },
-    {
-      "produkt": "pieluszki Lupilu rozmiar 1",
-      "sklep": "Allegro",
-      "nazwa": "Pieluszki Lupilu Premium rozmiar 1 Newborn 2-5 kg 78 szt. (3 x 26)",
-      "cena": 44.95,
-      "dostawa": 0,
-      "ilosc": 78,
-      "jednostka": "szt",
-      "link": "https://allegro.pl/produkt/pieluszki-lupilu-premium-rozmiar-1-25-kg-26-szt-1389fa50-7a28-40e6-815d-3c67a770824b?offerId=17422709585"
+      "link": "https://allegro.pl/produkt/pieluszki-lupilu-premium-rozmiar-1-25-kg-26-szt-1389fa50-7a28-40e6-815d-3c67a770824b?offerId=18801507276"
     },
     {
       "produkt": "pieluszki Lupilu rozmiar 1",
