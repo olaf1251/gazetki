@@ -12924,6 +12924,93 @@ DESCRIPTION:od 2026-12-28
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
+UID:79df9dc2744b4f011609c4bef9e374239a9354c0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:Kod NOWYROK45 w aplikacji Biek lub Glovo – 45 zł mniej na zam
+ ówienie za min. 180 zł w sklepach Biedronka Express\, tylko 31.12.202
+ 6 i 01.01.2027\, limit 1 raz na konto w każdej aplikacji
+DESCRIPTION:od 2026-12-31
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:bef8b04713c643b0cfdf03f3c70ebc03cbb6ede3@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270110
+SUMMARY:Voucher na start w aplikacji Biek – 30 zł rabatu na pierwsze 
+ zamówienie za min. 90 zł\, dla nowych użytkowników (1. i 2. zamówi
+ enie)\, do odwołania
+DESCRIPTION:od 2026-12-31
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:57225358222d3ae351f10b98063d35cdb9487f89@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270110
+SUMMARY:Voucher na start w aplikacji Biek – darmowa dostawa na zamówi
+ enie za min. 50 zł\, dla nowych użytkowników (1. i 2. zamówienie)\,
+  do odwołania
+DESCRIPTION:od 2026-12-31
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:69051a3dbbebf8f16a8a24cf925c5b64969183dc@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270114
+SUMMARY:Voucher VITA2027 w aplikacji Biek – 10 zł mniej na produkty m
+ arek Vital Fresh i Vitanella za min. 30 zł\, do wyboru z GO2027 i PUPI
+ L2027\, limit 1 użycie na użytkownika\, kody nie łączą się
+DESCRIPTION:od 2026-12-31
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:56a3cea6dae05dd09e937ac60ab0d2b2085cdbd4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270114
+SUMMARY:Voucher GO2027 w aplikacji Biek – 10 zł mniej na produkty mar
+ ek Go Active\, Go Vege i Go Bio za min. 30 zł\, do wyboru z VITA2027 i
+  PUPIL2027\, limit 1 użycie na użytkownika\, kody nie łączą się
+DESCRIPTION:od 2026-12-31
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:f1d818b615751380aa5df35c7aed374d41e5f4da@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270114
+SUMMARY:Voucher PUPIL2027 w aplikacji Biek – 20 zł mniej na produkty 
+ dla zwierząt za min. 70 zł\, do wyboru z VITA2027 i GO2027\, limit 1 
+ użycie na użytkownika\, kody nie łączą się
+DESCRIPTION:od 2026-12-31
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8b63410eab14363bf4991ef710609787cf07ab89@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270110
+SUMMARY:Darmowa dostawa w aplikacji Biek – na zamówienie o wartości 
+ koszyka powyżej 250 zł (bez opłat dodatkowych)\, do odwołania
+DESCRIPTION:od 2026-12-31
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6d34b2c87ac55c0e47b58b2745a6242a06566ecf@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20270101
+SUMMARY:Loteria Coca-Cola „Zadbaj o magię świąt” w Biek Biedronka
+  Express – kup produkt promocyjny Coca-Cola\, zarejestruj paragon na 
+ zadbajomagie.pl i wygraj 100 000 zł
+DESCRIPTION:od 2026-11-02
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
 UID:sprawdzono@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261231

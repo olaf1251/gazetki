@@ -8482,5 +8482,82 @@
   "ofert_widocznych": 0,
   "ofert_zapisanych": 0,
   "uwagi": "Informacja o systemie kaucyjnym (50 gr z logo, 10 gr bez logo); brak ofert produktowych."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 1,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 0,
+  "uwagi": "Okładka: zapowiedź kodu NOWYROK45 (45 zł zniżki w Sylwestra i Nowy Rok) i otwarcia 1 stycznia; oferta zapisana ze strony 3, gdzie są pełne warunki."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 2,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Mapa miast z dostawą Biek/Glovo (m.in. Gdańsk, Sopot, Koszalin, Szczecin, Bydgoszcz, Poznań, Toruń, Olsztyn, Białystok, Warszawa, Łódź, Wrocław, Opole, Lublin, Kraków, Rzeszów, Elbląg); strona informacyjna, bez ofert."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 3,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Kod NOWYROK45: 45 zł mniej na zamówienie za min. 180 zł w aplikacji Biek lub Glovo, obowiązuje 31.12.2026 i 01.01.2027, limit 1 raz na konto w każdej aplikacji; 1.01 otwarte od 12:00."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 4,
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 0,
+  "uwagi": "Reklama aplikacji Biek; ceny na ekranie telefonu (Coca-Cola zero 1,75 l 9,59 zł + kaucja 0,50 zł, ogórki szklarniowe luz 1 kg 7,99 zł, mleko bez laktozy 1,5% 3,49 zł, nazwa ucięta) to przykłady z aplikacji, pominięte, nie oferty gazetki."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 5,
+  "ofert_widocznych": 2,
+  "ofert_zapisanych": 2,
+  "uwagi": "2 vouchery na start w aplikacji Biek dla nowych użytkowników (1. i 2. zamówienie): 30 zł rabatu na pierwsze zamówienie za min. 90 zł oraz darmowa dostawa na zamówienie za min. 50 zł. Brak daty końcowej (do odwołania), przyjęto do=2027-01-09 (+9 dni jak przy poprzednim BIEK)."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 6,
+  "ofert_widocznych": 3,
+  "ofert_zapisanych": 3,
+  "uwagi": "Vouchery kategorialne w aplikacji Biek do 13.01.2027, do wyboru (LUB), limit 1 użycie na użytkownika, kody nie łączą się: VITA2027 -10 zł na Vital Fresh i Vitanella za min. 30 zł; GO2027 -10 zł na Go Active, Go Vege i Go Bio za min. 30 zł; PUPIL2027 -20 zł na produkty dla zwierząt za min. 70 zł."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 7,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Darmowa dostawa w aplikacji Biek na zamówienie za min. 250 zł; przypis: koszyk powyżej 250 zł bez opłat dodatkowych, do odwołania, przyjęto do=2027-01-09 (+9 dni jak przy poprzednim BIEK)."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 8,
+  "ofert_widocznych": 1,
+  "ofert_zapisanych": 1,
+  "uwagi": "Loteria Coca-Cola „Zadbaj o magię świąt” 02.11-31.12.2026: kup produkt promocyjny Coca-Cola w Biek Biedronka Express, zarejestruj paragon na zadbajomagie.pl, nagroda 100 000 zł; bez cen produktów."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 9,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Poza zasięgiem Biek: informacja o dowozie z Biedronki przez Glovo lub Uber Eats; bez oferty cenowej."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 10,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Mapa zasięgu Glovo (ponad 200 miast), wzmianka o darmowej dostawie z Glovo Prime tam, gdzie nie dowozi Biek, bez osobnej oferty cenowej."
+ },
+ {
+  "gazetka": "1f46cf0c-e4ac-4d1f-bce2-e500e9c7075e",
+  "strona": 11,
+  "ofert_widocznych": 0,
+  "ofert_zapisanych": 0,
+  "uwagi": "Mapa zasięgu Uber Eats (168 miast); strona informacyjna, bez ofert."
  }
 ]
