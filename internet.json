@@ -1,5 +1,5 @@
 {
-  "sprawdzono": "2026-12-30",
+  "sprawdzono": "2027-01-01",
   "oferty": [
     {
       "produkt": "tabletki do zmywarki",
@@ -80,16 +80,6 @@
       "ilosc": 25,
       "jednostka": "kg",
       "link": "https://www.leroymerlin.pl/produkty/sol-do-zmiekczacza-wody-w-tabletkach-25-kg-sr-2-5-cm-aquality-86732766.html"
-    },
-    {
-      "produkt": "filtr do rekuperatora",
-      "sklep": "wentsklep.pl",
-      "nazwa": "Oryginalny filtr F7 DEFRO AIR DRT H 362x288x35 mm",
-      "cena": 113.0,
-      "dostawa": null,
-      "ilosc": 1,
-      "jednostka": "szt",
-      "link": "https://wentsklep.pl/oryginalny-filtr-f7-do-defro-air-drt-h-362x288x35-mm-p-5506.html"
     },
     {
       "produkt": "filtr do rekuperatora",
