@@ -2,84 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gazetki//PL
 BEGIN:VEVENT
-UID:1d5816cdd0234587f13de2a4677b0c0d9cb180c0@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Zestaw zimnych ogni klasycznych / neonowych 19 szt. (7 szt. 16 c
- m\, 7 szt. 28 cm\, 5 szt. 40 cm) – od 6\,99 zł/opak.
-DESCRIPTION:od 2026-12-19 | cena 6.99 | szt 1 | jedn 6.99/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:4bb9483b3183d98a7d41cbfcf0ac860cebb9782b@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Zimne ognie kształtki 3 szt. – 8\,99 zł/opak.
-DESCRIPTION:od 2026-12-19 | cena 8.99 | szt 1 | jedn 8.99/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:11ab95866556b2333cb484e928030aecfe1993e2@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Rzymskie ognie 2 szt. 20 strzałów – 9\,99 zł/opak.\, 18+
-DESCRIPTION:od 2026-12-19 | cena 9.99 | szt 1 | jedn 9.99/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:5583d2e67f8396bc7814dfd0a4e271958a2b04ef@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Zestaw sylwestrowy Moonlight (3 rakiety śr. 27 mm\, 4 rakiety 
- śr. 38 mm) – 59\,90 zł/opak.\, 18+
-DESCRIPTION:od 2026-12-19 | cena 59.90 | szt 1 | jedn 59.90/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:16dad0c2e8999839255a51e3544e53b87489fa3c@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wyrzutnia fajerwerków Mountains Stars 48 strzałów kaliber 20 
- mm – 89\,90 zł/opak.\, 18+
-DESCRIPTION:od 2026-12-19 | cena 89.90 | szt 1 | jedn 89.90/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:0ec3f83e02e9776b6d9bb47c391e9b757e2f5413@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wyrzutnia fajerwerków Dreams Show 48 strzałów kaliber 26 mm 
- – 159 zł/opak.\, 18+
-DESCRIPTION:od 2026-12-19 | cena 159 | szt 1 | jedn 159/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:fdeefaca9d653859473a1591386d7d55e34d0cf1@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wyrzutnia fajerwerków Imperator 38 strzałów kaliber 30-48 mm 
- – 299 zł/opak.\, 18+
-DESCRIPTION:od 2026-12-19 | cena 299 | szt 1 | jedn 299/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:ee31255a5995f9f1939d6e382cc223ccaa1f6ce4@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20270101
-SUMMARY:Napój owocowy Tymbark 2 l\, pomarańcza-brzoskwinia\, arbuz lub
-  białe winogrono – 3\,09 zł/szt. przy 2 (było 3\,49)
-DESCRIPTION:od 2026-12-14 | cena 3.09 | szt 2 | jedn 1.55/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:db5429c2ff3088c8a683df6e1473b6c7e5ea0d4c@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261213
@@ -1375,27 +1297,6 @@ DESCRIPTION:od 2026-12-13 | cena 15.99 | szt 1 | jedn 26.65/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:1b75a61e89c67bf3117835a0ab7ed1df71aa0d04@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20270101
-SUMMARY:Napój owocowy Tymbark pomarańcza-brzoskwinia\, arbuz-jabłko l
- ub białe winogrono 2 l – 3\,09 zł/szt. przy 2 (było 3\,49)\, + kau
- cja 0\,50 zł
-DESCRIPTION:od 2026-12-14 | cena 3.09 | szt 2 | jedn 1.55/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:b62b9960f8e2ffa044da91f6a3cd7024af95ab3e@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20270101
-SUMMARY:Sok pomarańczowy Hortex 1 l – 5\,99 zł/szt. (było 6\,49)\, 
- + kaucja 0\,50 zł
-DESCRIPTION:od 2026-11-18 | cena 5.99 | szt 1 | jedn 5.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:7554605f522f762e2d504d985c0517bf12450f5f@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261123
@@ -1414,26 +1315,6 @@ SUMMARY:Pasta do zębów Lacalut Aktiv 75 ml – 10\,99 zł/szt. przy 2
  (było 13\,49)
 DESCRIPTION:od 2026-11-23 | cena 10.99 | szt 2 | jedn 146.53/l
 LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:60b292dcbe227827badf9048fbb5f9c1a8a26361@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20270101
-SUMMARY:Artykuły Alesto\, Nautica i Ocean Sea – 10% taniej z Kartą D
- użej Rodziny w grudniu
-DESCRIPTION:od 2026-12-01
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:245dd47c37e8c9dd3c7eebfba60645a69f111b42@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20270101
-SUMMARY:Kod rabatowy BIEK30 – 30 zł mniej na pierwsze zamówienie za 
- min. 90 zł\, w aplikacji Glovo
-DESCRIPTION:od 2026-12-18
-LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
 UID:c8129261733e477495c27876e7033ac86ebf94f0@gazetki
@@ -1489,17 +1370,6 @@ DESCRIPTION:od 2026-12-21 | cena 29.99 | szt 1 | jedn 29.99/opak.
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:999a2a0d347ed8366a65323a0f8242a8e9208add@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20270101
-SUMMARY:Napój owocowy Tymbark 2 l\, pomarańcza-brzoskwinia\, jabłko-m
- ięta-arbuz lub białe winogrono – 3\,09 zł/szt. przy 2 (było 3\,49
- )\, + kaucja 0\,50 zł
-DESCRIPTION:od 2026-12-14 | cena 3.09 | szt 2 | jedn 1.55/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:948ab57fe09b759f42c1b39c6562d26fa3f56457@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261123
@@ -1508,40 +1378,6 @@ SUMMARY:Chusteczki nawilżane Lupilu 100% bawełny 64 szt.\, różne rod
  zaje – 5\,49 zł/szt. przy 3 (było 6\,99)
 DESCRIPTION:od 2026-11-23 | cena 5.49 | szt 3 | jedn 0.09/chusteczka
 LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:7ea30e38d3cf17e64b3b41878cda781bf8b0e69f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20270101
-SUMMARY:Kod BIEK30 w aplikacji Glovo – 30 zł rabatu na pierwsze zamó
- wienie za min. 90 zł w sklepach Biedronka Express\, tylko w wybranych 
- miastach objętych strefą dostaw
-DESCRIPTION:od 2026-12-21
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:e61b7772d70f54a33c58e45c6fea330bdc11e598@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20270101
-SUMMARY:Kod BIEDRONKA20 w aplikacji Glovo – 20 zł rabatu na pierwsze 
- zakupy za min. 70 zł w sklepach Biedronka\, tylko w wybranych miastach
-  objętych strefą dostaw
-DESCRIPTION:od 2026-12-21
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:6113e19f1f05ea9b614a39bd5974b75889afb043@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20270101
-SUMMARY:Kod BIEDRONKA26 w aplikacji Uber Eats – 20 zł rabatu na każd
- e z 3 pierwszych zamówień za min. 70 zł w sklepach Biedronka\, dla n
- owych użytkowników Uber Eats\, tylko w wybranych miastach objętych s
- trefą dostaw
-DESCRIPTION:od 2026-12-21
-LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
 UID:ea55b877123dd127ca43b34191045b598f0b20b8@gazetki
@@ -1562,65 +1398,6 @@ SUMMARY:Napój bezalkoholowy Piccolo 750 ml mango\, brzoskwinia\, jagoda
   – 7\,35 zł/szt. przy 2\, drugi 52% taniej (było 9\,99)\, mieszaj d
  owolnie
 DESCRIPTION:od 2026-12-22 | cena 7.35 | szt 2 | jedn 9.80/l
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:0879c7823bb90eef6da2256450555014ad9652e0@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Zestaw fontann Volcano 4 szt. – 19\,99 zł/opak.
-DESCRIPTION:od 2026-12-19 | cena 19.99 | szt 1 | jedn 19.99/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:acfe23e64403d62e6bdf6a50bd00ea0b65d01423@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Zestaw sylwestrowy Moonlight\, 3 rakiety o śr. 27 mm i 4 rakiet
- y o śr. 38 mm – 59\,90 zł/opak.
-DESCRIPTION:od 2026-12-19 | cena 59.90 | szt 1 | jedn 59.90/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:0a5ccad55083878f4010e016273f6f155912ff5f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wyrzutnia Asteroid\, 25 strzałów\, kaliber 20 mm – 49\,99 z
- ł/opak.
-DESCRIPTION:od 2026-12-19 | cena 49.99 | szt 1 | jedn 49.99/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:d74f264e32a35f8ef534d11449a03ec0d603af2e@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wyrzutnia Sky Vandal\, 19 strzałów\, kaliber 30 mm – 99\,00 
- zł/opak.
-DESCRIPTION:od 2026-12-19 | cena 99.00 | szt 1 | jedn 99.00/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:6b002698fb159d0ff8e07d1f6ec959bf18b281a9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wyrzutnia Speed Show\, 28 strzałów\, kaliber 30 mm – 149\,00
-  zł/opak.
-DESCRIPTION:od 2026-12-19 | cena 149.00 | szt 1 | jedn 149.00/opak.
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:977932c8a0fc5788d9cd336c3d6150d7660da092@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wyrzutnia Emperor\, 54 strzały\, kaliber 25 mm-48 mm – 349\,0
- 0 zł/opak.
-DESCRIPTION:od 2026-12-19 | cena 349.00 | szt 1 | jedn 349.00/opak.
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
@@ -3002,15 +2779,6 @@ DESCRIPTION:od 2026-12-28 | cena 11.99 | szt 1 | jedn 11.99/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:f360379889e9783f1a7e8979a9fec912cd3b76f0@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wszystkie chipsy i chrupki – 2+1 za grosz
-DESCRIPTION:od 2026-12-28
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:90c2875fb1edaba988dd3cd67859241645dad1a5@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -3038,26 +2806,6 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:Mleko UHT 3\,2% Mlekovita Łączka 1 l – 1\,99 zł/szt. przy 6
   (było 3\,99)\, z kuponem Lidl Plus\, limit 12
 DESCRIPTION:od 2026-12-28 | cena 1.99 | szt 6 | jedn 1.99/l
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:c471ead716e348650dee118128ba3ac6fee36b91@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wszystkie chipsy i chrupki – 2+1 za grosz\, trzecie najtańsze
-  za grosz\, limit 3 opak. za grosz
-DESCRIPTION:od 2026-12-28
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:c4a0d9b1be16709da508234f2c4add9beba12a8f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Ser Camembert Pilos 120 g – 2\,79 zł/opak. przy 2 (było 3\,9
- 9)\, z aplikacją Lidl Plus\, limit 6
-DESCRIPTION:od 2026-12-28 | cena 2.79 | szt 2 | jedn 23.25/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -3249,96 +2997,6 @@ DESCRIPTION:od 2026-12-28 | cena 5.49 | szt 2 | jedn 49.91/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:06a47e4cb884fdc0bc933373453468d12cabb532@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wołowina ligawa Rzeźnik 1 kg – 54\,99 zł/kg (było 59\,99)\
- , limit 3 kg
-DESCRIPTION:od 2026-12-28 | cena 54.99 | szt 1 | jedn 54.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:b388d3a8422ca81cbd60a1e6616744116552667d@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Mięso mielone z polskiego kurczaka Biesiadnego bez antybiotykó
- w Rzeźnik 400 g – 9\,99 zł/opak. (było 12\,99)\, limit 3
-DESCRIPTION:od 2026-12-28 | cena 9.99 | szt 1 | jedn 24.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:4a13e9a3283ba2486605e0eef15a7387b097daeb@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Golonka z indyka Rzeźnik 1 kg – 12\,99 zł/kg (było 16\,99)\
- , limit 3 kg
-DESCRIPTION:od 2026-12-28 | cena 12.99 | szt 1 | jedn 12.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:844e1bda48e37f3833289e171a14d868e45ad8af@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Rolada indycza z pietruszką Rzeźnik 600 g – 14\,99 zł/opak.
-  (było 19\,99)\, limit 3
-DESCRIPTION:od 2026-12-28 | cena 14.99 | szt 1 | jedn 24.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:7aa0a6c64ad512953d15efe2129c58a0b423384f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Schab w plastrach bez kości XXL Rzeźnik 700 g – 19\,99 zł/o
- pak. (było 22\,99)\, limit 4
-DESCRIPTION:od 2026-12-28 | cena 19.99 | szt 1 | jedn 28.56/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:feaba211881ec10b4109398465d542fdfa1457cb@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Flaki wołowe Rzeźnik 500 g – 8\,99 zł/opak. (było 10\,99)\
- , limit 4
-DESCRIPTION:od 2026-12-28 | cena 8.99 | szt 1 | jedn 17.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:8bf34178cdaa39967f48a88dbc193b03d89514ce@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Filet z piersi kaczki ze skórą Rzeźnik 1 kg – 28\,99 zł/kg
-  (było 34\,99)\, limit 3 kg
-DESCRIPTION:od 2026-12-28 | cena 28.99 | szt 1 | jedn 28.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:86365eea25df34509ff5ab59f723db487e46fc26@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Nogi z kaczki Rzeźnik 1 kg – 28\,99 zł/kg (było 32\,99)\, l
- imit 3 kg
-DESCRIPTION:od 2026-12-28 | cena 28.99 | szt 1 | jedn 28.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:da244686a7626a7484afbee99cfb4c0fe2acc2a2@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Ser camembert Pilos 120 g – 2\,79 zł/opak. przy 2 (było 3\,9
- 9)\, limit 6\, z aplikacją Lidl Plus\, tylko w wybranych sklepach
-DESCRIPTION:od 2026-12-28 | cena 2.79 | szt 2 | jedn 23.25/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:14b0717ea6ba320618bc8595d65761ad7c6b5625@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -3434,16 +3092,6 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:Krążki cebulowe mrożone Let's Have a Party! 450 g – 9\,99 z
  ł/szt.
 DESCRIPTION:od 2026-12-28 | cena 9.99 | szt 1 | jedn 22.20/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:1953c087c25718dcefa6429987736c52dc66c971@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Przyprawa Pomysł na... Air Fryer Winiary 25-70 g\, różne rodz
- aje – 2\,85 zł/szt. przy 2 (było 3\,99)
-DESCRIPTION:od 2026-12-28 | cena 2.85 | szt 2 | jedn 114.00/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -4129,16 +3777,6 @@ SUMMARY:Pieluszki Dada Extra Care\, wszystkie rozmiary\, widoczne 1 (2-5
   kg)\, 2 (3-6 kg)\, 3 (4-9 kg)\, 4 (7-16 kg\, mega paka 80 pieluszek)\,
   5 (15-25 kg\, mega paka 68 pieluszek) – drugi za 5 zł\, tańszy za 
  5 zł\, z kartą\, limit dzienny 2 opak. za 5 zł
-DESCRIPTION:od 2026-12-28
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:2013b24dd142fec24ae142920f9f765bda82a09c@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Lody Marletto 900-1000 ml\, wszystkie – 1+1 gratis\, tańszy g
- ratis\, z kartą\, limit dzienny 2 szt. gratis
 DESCRIPTION:od 2026-12-28
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
@@ -8146,16 +7784,6 @@ DESCRIPTION:od 2026-12-30 | cena 7.99 | szt 2 | jedn 15.98/kg
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:71aad8b29f50d376dfbb4c902dd081670e9b965a@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Tatar wołowy Kraina Mięs 200 g – 4\,99 zł/szt. przy 2\, 1+1
-  gratis\, z kartą\, limit dzienny 2 szt. gratis
-DESCRIPTION:od 2026-12-30 | cena 4.99 | szt 2 | jedn 24.95/kg wołowego
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
 UID:afbf28149393080e7d8b47dd5e96894d7a414cf3@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -8292,16 +7920,6 @@ DESCRIPTION:od 2026-12-30 | cena 4.59 | szt 1 | jedn 45.90/kg
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:dd829470e8662e56a9171bb07c6f9e8824608976@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Tatar wołowy Kraina Mięs 200 g – 4\,99 zł/szt. przy 2\, 1+1
-  gratis (było 9\,99)\, z kartą\, limit dzienny 2 szt. gratis
-DESCRIPTION:od 2026-12-30 | cena 4.99 | szt 2 | jedn 24.95/kg wołowego
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
 UID:8da36eb97efcfab603ac6bd9c89b636da29dbdf0@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -8392,27 +8010,6 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:Produkty chłodzone Yeemy wszystkie (drobiowe panierowane) – d
  rugi 50% taniej\, drugi tańszy produkt 50% taniej\, mieszaj dowolnie
 DESCRIPTION:od 2026-12-30
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:7a2cb0caa02d4250396a2b8375a5f6f5582a9a5b@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Lody Marletto 900-1000 ml – 1+1 gratis\, tańszy produkt grati
- s\, z kartą\, limit dzienny 2 szt. gratis\, mieszaj dowolnie
-DESCRIPTION:od 2026-12-30
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:f67161c3777b4e60464ad34430d501ca772892be@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Kawa ziarnista Dallmayr Home Barista 1 kg Caffè Crema Dolce/Caf
- fè Crema Forte – 1+1 gratis\, średnio 40\,00 zł/szt. przy 2 (było
-  79\,99)\, z kartą\, limit dzienny 2 szt. gratis
-DESCRIPTION:od 2026-12-30 | cena 40.00 | szt 2 | jedn 40.00/kg
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
@@ -8570,17 +8167,6 @@ SUMMARY:Wszystkie produkty Bakello – 2+1 gratis\, mieszaj dowolnie\, n
  ajtańszy gratis\, z kartą lub apką\, limit dzienny 2 gratis na kart
  ę
 DESCRIPTION:od 2026-12-30
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:387c9be9ebecc2720e7955e4243781a49f013855@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Wszystkie bakalie BakaD'Or – 2+2 gratis\, mieszaj dowolnie\, 2
-  najtańsze gratis\, z kartą lub apką\, limit dzienny 4 gratis na kar
- tę\, tylko 31.12
-DESCRIPTION:od 2026-12-31
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
@@ -9130,16 +8716,6 @@ DESCRIPTION:od 2026-12-30 | cena 16.99 | szt 1 | jedn 16.99/kg
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:1d7ae36b05782ba7f3a7dd68479f823a65efd3dc@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Banany na wagę – 2\,99 zł/kg (było 6\,99)\, tylko z aplikac
- ją\, limit łączny 2 kg na konto\, tylko w czwartek 31.12
-DESCRIPTION:od 2026-12-31 | cena 2.99 | szt 1 | jedn 2.99/kg
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
 UID:d2a71fb131f6c3c336260a4ebfd8528386f92c0e@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -9350,17 +8926,6 @@ SUMMARY:Ćwiartka kurczaka świeża pakowana próżniowo Kraina Mięs
  – 4\,99 zł/kg (było 10\,49)\, tylko w wybranych sklepach (bez lady 
  tradycyjnej)
 DESCRIPTION:od 2026-12-30 | cena 4.99 | szt 1 | jedn 4.99/kg mięsa
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
-UID:499edf6e81c5ad8f374896d8503fe84e31755f86@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Tatar wołowy Kraina Mięs 200 g – 4\,99 zł/szt. przy 2\, 1+1
-  gratis (było 9\,99)\, z kartą lub aplikacją\, limit dzienny 2 szt. 
- gratis na kartę\, sklepy bez lady tradycyjnej
-DESCRIPTION:od 2026-12-30 | cena 4.99 | szt 2 | jedn 24.95/kg wołowego
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
@@ -11474,16 +11039,6 @@ DESCRIPTION:od 2026-12-30 | cena 17.99 | szt 1 | jedn 1.50/szt.
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:144182329e74b071ca2927133d660c4b4e3ce39b@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Masło ekstra 83% Pilos 200 g – 1\,99 zł/opak. przy zakupie 3
-  (było 4\,99)\, z kuponem Lidl Plus
-DESCRIPTION:od 2026-12-30 | cena 1.99 | szt 3 | jedn 9.95/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:916929895fb16cb75e135ea2746645b612de3a9e@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -11503,16 +11058,6 @@ DESCRIPTION:od 2026-12-30
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:c0e94a3633b12cd2b9bd1da0dd4063ceb25f32f0@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Karkówka wieprzowa bez kości Rzeźnik 1 kg – 11\,99 zł/kg (
- było 18\,49)\, z kuponem Lidl Plus
-DESCRIPTION:od 2026-12-30 | cena 11.99 | szt 1 | jedn 11.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:4cc136a8c658305cb95bd67381556090495745cf@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -11520,36 +11065,6 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:Filety z piersi kurczaka polski kurczak XXL Rzeźnik 1 kg – 12
  \,99 zł/kg (było 24\,80)\, z kuponem Lidl Plus
 DESCRIPTION:od 2026-12-30 | cena 12.99 | szt 1 | jedn 12.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:fc49421c7b3d8ee3f3ec00c58b0e08a950f8ee8c@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Chipsy i chrupki wszystkie – 2+1 za grosz (trzecie\, najtańsz
- e za grosz)
-DESCRIPTION:od 2026-12-28
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:33b8d661e23888f3d454a83c7ca3528814b3ba5b@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Piwo 0\,0% w butelce wszystkie (warianty bezalkoholowe) – 8 w 
- cenie 4\, z kuponem Lidl Plus
-DESCRIPTION:od 2026-12-30
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:dba148dff908aa22684eba18299768572a376b2e@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Karkówka wieprzowa bez kości Rzeźnik 1 kg – 11\,99 zł/kg (
- było 18\,49)\, z kuponem Lidl Plus\, limit 3 kg na kupon
-DESCRIPTION:od 2026-12-30 | cena 11.99 | szt 1 | jedn 11.99/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -11573,57 +11088,6 @@ DESCRIPTION:od 2026-12-28 | cena 4.99 | szt 1 | jedn 49.90/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:4aee3444c53a0b3412eaabd873a2a06e4296a684@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Tatar wołowy Sokołów 200 g – 4\,99 zł/opak. przy zakupie 2
-  (było 9\,99)\, z aplikacją Lidl Plus\, limit 4 opak.
-DESCRIPTION:od 2026-12-30 | cena 4.99 | szt 2 | jedn 24.95/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:fbaa33f9b9a0e068ba6fad528b351d85e05b38f8@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Chipsy i chrupki wszystkie – 2+1 za grosz (trzecie\, najtańsz
- e za grosz\, miksuj dowolnie)\, limit 3 opak. za grosz na paragon
-DESCRIPTION:od 2026-12-28
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:3db74ab080d5963b281c2e31ce73eefc9dd34c22@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Piwo 0\,0% w butelce wszystkie (warianty bezalkoholowe\, miksuj 
- dowolnie) – 8 w cenie 4\, z kuponem Lidl Plus\, limit 24 but. na kupo
- n
-DESCRIPTION:od 2026-12-30
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:876d684ac6fa648be1213f087f053883e9958fec@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Masło ekstra 83% Pilos 200 g – 1\,99 zł/opak. przy zakupie 3
-  (było 4\,99)\, z kuponem Lidl Plus\, limit 3 opak. na kupon
-DESCRIPTION:od 2026-12-30 | cena 1.99 | szt 3 | jedn 9.95/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:31447ac57eef3fb146561f0dbcee055959a20324@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Ser mozzarella Pilos 125 g – 1\,49 zł/opak. przy 2+2 gratis (
- było 2\,99)\, z kuponem Lidl Plus\, limit 4 opak. gratis na kupon
-DESCRIPTION:od 2026-12-30 | cena 1.49 | szt 4 | jedn 11.92/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:6f0bf8cd211e49d827766b00aa050b8a482e6c98@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -11631,16 +11095,6 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:Ser gouda i edam w plastrach XXL Pilos 2 x 250 g – 7\,99 zł/o
  pak. przy zakupie 2 (było 14\,99)\, limit 6 opak. na paragon
 DESCRIPTION:od 2026-12-30 | cena 7.99 | szt 2 | jedn 15.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:55134f409a5d827cd5e29a3aa16cf985b4b68845@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Ser camembert Pilos 120 g – 2\,79 zł/opak. przy zakupie 2 (by
- ło 3\,99)\, z aplikacją Lidl Plus\, limit 6 opak.
-DESCRIPTION:od 2026-12-28 | cena 2.79 | szt 2 | jedn 23.25/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -11652,16 +11106,6 @@ SUMMARY:Łosoś norweski w plastrach wędzony na zimno Nautica 100 g –
   5\,99 zł/opak. przy 1+1 gratis (było 11\,99)\, z kuponem Lidl Plus\,
   limit 2 opak. gratis na kupon
 DESCRIPTION:od 2026-12-30 | cena 5.99 | szt 2 | jedn 59.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:bdf5aacae4ee0eb1c0667054400e41883c1b15a3@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Krewetki mrożone Ocean Sea wszystkie – drugi\, tańszy produk
- t -70% (miksuj dowolnie)\, z kuponem Lidl Plus\, limit 4 opak. na kupon
-DESCRIPTION:od 2026-12-30
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -11702,17 +11146,6 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:Pomidory malinowe polskie Jedyne Malinowe luzem 1 kg – 16\,99 
  zł/kg (było 24\,99)\, z kuponem Lidl Plus\, limit 2 kg na kupon
 DESCRIPTION:od 2026-12-30 | cena 16.99 | szt 1 | jedn 16.99/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:c72aa28f81d2c882253bf9e4288f0ed77fd9cd7b@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Pistacje kalifornijskie Alesto 250 g prażone i solone lub praż
- one bez soli – 11\,66 zł/opak. przy 2+1 gratis (było 17\,49)\, z ku
- ponem Lidl Plus\, limit 3 opak. gratis na kupon
-DESCRIPTION:od 2026-12-30 | cena 11.66 | szt 3 | jedn 46.64/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -12252,16 +11685,6 @@ DESCRIPTION:od 2026-12-30 | cena 18.99 | szt 1 | jedn 18.99/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:387175e2ba89d145fc36270dc867d216c84c795f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Tatar wołowy Sokołów 200 g – 4\,99 zł/opak. przy 2 (było 
- 9\,99)\, z aplikacją Lidl Plus\, limit 4
-DESCRIPTION:od 2026-12-30 | cena 4.99 | szt 2 | jedn 25.00/kg wołowego
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:5eae42d89e1bd0d613c9685ab8fc29423dda693e@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -12470,16 +11893,6 @@ DESCRIPTION:od 2026-12-30 | cena 12.59 | szt 1 | jedn 104.90/kg wędliny
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:e494edb202cfd3f41b4b46c36e93324a62e5e0cd@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Camembert Pilos 120 g – 2\,79 zł/szt. przy 2 (było 3\,99)\, 
- z aplikacją Lidl Plus\, limit 6
-DESCRIPTION:od 2026-12-28 | cena 2.79 | szt 2 | jedn 23.30/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:1fbdc392f773d4a3c6cf562e9a8ebb048123d251@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -12507,16 +11920,6 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:Mozzarella tarta XXL Pilos 500 g – 12\,99 zł/szt. (było 13\,
  99)\, limit 6
 DESCRIPTION:od 2026-12-30 | cena 12.99 | szt 1 | jedn 25.98/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:3ab486fbd22ee3482871a86f4671d95b562b254f@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Mozzarella Pilos 125 g – 1\,49 zł/szt. przy 4\, 2+2 gratis (b
- yło 2\,99)\, z kuponem Lidl Plus\, limit 4 opak. gratis na kupon
-DESCRIPTION:od 2026-12-30 | cena 1.49 | szt 4 | jedn 11.90/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -12600,16 +12003,6 @@ DESCRIPTION:od 2026-12-30 | cena 47.45 | szt 1 | jedn 94.90/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:94042ad3fc38a9bf391c4cd09541b34e570a6e91@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Polędwica z dorsza atlantyckiego Targ Rybny Lidla 100 g – 7\,
- 99 zł/100 g (było 9\,99)\, limit 3 kg
-DESCRIPTION:od 2026-12-30 | cena 7.99 | szt 1 | jedn 79.90/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:333f229bc6d1119f4f7203f09fddbada0a9b9b9b@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -12641,16 +12034,6 @@ DESCRIPTION:od 2026-12-28 | cena 19.99 | szt 2 | jedn 39.98/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
-UID:689d2081effbc5d7e4a1115f98f9aff6da304fc8@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Krewetki mrożone Ocean Sea wszystkie – drugi\, tańszy produk
- t -70%\, z kuponem Lidl Plus\, limit 4 na kupon
-DESCRIPTION:od 2026-12-30
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
 UID:1bc4f306db8ae7448c8fbb5f17740341b6008575@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -12668,17 +12051,6 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:Sok Solevita 1 l wszystkie rodzaje – 2 + 1 za grosz (trzeci na
  jtańszy za grosz)\, limit 4 opak. na paragon
 DESCRIPTION:od 2026-12-30
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:2e32c08b3e236b1504aab465b98729e696e747aa@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20270101
-SUMMARY:Pistacje kalifornijskie Alesto 250 g – 2 + 1 gratis z kuponem 
- Lidl Plus (cena poza promocją 17\,49 zł/opak.\, śr. 11\,66 zł/opak.
- )\, limit 3 opak. gratis na kupon
-DESCRIPTION:od 2026-12-30 | cena 11.66 | szt 3 | jedn 46.64/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -12819,26 +12191,6 @@ SUMMARY:Danie gotowe w słoiku Pudliszki 610 g\, gołąbki\, klopsiki lu
  b fasolka po bretońsku – 8\,79 zł/szt. przy 2 (było 10\,49)\, -16%
   przy 2
 DESCRIPTION:od 2026-12-30 | cena 8.79 | szt 2 | jedn 14.41/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:fd1cccc168cc2dda6648725f7b189a3fab232c2c@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Przyprawa Pomysł na... Air Fryer Winiary 25 g\, różne rodzaje
-  – 2\,85 zł/szt. przy 3 (było 3\,99)
-DESCRIPTION:od 2026-12-28 | cena 2.85 | szt 3 | jedn 114.00/kg
-LOCATION:todo.gazetka_lidla
-END:VEVENT
-BEGIN:VEVENT
-UID:6fa35ce67f52b8391e324ca2ee9f460fc2fc0bc9@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Przyprawa Pomysł na... Air Fryer Winiary 70 g\, różne rodzaje
-  – 2\,85 zł/szt. przy 3 (było 3\,99)
-DESCRIPTION:od 2026-12-28 | cena 2.85 | szt 3 | jedn 40.71/kg
 LOCATION:todo.gazetka_lidla
 END:VEVENT
 BEGIN:VEVENT
@@ -13000,21 +12352,10 @@ DESCRIPTION:od 2026-12-31
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
-UID:6d34b2c87ac55c0e47b58b2745a6242a06566ecf@gazetki
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20270101
-SUMMARY:Loteria Coca-Cola „Zadbaj o magię świąt” w Biek Biedronka
-  Express – kup produkt promocyjny Coca-Cola\, zarejestruj paragon na 
- zadbajomagie.pl i wygraj 100 000 zł
-DESCRIPTION:od 2026-11-02
-LOCATION:todo.gazetka_biedronki
-END:VEVENT
-BEGIN:VEVENT
 UID:sprawdzono@gazetki
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:Sprawdzono gazetki
 LOCATION:sprawdzono
 END:VEVENT

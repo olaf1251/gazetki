@@ -1,62 +1,6 @@
 {
- "sprawdzono": "2026-12-31",
+ "sprawdzono": "2027-01-01",
  "oferty": [
-  {
-   "sklep": "B",
-   "nazwa": "Zestaw zimnych ogni klasycznych / neonowych 19 szt. (7 szt. 16 cm, 7 szt. 28 cm, 5 szt. 40 cm) – od 6,99 zł/opak.",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 6.99 | szt 1 | jedn 6.99/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Zimne ognie kształtki 3 szt. – 8,99 zł/opak.",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 8.99 | szt 1 | jedn 8.99/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Rzymskie ognie 2 szt. 20 strzałów – 9,99 zł/opak., 18+",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 9.99 | szt 1 | jedn 9.99/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Zestaw sylwestrowy Moonlight (3 rakiety śr. 27 mm, 4 rakiety śr. 38 mm) – 59,90 zł/opak., 18+",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 59.90 | szt 1 | jedn 59.90/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Wyrzutnia fajerwerków Mountains Stars 48 strzałów kaliber 20 mm – 89,90 zł/opak., 18+",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 89.90 | szt 1 | jedn 89.90/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Wyrzutnia fajerwerków Dreams Show 48 strzałów kaliber 26 mm – 159 zł/opak., 18+",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 159 | szt 1 | jedn 159/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Wyrzutnia fajerwerków Imperator 38 strzałów kaliber 30-48 mm – 299 zł/opak., 18+",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 299 | szt 1 | jedn 299/opak."
-  },
-  {
-   "do": "2026-12-31",
-   "nazwa": "Napój owocowy Tymbark 2 l, pomarańcza-brzoskwinia, arbuz lub białe winogrono – 3,09 zł/szt. przy 2 (było 3,49)",
-   "od": "2026-12-14",
-   "opis": "od 2026-12-14 | cena 3.09 | szt 2 | jedn 1.55/l",
-   "sklep": "L"
-  },
   {
    "sklep": "L",
    "nazwa": "Ciastka Delicje Szampańskie o smaku pomarańczowym 147 g – 4,99 zł/szt. (było 5,99)",
@@ -1081,20 +1025,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Napój owocowy Tymbark pomarańcza-brzoskwinia, arbuz-jabłko lub białe winogrono 2 l – 3,09 zł/szt. przy 2 (było 3,49), + kaucja 0,50 zł",
-   "od": "2026-12-14",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-14 | cena 3.09 | szt 2 | jedn 1.55/l"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Sok pomarańczowy Hortex 1 l – 5,99 zł/szt. (było 6,49), + kaucja 0,50 zł",
-   "od": "2026-11-18",
-   "do": "2026-12-31",
-   "opis": "od 2026-11-18 | cena 5.99 | szt 1 | jedn 5.99/l"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Chusteczki nawilżane dla dzieci Lupilu 100% bawełny, 64 szt., różne rodzaje – 5,49 zł/szt. przy 3 (było 6,99)",
    "od": "2026-11-23",
    "do": "2027-01-23",
@@ -1106,20 +1036,6 @@
    "od": "2026-11-23",
    "opis": "od 2026-11-23 | cena 10.99 | szt 2 | jedn 146.53/l",
    "sklep": "L"
-  },
-  {
-   "do": "2026-12-31",
-   "nazwa": "Artykuły Alesto, Nautica i Ocean Sea – 10% taniej z Kartą Dużej Rodziny w grudniu",
-   "od": "2026-12-01",
-   "opis": "od 2026-12-01",
-   "sklep": "L"
-  },
-  {
-   "do": "2026-12-31",
-   "nazwa": "Kod rabatowy BIEK30 – 30 zł mniej na pierwsze zamówienie za min. 90 zł, w aplikacji Glovo",
-   "od": "2026-12-18",
-   "opis": "od 2026-12-18",
-   "sklep": "B"
   },
   {
    "sklep": "B",
@@ -1157,13 +1073,6 @@
    "opis": "od 2026-12-21 | cena 29.99 | szt 1 | jedn 29.99/opak."
   },
   {
-   "do": "2026-12-31",
-   "nazwa": "Napój owocowy Tymbark 2 l, pomarańcza-brzoskwinia, jabłko-mięta-arbuz lub białe winogrono – 3,09 zł/szt. przy 2 (było 3,49), + kaucja 0,50 zł",
-   "od": "2026-12-14",
-   "opis": "od 2026-12-14 | cena 3.09 | szt 2 | jedn 1.55/l",
-   "sklep": "L"
-  },
-  {
    "sklep": "L",
    "nazwa": "Chusteczki nawilżane Lupilu 100% bawełny 64 szt., różne rodzaje – 5,49 zł/szt. przy 3 (było 6,99)",
    "od": "2026-11-23",
@@ -1179,27 +1088,6 @@
   },
   {
    "sklep": "B",
-   "nazwa": "Kod BIEK30 w aplikacji Glovo – 30 zł rabatu na pierwsze zamówienie za min. 90 zł w sklepach Biedronka Express, tylko w wybranych miastach objętych strefą dostaw",
-   "od": "2026-12-21",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-21"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Kod BIEDRONKA20 w aplikacji Glovo – 20 zł rabatu na pierwsze zakupy za min. 70 zł w sklepach Biedronka, tylko w wybranych miastach objętych strefą dostaw",
-   "od": "2026-12-21",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-21"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Kod BIEDRONKA26 w aplikacji Uber Eats – 20 zł rabatu na każde z 3 pierwszych zamówień za min. 70 zł w sklepach Biedronka, dla nowych użytkowników Uber Eats, tylko w wybranych miastach objętych strefą dostaw",
-   "od": "2026-12-21",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-21"
-  },
-  {
-   "sklep": "B",
    "nazwa": "Napój bezalkoholowy truskawka Piccolo 750 ml – 7,35 zł/szt. przy zakupie 2 (było 9,99), mieszaj dowolnie",
    "od": "2026-12-22",
    "do": "2027-01-03",
@@ -1211,48 +1099,6 @@
    "od": "2026-12-22",
    "do": "2027-01-03",
    "opis": "od 2026-12-22 | cena 7.35 | szt 2 | jedn 9.80/l"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Zestaw fontann Volcano 4 szt. – 19,99 zł/opak.",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 19.99 | szt 1 | jedn 19.99/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Zestaw sylwestrowy Moonlight, 3 rakiety o śr. 27 mm i 4 rakiety o śr. 38 mm – 59,90 zł/opak.",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 59.90 | szt 1 | jedn 59.90/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Wyrzutnia Asteroid, 25 strzałów, kaliber 20 mm – 49,99 zł/opak.",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 49.99 | szt 1 | jedn 49.99/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Wyrzutnia Sky Vandal, 19 strzałów, kaliber 30 mm – 99,00 zł/opak.",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 99.00 | szt 1 | jedn 99.00/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Wyrzutnia Speed Show, 28 strzałów, kaliber 30 mm – 149,00 zł/opak.",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 149.00 | szt 1 | jedn 149.00/opak."
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Wyrzutnia Emperor, 54 strzały, kaliber 25 mm-48 mm – 349,00 zł/opak.",
-   "od": "2026-12-19",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-19 | cena 349.00 | szt 1 | jedn 349.00/opak."
   },
   {
    "sklep": "L",
@@ -2334,13 +2180,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Wszystkie chipsy i chrupki – 2+1 za grosz",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Mleko UHT 3,2% Mlekovita Łączka 1 l – 1,99 zł/szt. przy 6 (było 3,99), z kuponem Lidl Plus",
    "od": "2026-12-28",
    "do": "2027-01-02",
@@ -2362,24 +2201,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Wszystkie chipsy i chrupki – 2+1 za grosz, trzecie najtańsze za grosz, limit 3 opak. za grosz",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Papryka czerwona luzem 1 kg – 11,99 zł/kg (było 19,99)",
    "od": "2026-12-28",
    "do": "2027-01-02",
    "opis": "od 2026-12-28 | cena 11.99 | szt 1 | jedn 11.99/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ser Camembert Pilos 120 g – 2,79 zł/opak. przy 2 (było 3,99), z aplikacją Lidl Plus, limit 6",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 2.79 | szt 2 | jedn 23.25/kg"
   },
   {
    "sklep": "L",
@@ -2523,69 +2348,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Wołowina ligawa Rzeźnik 1 kg – 54,99 zł/kg (było 59,99), limit 3 kg",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 54.99 | szt 1 | jedn 54.99/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Mięso mielone z polskiego kurczaka Biesiadnego bez antybiotyków Rzeźnik 400 g – 9,99 zł/opak. (było 12,99), limit 3",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 24.98/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Golonka z indyka Rzeźnik 1 kg – 12,99 zł/kg (było 16,99), limit 3 kg",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 12.99 | szt 1 | jedn 12.99/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Rolada indycza z pietruszką Rzeźnik 600 g – 14,99 zł/opak. (było 19,99), limit 3",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 14.99 | szt 1 | jedn 24.98/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Schab w plastrach bez kości XXL Rzeźnik 700 g – 19,99 zł/opak. (było 22,99), limit 4",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 19.99 | szt 1 | jedn 28.56/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Flaki wołowe Rzeźnik 500 g – 8,99 zł/opak. (było 10,99), limit 4",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 8.99 | szt 1 | jedn 17.98/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Filet z piersi kaczki ze skórą Rzeźnik 1 kg – 28,99 zł/kg (było 34,99), limit 3 kg",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 28.99 | szt 1 | jedn 28.99/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Nogi z kaczki Rzeźnik 1 kg – 28,99 zł/kg (było 32,99), limit 3 kg",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 28.99 | szt 1 | jedn 28.99/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ser camembert Pilos 120 g – 2,79 zł/opak. przy 2 (było 3,99), limit 6, z aplikacją Lidl Plus, tylko w wybranych sklepach",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 2.79 | szt 2 | jedn 23.25/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Łosoś atlantycki filet ze skórą XXL 100 g – 4,99 zł/100 g (było 6,99), limit 3 kg",
    "od": "2026-12-28",
    "do": "2027-01-02",
@@ -2653,13 +2415,6 @@
    "od": "2026-12-28",
    "do": "2027-01-02",
    "opis": "od 2026-12-28 | cena 9.99 | szt 1 | jedn 22.20/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Przyprawa Pomysł na... Air Fryer Winiary 25-70 g, różne rodzaje – 2,85 zł/szt. przy 2 (było 3,99)",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 2.85 | szt 2 | jedn 114.00/kg"
   },
   {
    "sklep": "L",
@@ -3156,13 +2911,6 @@
    "nazwa": "Pieluszki Dada Extra Care, wszystkie rozmiary, widoczne 1 (2-5 kg), 2 (3-6 kg), 3 (4-9 kg), 4 (7-16 kg, mega paka 80 pieluszek), 5 (15-25 kg, mega paka 68 pieluszek) – drugi za 5 zł, tańszy za 5 zł, z kartą, limit dzienny 2 opak. za 5 zł",
    "od": "2026-12-28",
    "do": "2027-01-02",
-   "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Lody Marletto 900-1000 ml, wszystkie – 1+1 gratis, tańszy gratis, z kartą, limit dzienny 2 szt. gratis",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
    "opis": "od 2026-12-28"
   },
   {
@@ -6008,13 +5756,6 @@
    "sklep": "B"
   },
   {
-   "do": "2026-12-31",
-   "nazwa": "Tatar wołowy Kraina Mięs 200 g – 4,99 zł/szt. przy 2, 1+1 gratis, z kartą, limit dzienny 2 szt. gratis",
-   "od": "2026-12-30",
-   "opis": "od 2026-12-30 | cena 4.99 | szt 2 | jedn 24.95/kg wołowego",
-   "sklep": "B"
-  },
-  {
    "do": "2027-01-02",
    "nazwa": "Masło Ekstra z Polskiej Mleczarni lub Masło Ekstra Polmlek 200 g – 1,99 zł/szt. przy 3, 66% taniej przy zakupie 3, z kartą, limit dzienny 3, mieszaj dowolnie",
    "od": "2026-12-30",
@@ -6113,13 +5854,6 @@
    "sklep": "B"
   },
   {
-   "do": "2026-12-31",
-   "nazwa": "Tatar wołowy Kraina Mięs 200 g – 4,99 zł/szt. przy 2, 1+1 gratis (było 9,99), z kartą, limit dzienny 2 szt. gratis",
-   "od": "2026-12-30",
-   "opis": "od 2026-12-30 | cena 4.99 | szt 2 | jedn 24.95/kg wołowego",
-   "sklep": "B"
-  },
-  {
    "do": "2027-01-02",
    "nazwa": "Kabanosy paczkowane wszystkie – drugi za 1 zł, drugi tańszy produkt za 1 zł, z kartą, limit dzienny 3 szt. za 1 zł, mieszaj dowolnie",
    "od": "2026-12-30",
@@ -6187,20 +5921,6 @@
    "nazwa": "Produkty chłodzone Yeemy wszystkie (drobiowe panierowane) – drugi 50% taniej, drugi tańszy produkt 50% taniej, mieszaj dowolnie",
    "od": "2026-12-30",
    "opis": "od 2026-12-30",
-   "sklep": "B"
-  },
-  {
-   "do": "2026-12-31",
-   "nazwa": "Lody Marletto 900-1000 ml – 1+1 gratis, tańszy produkt gratis, z kartą, limit dzienny 2 szt. gratis, mieszaj dowolnie",
-   "od": "2026-12-30",
-   "opis": "od 2026-12-30",
-   "sklep": "B"
-  },
-  {
-   "do": "2026-12-31",
-   "nazwa": "Kawa ziarnista Dallmayr Home Barista 1 kg Caffè Crema Dolce/Caffè Crema Forte – 1+1 gratis, średnio 40,00 zł/szt. przy 2 (było 79,99), z kartą, limit dzienny 2 szt. gratis",
-   "od": "2026-12-30",
-   "opis": "od 2026-12-30 | cena 40.00 | szt 2 | jedn 40.00/kg",
    "sklep": "B"
   },
   {
@@ -6328,13 +6048,6 @@
    "od": "2026-12-30",
    "do": "2027-01-02",
    "opis": "od 2026-12-30"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Wszystkie bakalie BakaD'Or – 2+2 gratis, mieszaj dowolnie, 2 najtańsze gratis, z kartą lub apką, limit dzienny 4 gratis na kartę, tylko 31.12",
-   "od": "2026-12-31",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-31"
   },
   {
    "sklep": "B",
@@ -6800,13 +6513,6 @@
   },
   {
    "sklep": "B",
-   "nazwa": "Banany na wagę – 2,99 zł/kg (było 6,99), tylko z aplikacją, limit łączny 2 kg na konto, tylko w czwartek 31.12",
-   "od": "2026-12-31",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-31 | cena 2.99 | szt 1 | jedn 2.99/kg"
-  },
-  {
-   "sklep": "B",
    "nazwa": "Malina Driscoll's 125 g – 7,99 zł/opak. (było 9,99)",
    "od": "2026-12-30",
    "do": "2027-01-02",
@@ -6958,13 +6664,6 @@
    "od": "2026-12-30",
    "do": "2027-01-02",
    "opis": "od 2026-12-30 | cena 4.99 | szt 1 | jedn 4.99/kg mięsa"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Tatar wołowy Kraina Mięs 200 g – 4,99 zł/szt. przy 2, 1+1 gratis (było 9,99), z kartą lub aplikacją, limit dzienny 2 szt. gratis na kartę, sklepy bez lady tradycyjnej",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 4.99 | szt 2 | jedn 24.95/kg wołowego"
   },
   {
    "sklep": "B",
@@ -8543,13 +8242,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Masło ekstra 83% Pilos 200 g – 1,99 zł/opak. przy zakupie 3 (było 4,99), z kuponem Lidl Plus",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 1.99 | szt 3 | jedn 9.95/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Pomidory malinowe polskie Jedyne Malinowe luzem 1 kg – 16,99 zł/kg (było 24,99), z kuponem Lidl Plus",
    "od": "2026-12-30",
    "do": "2027-01-02",
@@ -8564,38 +8256,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Karkówka wieprzowa bez kości Rzeźnik 1 kg – 11,99 zł/kg (było 18,49), z kuponem Lidl Plus",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 11.99 | szt 1 | jedn 11.99/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Filety z piersi kurczaka polski kurczak XXL Rzeźnik 1 kg – 12,99 zł/kg (było 24,80), z kuponem Lidl Plus",
    "od": "2026-12-30",
    "do": "2027-01-02",
    "opis": "od 2026-12-30 | cena 12.99 | szt 1 | jedn 12.99/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chipsy i chrupki wszystkie – 2+1 za grosz (trzecie, najtańsze za grosz)",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Piwo 0,0% w butelce wszystkie (warianty bezalkoholowe) – 8 w cenie 4, z kuponem Lidl Plus",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Karkówka wieprzowa bez kości Rzeźnik 1 kg – 11,99 zł/kg (było 18,49), z kuponem Lidl Plus, limit 3 kg na kupon",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 11.99 | szt 1 | jedn 11.99/kg"
   },
   {
    "sklep": "L",
@@ -8613,41 +8277,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Tatar wołowy Sokołów 200 g – 4,99 zł/opak. przy zakupie 2 (było 9,99), z aplikacją Lidl Plus, limit 4 opak.",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 4.99 | szt 2 | jedn 24.95/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Chipsy i chrupki wszystkie – 2+1 za grosz (trzecie, najtańsze za grosz, miksuj dowolnie), limit 3 opak. za grosz na paragon",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Piwo 0,0% w butelce wszystkie (warianty bezalkoholowe, miksuj dowolnie) – 8 w cenie 4, z kuponem Lidl Plus, limit 24 but. na kupon",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Masło ekstra 83% Pilos 200 g – 1,99 zł/opak. przy zakupie 3 (było 4,99), z kuponem Lidl Plus, limit 3 opak. na kupon",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 1.99 | szt 3 | jedn 9.95/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Ser mozzarella Pilos 125 g – 1,49 zł/opak. przy 2+2 gratis (było 2,99), z kuponem Lidl Plus, limit 4 opak. gratis na kupon",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 1.49 | szt 4 | jedn 11.92/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Ser gouda i edam w plastrach XXL Pilos 2 x 250 g – 7,99 zł/opak. przy zakupie 2 (było 14,99), limit 6 opak. na paragon",
    "od": "2026-12-30",
    "do": "2027-01-02",
@@ -8655,24 +8284,10 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Ser camembert Pilos 120 g – 2,79 zł/opak. przy zakupie 2 (było 3,99), z aplikacją Lidl Plus, limit 6 opak.",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 2.79 | szt 2 | jedn 23.25/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Łosoś norweski w plastrach wędzony na zimno Nautica 100 g – 5,99 zł/opak. przy 1+1 gratis (było 11,99), z kuponem Lidl Plus, limit 2 opak. gratis na kupon",
    "od": "2026-12-30",
    "do": "2027-01-02",
    "opis": "od 2026-12-30 | cena 5.99 | szt 2 | jedn 59.90/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Krewetki mrożone Ocean Sea wszystkie – drugi, tańszy produkt -70% (miksuj dowolnie), z kuponem Lidl Plus, limit 4 opak. na kupon",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30"
   },
   {
    "sklep": "L",
@@ -8701,13 +8316,6 @@
    "od": "2026-12-30",
    "do": "2027-01-02",
    "opis": "od 2026-12-30 | cena 16.99 | szt 1 | jedn 16.99/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Pistacje kalifornijskie Alesto 250 g prażone i solone lub prażone bez soli – 11,66 zł/opak. przy 2+1 gratis (było 17,49), z kuponem Lidl Plus, limit 3 opak. gratis na kupon",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 11.66 | szt 3 | jedn 46.64/kg"
   },
   {
    "sklep": "L",
@@ -9166,13 +8774,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Tatar wołowy Sokołów 200 g – 4,99 zł/opak. przy 2 (było 9,99), z aplikacją Lidl Plus, limit 4",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 4.99 | szt 2 | jedn 25.00/kg wołowego"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Kiełbasa biała surowa Rzeźnik 500 g – 8,99 zł/opak. przy 2 (było 10,99), z aplikacją Lidl Plus, limit 4",
    "od": "2026-12-30",
    "do": "2027-01-02",
@@ -9320,13 +8921,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Camembert Pilos 120 g – 2,79 zł/szt. przy 2 (było 3,99), z aplikacją Lidl Plus, limit 6",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 2.79 | szt 2 | jedn 23.30/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Koreczki twarogowe o smaku prowansalskim Tartare 100 g – 9,99 zł/szt. (było 12,99), limit 6",
    "od": "2026-12-30",
    "do": "2027-01-02",
@@ -9345,13 +8939,6 @@
    "od": "2026-12-30",
    "do": "2027-01-02",
    "opis": "od 2026-12-30 | cena 12.99 | szt 1 | jedn 25.98/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Mozzarella Pilos 125 g – 1,49 zł/szt. przy 4, 2+2 gratis (było 2,99), z kuponem Lidl Plus, limit 4 opak. gratis na kupon",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 1.49 | szt 4 | jedn 11.90/kg"
   },
   {
    "sklep": "L",
@@ -9418,13 +9005,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Polędwica z dorsza atlantyckiego Targ Rybny Lidla 100 g – 7,99 zł/100 g (było 9,99), limit 3 kg",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 7.99 | szt 1 | jedn 79.90/kg"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Łosoś norweski polędwica wędzona na zimno Deluxe 150 g – 19,99 zł/szt.",
    "od": "2026-12-30",
    "do": "2027-01-02",
@@ -9446,13 +9026,6 @@
   },
   {
    "sklep": "L",
-   "nazwa": "Krewetki mrożone Ocean Sea wszystkie – drugi, tańszy produkt -70%, z kuponem Lidl Plus, limit 4 na kupon",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30"
-  },
-  {
-   "sklep": "L",
    "nazwa": "Napój energetyczny Tiger 250 ml – 2,19 zł/szt. przy zakupie 3 (było 2,49), + kaucja 0,50 zł",
    "od": "2026-12-30",
    "do": "2027-01-02",
@@ -9464,13 +9037,6 @@
    "od": "2026-12-30",
    "do": "2027-01-02",
    "opis": "od 2026-12-30"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Pistacje kalifornijskie Alesto 250 g – 2 + 1 gratis z kuponem Lidl Plus (cena poza promocją 17,49 zł/opak., śr. 11,66 zł/opak.), limit 3 opak. gratis na kupon",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-30 | cena 11.66 | szt 3 | jedn 46.64/kg"
   },
   {
    "sklep": "L",
@@ -9569,20 +9135,6 @@
    "od": "2026-12-30",
    "do": "2027-01-02",
    "opis": "od 2026-12-30 | cena 8.79 | szt 2 | jedn 14.41/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Przyprawa Pomysł na... Air Fryer Winiary 25 g, różne rodzaje – 2,85 zł/szt. przy 3 (było 3,99)",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 2.85 | szt 3 | jedn 114.00/kg"
-  },
-  {
-   "sklep": "L",
-   "nazwa": "Przyprawa Pomysł na... Air Fryer Winiary 70 g, różne rodzaje – 2,85 zł/szt. przy 3 (było 3,99)",
-   "od": "2026-12-28",
-   "do": "2026-12-31",
-   "opis": "od 2026-12-28 | cena 2.85 | szt 3 | jedn 40.71/kg"
   },
   {
    "sklep": "L",
@@ -9702,13 +9254,6 @@
    "od": "2026-12-31",
    "do": "2027-01-09",
    "opis": "od 2026-12-31"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Loteria Coca-Cola „Zadbaj o magię świąt” w Biek Biedronka Express – kup produkt promocyjny Coca-Cola, zarejestruj paragon na zadbajomagie.pl i wygraj 100 000 zł",
-   "od": "2026-11-02",
-   "do": "2026-12-31",
-   "opis": "od 2026-11-02"
   }
  ]
 }
