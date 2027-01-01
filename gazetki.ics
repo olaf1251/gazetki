@@ -12352,6 +12352,208 @@ DESCRIPTION:od 2026-12-31
 LOCATION:todo.gazetka_biedronki
 END:VEVENT
 BEGIN:VEVENT
+UID:8ac3d19967cf630677b12d2cf764fb058459f854@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Karkówka wieprzowa bez kości pakowana próżniowo Kraina Mięs
+  – 11\,99 zł/kg (było 18\,49)\, tylko w sklepach bez lady tradycyjn
+ ej
+DESCRIPTION:od 2027-01-02 | cena 11.99 | szt 1 | jedn 11.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:5ddee0c84e04acee6e4f58cffddac229aa89750e@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Świeże udo lub podudzie kurczaka Kraina Mięs Mega Paka – 6\
+ ,49 zł/kg (było 13\,99)\, tylko w sklepach bez lady tradycyjnej
+DESCRIPTION:od 2027-01-02 | cena 6.49 | szt 1 | jedn 6.49/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:ff9088bb251c8826cbaeb3b6a764c1be38833bab@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Winogrono mołdawskie na wagę – 7\,99 zł/kg (było 9\,99)
+DESCRIPTION:od 2027-01-02 | cena 7.99 | szt 1 | jedn 7.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:34e6c6f16cf6ba540a59bac0e623ba580c022b06@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Pomarańcze deserowe na wagę – 3\,99 zł/kg (było 6\,99)
+DESCRIPTION:od 2027-01-02 | cena 3.99 | szt 1 | jedn 3.99/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d6f460a14f6e3fd9f812a72665fbcb66fb437358@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Masło Ekstra z Polskiej Mleczarni lub Masło Ekstra Polmlek 200
+  g – 1\,99 zł/szt. przy 3 (było 5\,99)\, z kartą\, limit 3\, miesz
+ aj dowolnie
+DESCRIPTION:od 2027-01-02 | cena 1.99 | szt 3 | jedn 9.95/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:8fe36c43509618b78a73aae7fc66848ae1cb6e73@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Wędliny Sądeckie Biedronka 100 g – 4\,99 zł/szt. przy 2 (by
+ ło 6\,95)\, z kartą\, limit 6\, mieszaj dowolnie
+DESCRIPTION:od 2027-01-02 | cena 4.99 | szt 2 | jedn 49.90/kg wędliny
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:cce2fd809202129c644b7538aaccc541c89de4a5@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Napój gazowany Coca-Cola lub Coca-Cola Zero Cukru 2 l – 5\,99
+  zł/szt. przy 4 (było 10\,95)\, z kartą\, limit 4
+DESCRIPTION:od 2027-01-02 | cena 5.99 | szt 4 | jedn 3.00/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:a75f64624360f898c9ff2f8dea1068f2d3f9a2c7@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Kiełbaski z filetem z kurczaka Kraina Wędlin 300 g – 7\,99 z
+ ł/szt. przy 2 (było 11\,99)\, z kartą\, limit 6
+DESCRIPTION:od 2027-01-02 | cena 7.99 | szt 2 | jedn 26.63/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9ad3b2bfa4d3d2bc89cbe1e1bb86869342407ea9@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Napój energetyczny Red Bull 250 ml – 2+2 gratis\, średnio 3\
+ ,25 zł/szt. przy 4 (było 6\,49)\, z kartą\, limit 2 szt. gratis
+DESCRIPTION:od 2027-01-02 | cena 3.25 | szt 4 | jedn 12.98/l
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:94d6b0285d80f2fd795f444ddd87eefe56e87f91@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Ryby niepanierowane mrożone wszystkie – drugi 50% taniej\, mi
+ eszaj dowolnie
+DESCRIPTION:od 2027-01-02
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:c8ed2702e71e19d6cc3ae4e6023bc7a37cb2ba74@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Truskawka mrożona Mroźna Kraina 750 g – 1+1 gratis\, średni
+ o 6\,00 zł/szt. przy 2 (było 11\,99)\, z kartą\, limit 2 szt. gratis
+DESCRIPTION:od 2027-01-02 | cena 6.00 | szt 2 | jedn 7.99/kg mrożonej
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:830beecee650e879b293a893624ac8be854cc4d6@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Dania wysokobiałkowe Go Active – drugi 50% taniej\, mieszaj d
+ owolnie
+DESCRIPTION:od 2027-01-02
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:9b506f20bf3878030bd01a84c06951eb726cff35@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Kawa ziarnista Classic Dallmayr 500 g – 1+1 gratis\, średnio 
+ 23\,00 zł/szt. przy 2 (było 45\,99)\, z kartą\, limit 2 szt. gratis
+DESCRIPTION:od 2027-01-02 | cena 23.00 | szt 2 | jedn 46.00/kg
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:05f9253ef743129c7c5b131d9915c5d9701e55a4@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Perfumy\, wody toaletowe i perfumowane wszystkie – 1+1 gratis\
+ , z kartą\, limit 2 szt. gratis\, mieszaj dowolnie
+DESCRIPTION:od 2027-01-02
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:3f83e5ac9577cec84ca3e39f8f4b9800a2858b11@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Mleko modyfikowane Bebilon Profutura 2\, 3\, 4\, 5 800 g – dru
+ gi 50% taniej\, mieszaj dowolnie
+DESCRIPTION:od 2027-01-02
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:d1b83ff9eb68f2b4f542357fb6586daf2b7e849f@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Produkty Vizir wszystkie – drugi za 5 zł\, z kartą\, limit 2
+  opak. za 5 zł\, mieszaj dowolnie
+DESCRIPTION:od 2027-01-02
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:0f775cc59b51fcc7e87f831b03a34b37096cfb56@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Produkty Vanish wszystkie – 1+1 gratis\, z kartą\, limit 2 sz
+ t. gratis\, mieszaj dowolnie
+DESCRIPTION:od 2027-01-02
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:7e5631027801579dfb310f1f6dec03ba3a0cf5ee@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Worki na śmieci Zosia 60 l/10 szt. i 35 l/15 szt. – 2+2 grati
+ s\, z kartą\, limit 4 szt. gratis\, mieszaj dowolnie\, bez wariantu FL
+ EX
+DESCRIPTION:od 2027-01-02
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:fd98e4a413b897ae84d0853c0cbe06a870a34de0@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Karmy Rafi wszystkie – drugi 50% taniej\, z kartą\, limit 3 s
+ zt. z rabatem\, mieszaj dowolnie
+DESCRIPTION:od 2027-01-02
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
+UID:6d16437c0e2f2b41d9ce2ea3acd9b433c5dc1f24@gazetki
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Voucher 35 zł – za jednorazowe zakupy za min. 199 zł\, do wy
+ korzystania 4-5.01 przy jednorazowych zakupach za min. 199 zł\, limit 
+ 1 voucher na transakcję\, tylko w sklepach stacjonarnych
+DESCRIPTION:od 2027-01-02
+LOCATION:todo.gazetka_biedronki
+END:VEVENT
+BEGIN:VEVENT
 UID:sprawdzono@gazetki
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270101

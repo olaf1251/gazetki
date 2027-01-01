@@ -216,5 +216,14 @@
   "do": "2027-01-13",
   "stron": 11,
   "ofert": 8
+ },
+ {
+  "sklep": "B",
+  "id": "f668d8e6-ae93-4ec8-a440-ee4ab987e3c8",
+  "nazwa": "Najtańsza sobota - oferta 2.01",
+  "od": "2027-01-02",
+  "do": "2027-01-02",
+  "stron": 6,
+  "ofert": 20
  }
 ]
