@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2027-01-01",
+ "sprawdzono": "2027-01-02",
  "oferty": [
   {
    "sklep": "L",
@@ -9205,13 +9205,6 @@
    "od": "2026-12-28",
    "do": "2027-01-02",
    "opis": "od 2026-12-28"
-  },
-  {
-   "sklep": "B",
-   "nazwa": "Kod NOWYROK45 w aplikacji Biek lub Glovo – 45 zł mniej na zamówienie za min. 180 zł w sklepach Biedronka Express, tylko 31.12.2026 i 01.01.2027, limit 1 raz na konto w każdej aplikacji",
-   "od": "2026-12-31",
-   "do": "2027-01-01",
-   "opis": "od 2026-12-31"
   },
   {
    "sklep": "B",
